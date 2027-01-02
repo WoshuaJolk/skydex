@@ -1,9 +1,9 @@
 ---
 id: vhs-j1045-t-dwarf-spherex
 name: "VHS J104555.56-110915.1, a cold brown dwarf candidate in Sextans"
-short_description: "A methane-rich brown dwarf candidate, roughly 50 to 170 light-years away, that showed no clear motion"
-claim: "VHS J104555.56-110915.1 is a T dwarf candidate. 286 SPHEREx measurements match average spectra of known T5 to T8 dwarfs better than a smooth curve, a black body or any of our M and L standards, and the methane index at 3.3 microns is 0.09 +/- 0.04. Its brightness suggests a distance of roughly 15 to 50 pc. We found no earlier report in the lists we could check, which leave out at least three that matter. It has no spectrum from a large telescope, no parallax and no significant motion."
-claim_type: new discovery
+short_description: "A methane-rich brown dwarf candidate, roughly 50 to 160 light-years away, listed first by Edward Roske"
+claim: "VHS J104555.56-110915.1 is a T dwarf candidate. 286 SPHEREx measurements match average spectra of known T5 to T8 dwarfs better than a smooth curve, a black body or any of our M and L standards, and the methane index at 3.3 microns is 0.09 +/- 0.04. Its brightness suggests a distance of roughly 15 to 50 pc. Edward Roske listed it first, on 2026-12-25, also from SPHEREx; we found it independently a week later. It has no spectrum from a large telescope, no parallax and no significant motion."
+claim_type: recovery
 status: candidate
 kind: brown-dwarf
 uat:
@@ -72,7 +72,7 @@ reproduce:
 credit:
   observed_by: "SPHEREx (NASA/JPL-Caltech); WISE/NEOWISE (NASA/JPL-Caltech); VISTA (ESO); DECam (NOIRLab)"
   measured_by: "AI agent (Claude)"
-  found_by: "Nathan Miller, with an AI agent (Claude)"
+  found_by: "Edward Roske, listed 2026-12-25; found independently by Nathan Miller, with an AI agent (Claude)"
 data:
   survey: "SPHEREx DR1 and QR3; CatWISE2020; VHS; Legacy Surveys DR10"
   release: "SPHEREx DR1/QR3; CatWISE2020"
@@ -89,7 +89,8 @@ known_check:
     - "About 200 brown dwarf and high-motion tables in VizieR"
     - "Skydex, by position, including attached catalogues"
     - "web search by name"
-  result: "No match. Not checked: unpublished Backyard Worlds submissions, a closed list by M. C. Costa (Zenodo 25670802), and the full table of Honaker et al. 2026 (arXiv 2612.08216; it is not among the names printed in the paper)."
+    - "Roske, catalogue of candidate bodies from open data (Zenodo 25647053), read on 2027-01-01 after this page went live"
+  result: "Listed earlier by Edward Roske as WISEA J104555.57-110917.3 (Zenodo 25647053, 2026-12-25). Our first check missed that list. No match in the others, nor in the public files of Honaker et al. 2026. Not checked: two closed lists, by M. C. Costa (Zenodo 25670802) and Inamdar (Zenodo 25864264)."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -115,7 +116,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Brown dwarfs are balls of gas too small to shine like stars, and the cold ones have methane in their air, as Jupiter does. This faint dot in the constellation Sextans shows that methane pattern in images from NASA's SPHEREx telescope, and we found no earlier report of it in the lists we could check.
+Brown dwarfs are balls of gas too small to shine like stars, and the cold ones have methane in their air, as Jupiter does. This faint dot in the constellation Sextans shows that methane pattern in images from NASA's SPHEREx telescope. Edward Roske put it on a public list first, on December 25, 2026. We found it on our own a week later and missed that list.
 
 ## Introduction
 Most nearby brown dwarfs were found because they move across the sky, and this one shows no clear motion. A recent SPHEREx search by Cepeda-Arroita & Rebolo did not need motion but kept objects with W1-W2 of at least 1.5, and its authors say the ones still missing are faint (W2 of 15 to 16.5). This one is faint, and its W1-W2 of 1.49 +/- 0.09 sits on the edge of that cut.
@@ -126,7 +127,10 @@ We looked in AllWISE for cold-coloured dots and matched them to Legacy Surveys i
 ## Results
 The light peaks near 1.3, 1.6, 2.1 and 4.1 microns and almost vanishes between them, where methane and water absorb. The averages for T8, T7 and T5 dwarfs fit about equally well (chi-squared 239, 240 and 243 for 286 points). A smooth curve gives 316, a black body 335, and the best L dwarf 354. We put 56 known objects through the same test: 21 of 22 T dwarfs (T2.5 to T8) beat every other shape by at least 20 in chi-squared and the last, a T8, by 18, while none of 12 L dwarfs and 22 galaxies did by more than 14. Here the margin is 77. With 34 such objects, a false-alarm rate up to about 8% cannot be ruled out, if they are typical of what this search meets. We did not count 6 red objects of unknown type. One of them scores 161, above this dot, and may be a brown dwarf itself.
 
-The SPHEREx light sits on the dot: within 0.1 +/- 0.5 arcseconds at 1 to 2 microns, and 0.5 +/- 0.6 at 3.8 to 4.5 microns.
+At 1 to 2 microns the SPHEREx light sits on the dot, within 0.1 +/- 0.5 arcseconds, and at 3.8 to 4.5 microns it is 0.5 +/- 0.6 away. Between 3.0 and 3.75 microns it sits about 4 arcseconds south (3.6 +/- 0.7 in a re-check with separate code, 4.1 +/- 2.1 with ours).
 
 ## Discussion
-This is a candidate. SPHEREx gives many separate brightness readings, not a classical spectrum. One thing is unexplained: in stacked unWISE images the W2 light peaks 1.4 +/- 0.3 arcseconds south and 0.5 +/- 0.3 east of the dot. One shifted source fits those images as well as two sources do, so we cannot say why, and the WISE magnitudes may include other light. As a test, we allowed a second source 4 arcseconds south in every SPHEREx exposure. T dwarfs still fit best, but the margin over a smooth curve falls from 77 to 29. At 3 arcseconds, too close for SPHEREx to separate well, it falls to 11. That is below our pass mark of 20 and no better than the highest-scoring L dwarfs and galaxies, so a hidden neighbour that close would leave the type unproven. "No earlier report" is provisional, because we could not read the full table of Honaker et al. 2026, a closed list by M. C. Costa, or the unpublished Backyard Worlds list. A near-infrared spectrum would settle the type.
+This is a candidate. SPHEREx gives many separate brightness readings, not a classical spectrum. A second, redder source probably sits 3 to 5 arcseconds south and adds light at the longer wavelengths. In stacked unWISE images the W2 light peaks 1.4 +/- 0.3 arcseconds south and 0.5 +/- 0.3 east of the dot, and the W1 light about 2.6 south, so the WISE magnitudes include some of that light. Roske also notes a second object 4.4 arcseconds south. As a test, we allowed a second source 4 arcseconds south in every SPHEREx exposure. T dwarfs still fit best, but the margin over a smooth curve falls from 77 to 29. At 3 arcseconds, too close for SPHEREx to separate well, it falls to 11. That is below our pass mark of 20 and no better than the highest-scoring L dwarfs and galaxies, so a hidden neighbour that close would leave the type unproven. In the re-check, giving the neighbour a smooth spectrum instead left the T dwarf fit ahead by about 57. A near-infrared spectrum would settle the type.
+
+## Corrections
+- 2027-01-01: Edward Roske listed this object first (Zenodo 25647053, 2026-12-25), so the page no longer calls it a new discovery. Added the second source to the south, which the first version called unexplained, and changed the farthest distance from 170 to 160 light-years.

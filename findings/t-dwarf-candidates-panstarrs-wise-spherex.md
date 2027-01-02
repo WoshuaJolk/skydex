@@ -1,10 +1,10 @@
 ---
 id: t-dwarf-candidates-panstarrs-wise-spherex
-name: "36 T dwarf candidates, led by WISEA J082825.65-074828.8"
+name: "36 T dwarf candidates from SPHEREx, 10 of them listed earlier by others"
 batch_count: 36
-short_description: "36 possible cold brown dwarfs with methane in their light, roughly 85 to 250 light-years away"
-claim: "36 T dwarf candidates (SPHEREx types T2 to T6) at roughly 26 to 78 pc, found as red Pan-STARRS or VISTA and AllWISE sources. In each, known T dwarfs fit the SPHEREx photometry better than any earlier type, smooth curve or black body, by 70 to 1210 in chi-squared. None of 34 L dwarfs and galaxies passed the same test, which puts the false-pass rate below about 8% if they are typical. None has a parallax, and we found no spectrum from a large telescope for any of them."
-claim_type: new discovery
+short_description: "36 possible cold brown dwarfs with methane in their light, most 85 to 285 light-years away, 10 listed earlier by others"
+claim: "36 T dwarf candidates (SPHEREx types T2 to T6) at roughly 26 to 87 pc, with one that may be farther, found as red Pan-STARRS or VISTA and AllWISE sources. Ten were listed earlier: four by Backyard Worlds and six by Edward Roske. In each of the 36, known T dwarfs fit the SPHEREx photometry better than any M or L standard up to L8, smooth curve or black body, by 70 to 1210 in chi-squared. In a re-check, none of 72 quasars and galaxies passed the same test, but 9 of 21 L9 to L9.5 dwarfs did, so some of the T2s may be L9 to T1. None has a parallax. J0828-0748 has a published T4 spectrum; we found none for the others."
+claim_type: candidate
 status: candidate
 kind: brown-dwarf
 uat:
@@ -60,26 +60,29 @@ identifiers:
   - "WISEA J030926.22+152853.0"
   - "WISEA J125942.11+094636.0"
 summary_rows:
-  - label: "lead object"
+  - label: "listed earlier"
+    value: "10 of the 36"
+    dim: "Backyard Worlds: J0828-0748, J1113+4425, J0709+5829, J0334+2158. Edward Roske: J0646+2913, J2037+0916, J2251+3442, J0330+1420, J0138+1925, J1219-1921"
+  - label: "brightest object"
     value: "WISEA J082825.65-074828.8, T4"
-    dim: "W2 = 14.64, W1-W2 = 1.57; roughly 26 pc; margin 1210 over the best other shape"
+    dim: "found by Backyard Worlds; T4 from a NASA IRTF spectrum of 2022 January 18 (Honaker et al. 2026); roughly 26 pc; margin 1210 here"
   - label: "types"
     value: "T2 to T6"
     dim: "good to about 2 subtypes, judged from 22 known T dwarfs measured the same way"
   - label: "distances"
-    value: "roughly 26 to 78 pc"
-    dim: "from W2 brightness and type only; about 25% uncertain from the spread among known dwarfs, and one subtype can add up to about 40%"
+    value: "roughly 26 to 87 pc"
+    dim: "from W2 brightness and type only; about 25% uncertain from the spread among known dwarfs, and one subtype can add up to about 40%; J2205+2223 may be as far as 132 pc"
   - label: "control test"
     value: "21 of 22 known T dwarfs pass; 0 of 34 others"
-    dim: "the others are 12 L dwarfs and 22 galaxies; their highest margin is 14, the lowest here is 70; six sources of unknown type are not counted, and one of them passed"
-  - label: "false-pass rate"
-    value: "below about 8%"
-    dim: "95% limit from 0 passes in 34 controls, if they are typical; how many of the 36 are wrong is not known"
+    dim: "the others are 12 L dwarfs and 22 galaxies, but only two of the L dwarfs are L9; six sources of unknown type are not counted, and one of them passed"
+  - label: "re-check"
+    value: "0 of 72 quasars and galaxies pass; 9 of 21 L9 to L9.5 dwarfs do"
+    dim: "nearly all nine fit as T0; the test cannot tell a T2 from an L9 to T1; how many of the 36 are wrong is not known"
 reproduce:
   command: "python3 findings/code/t-dwarf-candidates-panstarrs-wise-spherex/fit.py"
   files:
     - path: findings/code/t-dwarf-candidates-panstarrs-wise-spherex/catalog.csv
-      label: "The 36 candidates: position, type, distance, brightness, motion and every test result"
+      label: "The 36 candidates: position, type, distance, brightness, motion, every test result and who listed it earlier"
     - path: findings/code/t-dwarf-candidates-panstarrs-wise-spherex/left_out.csv
       label: "Five that passed the fit and were left out, and why"
     - path: findings/code/t-dwarf-candidates-panstarrs-wise-spherex/measurements.csv
@@ -106,7 +109,7 @@ reproduce:
 credit:
   observed_by: "SPHEREx (NASA/JPL-Caltech); WISE (NASA/JPL-Caltech); Pan-STARRS1; VISTA (ESO); Legacy Surveys"
   measured_by: "AI agent (Claude)"
-  found_by: "Nathan Miller, with an AI agent (Claude)"
+  found_by: "Nathan Miller, with an AI agent (Claude); 10 found earlier by Backyard Worlds (4) and Edward Roske (6), marked in the catalog"
 data:
   survey: "SPHEREx DR1 and QR3; AllWISE; Pan-STARRS1 DR2; VHS; Legacy Surveys DR10"
   release: "SPHEREx DR1/QR3; AllWISE; Pan-STARRS1 DR2"
@@ -123,7 +126,9 @@ known_check:
     - "About 200 brown dwarf and high-motion tables in VizieR"
     - "Skydex, by position, including attached catalogues"
     - "Observing logs by position: Keck; Gemini, Hubble, Subaru and CFHT (Canadian archive); ESO (objects south of +32 only)"
-  result: "No match in any list, and no spectrum or targeted image in those logs. Not checked: unpublished Backyard Worlds submissions, a closed list by M. C. Costa (Zenodo 25670802), the full table of Honaker et al. 2026 (arXiv 2612.08216; none is among the names printed in the paper), and the logs of IRTF, Magellan, Palomar and LBT."
+    - "Honaker et al. 2026 (arXiv 2612.08216), public files at github.com/easton-honaker/HONA26_BYW, read on 2027-01-01 after this page went live"
+    - "Roske, catalogue of candidate bodies from open data (Zenodo 25647053), read on 2027-01-01 after this page went live"
+  result: "Ten were listed earlier, and our first check missed both lists. Backyard Worlds has J0828-0748 (T4, with a spectrum), J1113+4425, J0709+5829 and J0334+2158. Roske has J0646+2913, J2037+0916, J2251+3442, J0330+1420, J0138+1925 and J1219-1921 (2026-12-25). No earlier report found for the other 26. Not checked: two closed lists, by M. C. Costa (Zenodo 25670802) and Inamdar (Zenodo 25864264), the full Dark Energy Survey list of dal Ponte et al. 2023, and the logs of IRTF, Magellan, Palomar and LBT."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -151,7 +156,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Brown dwarfs are balls of gas too small to shine like stars, and the cold ones have methane in their air, as Jupiter does. These 36 faint red dots show that methane pattern in images from NASA's SPHEREx telescope, and we found no earlier report of any of them in the lists we could check.
+Brown dwarfs are balls of gas too small to shine like stars, and the cold ones have methane in their air, as Jupiter does. These 36 faint red dots show that methane pattern in images from NASA's SPHEREx telescope. Ten of them were already on public lists that we missed at first. We have found no earlier report of the other 26.
 
 ## Introduction
 Most searches find brown dwarfs by their motion or by very red WISE colours. A recent SPHEREx search by Cepeda-Arroita & Rebolo kept objects with W1-W2 of at least 1.5 and types T5 or later. Of these 36, 29 are bluer than that, and most of the rest are earlier than T5.
@@ -160,7 +165,10 @@ Most searches find brown dwarfs by their motion or by very red WISE colours. A r
 We matched AllWISE sources (W1-W2 above 0.8) to dots that Pan-STARRS sees only in its reddest filters, north of declination -30 and more than 8 degrees from the Milky Way's plane, plus a southern strip with VISTA. We removed known objects and galaxies and measured the rest in SPHEREx images, fitting neighbouring sources too. A source passes if known T dwarfs fit its light better than every M or L standard up to L8, a smooth curve and a black body, by 20 in chi-squared. In the control test, 21 of 22 known T dwarfs pass and none of 12 L dwarfs and 22 galaxies do. We also tested six red sources of unknown type and did not count them as controls, because a pass could be a real T dwarf or a mistake: one, WISEA J085249.85-065442.1, passed with a margin of 161.
 
 ## Results
-We tested 183 sources and 123 passed, 19 of them already known or published. This list keeps the strongest: margin above 60, light centred on the dot, and no spectrum or targeted image in the observing logs we could read. Margins run from 70 to 1210, with a median of 231. For J0709+5829 and J1113+4425 the fit improves by 151 and 136 at the place their catalogued motion predicts for 2025, and falls by more than half on the opposite side. That agrees with motion but does not measure it, and a blend is not ruled out.
+We tested 183 sources and 123 passed, 19 of them already known or published. This list keeps the strongest: margin above 60, light centred on the dot, and no spectrum or targeted image in the observing logs we could read. We had not checked NASA's IRTF telescope, which took a spectrum of J0828-0748 in 2022. Margins run from 70 to 1210, with a median of 231. For J0709+5829 and J1113+4425 the fit improves by 151 and 136 at the place their catalogued motion predicts for 2025, and falls by more than half on the opposite side. That agrees with motion but does not measure it, and a blend is not ruled out.
 
 ## Discussion
-These are candidates. SPHEREx gives many separate brightness readings, not a classical spectrum. With 34 controls the false-pass rate could still be as high as 8%, and the controls include no T0 to T2 dwarfs, while 10 of these 36 are typed T2. Eleven have a catalogued source within 5 arcseconds. Taking away its estimated light keeps all 11 above the pass mark but moves the best type of three by one subtype. Four (J0138+1925, J0518+0123, J1343-0400 and J1546+6506) have almost no measurements between 1.45 and 2.2 microns. We left out five sources that passed. Three have SPHEREx light near 4.6 microns at half or less of WISE's. We added that check after the fits: it would drop none of the 22 known T dwarfs, but it has not been tested on blends. J1444+0338 fails if a close neighbour's light is left free, and the motion of J0119+0555 disagrees with its position. Near-infrared spectra would settle the types, J0828-0748 first.
+These are candidates. SPHEREx gives many separate brightness readings, not a classical spectrum. Our first controls had only two L9 dwarfs. In a re-check with more objects, none of 72 quasars and galaxies passed and none of 22 M to L8.5 dwarfs did, but 9 of 21 L9 to L9.5 dwarfs passed, nearly all as T0. So some of the ten typed T2 may be L9 to T1. WISE blends some of these with a neighbour. Where the Legacy Surveys' own WISE brightness differs by more than 0.12 magnitudes, the distance now uses it, which moves ten objects farther, most of all J1406+2654 (35 to 47 pc), J0716+7229 (38 to 52) and J2205+2223 (78 to 132, doubtful). Eleven have a catalogued source within 5 arcseconds. Taking away its estimated light keeps all 11 above the pass mark but moves the best type of three by one subtype. Four (J0138+1925, J0518+0123, J1343-0400 and J1546+6506) have almost no measurements between 1.45 and 2.2 microns, because a SPHEREx data flag removes sharp peaks there. We left out five sources that passed. Three have SPHEREx light near 4.6 microns at half or less of WISE's. We added that check after the fits: it would drop none of the 22 known T dwarfs, but it has not been tested on blends. J1444+0338 fails if a close neighbour's light is left free, and the motion of J0119+0555 disagrees with its position. Near-infrared spectra would settle the types. J0828-0748 already has one, and its T4 agrees with ours.
+
+## Corrections
+- 2027-01-01: ten of the 36 were on earlier lists that we had missed, four by Backyard Worlds and six by Edward Roske, so the page no longer calls them new. Added the published spectrum of J0828-0748, a harder control test, and corrected distances for ten objects.
