@@ -159,7 +159,7 @@ reproduce:
     - path: findings/code/roman-j052048-692819-flare-candidate/lw-f2-brightness.csv
       label: The numbers in the chart
   repo: "https://github.com/spulet/roman-flares-2026"
-  data_inputs: "Public Roman images, program 1018, field 3, detector WFI02, F146, 2026-11-29 23:24 to 2026-11-30 20:34 UTC. Colors: Roman programs 1006 and 1041 (eight filters) and the Hubble Source Catalog v3 (2003-08-23). Every image is named in the Zenodo package, https://doi.org/10.5281/zenodo.25856453"
+  data_inputs: "Public Roman images, program 1018, field 3, detector WFI02, F146, 2026-11-29 23:24 to 2026-11-30 20:34 UTC. Colors: Roman programs 1006 and 1041 (eight filters) and the Hubble Source Catalog v3 (2003-08-23). Every image is named in the Zenodo package, https://doi.org/10.5281/zenodo.25886363"
 credit:
   observed_by: "NASA Nancy Grace Roman Space Telescope, programs 1018, 1006 and 1041; Hubble Space Telescope (2003)"
   measured_by: "planetsearch, checked with photutils (code on GitHub and Zenodo)"
@@ -194,7 +194,7 @@ The watch ended before the star was back to normal, so the full fade was not see
 
 Two more limits apply. The watch used one filter, so there is no second color to show whether the extra light was bluer than the star, as flares usually are. And the star was picked from about 1.79 million star records, so some chance finds are expected; the backward search is reassuring, but its numbers are small.
 
-Six other events from this search were posted earlier by others and are credited in the Zenodo package (doi.org/10.5281/zenodo.25856453). A spectrum or a second event would help most.
+Six other events from this search were posted earlier by others and are credited in the Zenodo package (doi.org/10.5281/zenodo.25886363). A spectrum or a second event would help most.
 
 ## Corrections
 - 2027-01-01: The F146 magnitude was corrected from 20.13 to 19.75. The first value counted only the light inside a small circle. The percent change, times and position are unchanged. The likely type of star and distance were added, and the discussion now covers how much energy the event would need.
