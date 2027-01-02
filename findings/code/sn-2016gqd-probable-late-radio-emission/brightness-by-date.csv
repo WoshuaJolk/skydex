@@ -1,0 +1,26 @@
+date_start,date_end,telescope,frequency_MHz,kind,brightness_microJy,error_microJy,scale,used,remark
+1999-11,2000-01,VLA,1400,list's limit,<80,,own,yes,"not in the list of Bondi et al. 2003; the 30 nearest lone, compact sources of like brightness are all in it"
+2013-11,2015-04,VLA,1500,list's limit,<80,,own,yes,"not in the list of Heywood et al. 2020 (1-2 GHz); the 30 nearest lone, compact sources of like brightness are all in it"
+2018-10-08,2018-10-13,MeerKAT Early Science,1200,measured,69,10,MeerKAT 1.2 GHz scale,yes,read in the picture; error = how far sources of 55-95 microJy differ between the two MeerKAT data sets
+2018,2021,MeerKAT MIGHTEE DR1,1200,measured,294,3,MeerKAT 1.2 GHz scale,yes,"peak in the public list, all dates together; the error is the list's own and leaves out the scale"
+2019,2021,MeerKAT MIGHTEE DR1,1200,estimate,330-370,not known,MeerKAT 1.2 GHz scale,yes,the row above with the share of 2018 taken off; depends on how the visits are weighted
+2019-12,2021-10,GMRT (superMIGHTEE),650,measured,124,12,own,yes,peak in the public list; the error is the list's own; dates from GMRT's schedule for programmes 37_031 and 40_044
+2017-11-30,2025-12-14,VLA (VLASS),3000,measured,135,62,own,yes,"not detected (about 2 times the noise); four pictures added (2017, 2020, 2023, 2025)"
+2021-03-06,2021-03-06,ASKAP SB24132,943,measured,253,46,MeerKAT 1.2 GHz scale,yes,
+2021-03-06,2021-03-06,ASKAP SB24133,943,measured,202,56,MeerKAT 1.2 GHz scale,yes,
+2021-03-07,2021-03-07,ASKAP SB24177,943,measured,237,47,MeerKAT 1.2 GHz scale,yes,
+2021-03-07,2021-03-07,ASKAP SB24178,943,measured,340,66,MeerKAT 1.2 GHz scale,no,left out: its neighbouring sources scatter by more than the 25 in 100 fixed beforehand
+2021-07-17,2021-07-17,ASKAP SB28808,1367,measured,675,65,MeerKAT 1.2 GHz scale,yes,
+2021-11-11,2021-11-11,ASKAP SB33460,943,measured,328,54,MeerKAT 1.2 GHz scale,yes,
+2021-11-13,2021-11-13,ASKAP SB33509,943,measured,330,43,MeerKAT 1.2 GHz scale,yes,
+2022-11-25,2022-11-25,ASKAP SB45825,855,measured,247,62,MeerKAT 1.2 GHz scale,no,"left out: its noise, 76 microJy, is over the limit of 60 fixed beforehand"
+2023-12-11,2023-12-11,ASKAP SB55326,943,measured,315,46,MeerKAT 1.2 GHz scale,yes,
+2024-08-19,2024-08-19,ASKAP SB64929,943,measured,400,54,MeerKAT 1.2 GHz scale,yes,
+2026-05-20,2026-05-20,ASKAP SB84621,943,measured,501,57,MeerKAT 1.2 GHz scale,no,left out: its neighbouring sources scatter by more than the 25 in 100 fixed beforehand
+2026-06-01,2026-06-01,ASKAP SB85235,943,measured,362,47,MeerKAT 1.2 GHz scale,yes,
+2026-07-24,2026-07-24,ASKAP SB86906,943,measured,565,66,MeerKAT 1.2 GHz scale,yes,
+2026-08-06,2026-08-06,ASKAP SB87303,943,measured,475,55,MeerKAT 1.2 GHz scale,yes,
+2026-08-17,2026-08-17,ASKAP SB87600,943,measured,389,52,MeerKAT 1.2 GHz scale,yes,
+2026-08-29,2026-08-29,ASKAP SB87876,943,measured,387,57,MeerKAT 1.2 GHz scale,no,left out: its neighbouring sources scatter by more than the 25 in 100 fixed beforehand
+2026-09-12,2026-09-12,ASKAP SB88287,943,measured,458,55,MeerKAT 1.2 GHz scale,yes,
+2026-11-13,2026-11-13,ASKAP SB89987,943,measured,410,54,MeerKAT 1.2 GHz scale,yes,
