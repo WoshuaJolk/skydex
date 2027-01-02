@@ -1,0 +1,6 @@
+object,mid_time_utc,ra_deg,dec_deg,motion_east_arcsec_per_h,motion_north_arcsec_per_h,magnitude_f146_ab,images,hours,scatter_east_arcsec,scatter_north_arcsec,added_images_score,reversed_path_score,why_left_out
+unmatched 6,2026-09-30T00:14:05,267.840013,-29.375347,72.47,4.3,24.09,6,1.71,0.094,0.068,4.0,1.0,too weak when its images are added
+unmatched 7,2026-09-30T00:14:05,267.973589,-29.204924,47.07,4.45,24.01,8,1.71,0.052,0.023,6.5,2.1,"probably the catalogued asteroid 2023 TR152 (400 arcsec away, same motion to 0.1 arcsec/h, same brightness)"
+unmatched 9,2026-09-30T00:20:18,267.620022,-29.495215,39.37,7.88,23.83,8,1.66,0.059,0.022,13.7,2.5,"probably the catalogued asteroid 2015 HJ423 (870 arcsec away, same motion to 0.2 arcsec/h, same brightness)"
+unmatched 13,2026-09-29T23:16:36,268.181657,-28.462111,30.73,-1.08,24.09,9,3.44,0.063,0.047,7.3,6.2,its reversed path scored almost as high (6.2 against 7.3)
+unmatched 20,2026-09-30T00:52:35,267.919632,-28.774639,41.62,7.66,24.03,7,1.06,0.058,0.025,2.9,1.8,too weak when its images are added
