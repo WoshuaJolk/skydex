@@ -4,7 +4,7 @@ name: "15 close star pairs from Gaia speeds"
 batch_count: 15
 short_description: "Each star swings to and fro in 0.64 to 9.2 days, pulled by a partner we do not see; TESS sees the star stretched"
 subtitle: "lead star: Gaia DR3 5824946904442769664, G = 12.36"
-claim: "15 stars are very likely close pairs. Gaia's own dated speeds show each star swinging to and fro with one period between 0.64 and 9.2 days, and TESS brightness, measured separately, has the same period and is darkest when the two stars line up. Two of them also show eclipses. The partner is not seen; it may be a faint ordinary star."
+claim: "15 stars are very likely close pairs. Gaia's own dated speeds show each star swinging to and fro with one period between 0.64 and 9.2 days, and TESS brightness, measured separately, has the same period and is darkest when the two stars line up. Two of them also show eclipses. The partner is not seen; it may be a faint ordinary star. For 13 of them we found no earlier report as a close pair in the lists read; nos. 4 and 7 had been named before as candidates, without a period (Jack 2019; Bashi and Tokovinin 2024)."
 claim_type: new candidate
 kind: binary-star
 uat:
@@ -39,6 +39,9 @@ summary_rows:
   - label: pairs
     value: "15"
     dim: "from a search of Gaia DR4 speeds; each checked by itself"
+  - label: named before as a close pair
+    value: "2 of 15"
+    dim: "nos. 4 and 7, as candidates without a period (Jack 2019; Bashi and Tokovinin 2024); for 13 we found no earlier report in the lists read"
   - label: periods
     value: "0.64 to 9.2 days"
     dim: "speeds and light fitted together"
@@ -276,37 +279,39 @@ data:
   release: "Gaia DR4 epoch speeds and brightness; TESS full-frame images"
   usage_rules: "Public data"
 known_check:
-  date: "2026-12-31"
+  date: "2027-01-02"
   sources:
-    - "All VizieR tables by position for each star (South African mirror, 5 arcseconds)"
-    - "SIMBAD by position (South African mirror) and today's VSX by position"
-    - "Gaia DR4 and DR3 orbit, eclipse and period tables, OpenOrbit (El-Badry et al. 2026), SB9, whole ASAS-SN variable list, IJspeert et al. 2024, Prsa et al. 2022, Czavalinga et al. 2023, Kostov et al. 2025, Green et al. 2023, GALAH and APOGEE double-star lists"
+    - "All VizieR tables by position for each star (South African mirror, 5 arcseconds, 2026-12-31; every filled table read again on 2027-01-02)"
+    - "VSX by position, 2027-01-02; SIMBAD by position (South African mirror), 2026-12-31, and by Gaia number, 2027-01-02"
+    - "Gaia DR4 and DR3 orbit, eclipse and period tables, OpenOrbit (El-Badry et al. 2026), SB9, whole ASAS-SN variable list, IJspeert et al. 2024, Prsa et al. 2022, Czavalinga et al. 2023, Kostov et al. 2025, Green et al. 2023, GALAH, APOGEE and LAMOST double-star lists"
     - "Skydex by number and place"
     - "ATLAS catalog of candidate variable stars (Heinze et al. 2018, table 4), all 15 stars by place, looked up again on 2027-01-02"
-  result: "We found no earlier report of these 15 as pairs with these periods. Light periods of some of them had been published before, among them those of nos. 2 and 4 in the ATLAS catalog (Heinze et al. 2018); these and other earlier hints are named below. Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files."
+    - "RAVE DR6 classes and GALAH DR4 flags for double stars, 2027-01-02"
+    - "Gaia DR4 orbit, multiple-star and variability tables, read for all 15 on 2027-01-02"
+  result: "For 13 of the 15 we found no earlier report as a close pair in the lists read. Two had been named before as candidates, without a period: no. 4 as a double star (Jack 2019) and no. 7 as a triple with a close inner pair (Bashi and Tokovinin 2024). We found none of the 15 periods published as the orbit of a pair. Light periods of some of them had been published before, among them those of nos. 2 and 4 in the ATLAS catalog (Heinze et al. 2018); these and other earlier hints are named below. Not checked: SIMBAD by position in the repeat of 2 January 2027, because it did not answer (last done on 31 December 2026). Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files."
 ---
 
 ## Plain-language summary
 Gaia measured the speed of each of these stars again and again for years. Each star comes towards us and goes away from us in a steady rhythm, as a star does when a close partner pulls it around. The partner is not seen. NASA's TESS shows the brightness changing in step: the pull stretches the star, so it looks a little fainter twice per orbit, when the two stars line up. In two of the pairs one star also passes in front of the other.
 
 ## The pairs
-| No. | Gaia DR3 | G | Period, days | Speed swing K, km/s | Light wave, half size, percent | TESS months with the wave |
-|---|---|---|---|---|---|---|
-| 1 | 5824946904442769664 | 12.36 | 2.00640 | 46.7 ± 4.7 | 0.72 | 8 of 8 |
-| 2 | 6171357800893623168 | 12.70 | 9.21070 | 53.8 ± 6.3 | 2.78 | 4 of 4 |
-| 3 | 5714104793610052992 | 11.28 | 3.16585 | 68.2 ± 5.8 | 0.14 | 6 of 6 |
-| 4 | 3478609874069522176 | 11.81 | 0.64269 | 55.1 ± 8.7 | 1.14 | 5 of 5 |
-| 5 | 5597895584301822592 | 12.08 | 6.97602 | 62.3 ± 8.6 | 0.16 | 6 of 7 |
-| 6 | 1865081134457291520 | 11.91 | 3.23519 | 49.8 ± 7.0 | 0.77 | 3 of 3 |
-| 7 | 3177320018494843136 | 11.61 | 5.58888 | 57.6 ± 4.9 | 0.07 | 5 of 6 |
-| 8 | 5600910655656483200 | 13.23 | 3.99555 | 67.4 ± 11.0 | 0.64 | 8 of 8 |
-| 9 | 5847441159984444672 | 11.19 | 1.54238 | 43.8 ± 3.3 | 0.10 | 9 of 9 |
-| 10 | 461443903241329280 | 11.61 | 0.73133 | 34.1 ± 2.5 | 0.27 | 5 of 5 |
-| 11 | 529719074198782464 | 13.06 | 1.00584 | 63.1 ± 8.5 | 0.47 | 5 of 5 |
-| 12 | 5341205386387230464 | 12.99 | 2.09745 | 72.7 ± 13.5 | 0.37 | 9 of 9 |
-| 13 | 5630938489997362688 | 11.01 | 1.89128 | 39.1 ± 3.2 | 1.00 | 6 of 6 |
-| 14 | 6397807649472535552 | 12.28 | 3.45527 | 38.9 ± 7.7 | 1.36 | 11 of 11 |
-| 15 | 5830892822804847104 | 12.35 | 1.50344 | 26.0 ± 5.7 | 0.14 | 5 of 5 |
+| No. | Gaia DR3 | G | Period, days | Speed swing K, km/s | Light wave, half size, percent | TESS months with the wave | Named before as a close pair |
+|---|---|---|---|---|---|---|---|
+| 1 | 5824946904442769664 | 12.36 | 2.00640 | 46.7 ± 4.7 | 0.72 | 8 of 8 | not found in the lists read |
+| 2 | 6171357800893623168 | 12.70 | 9.21070 | 53.8 ± 6.3 | 2.78 | 4 of 4 | not found in the lists read |
+| 3 | 5714104793610052992 | 11.28 | 3.16585 | 68.2 ± 5.8 | 0.14 | 6 of 6 | not found in the lists read |
+| 4 | 3478609874069522176 | 11.81 | 0.64269 | 55.1 ± 8.7 | 1.14 | 5 of 5 | candidate, no period: Jack 2019 |
+| 5 | 5597895584301822592 | 12.08 | 6.97602 | 62.3 ± 8.6 | 0.16 | 6 of 7 | not found in the lists read |
+| 6 | 1865081134457291520 | 11.91 | 3.23519 | 49.8 ± 7.0 | 0.77 | 3 of 3 | not found in the lists read |
+| 7 | 3177320018494843136 | 11.61 | 5.58888 | 57.6 ± 4.9 | 0.07 | 5 of 6 | candidate, no period: Bashi and Tokovinin 2024 |
+| 8 | 5600910655656483200 | 13.23 | 3.99555 | 67.4 ± 11.0 | 0.64 | 8 of 8 | not found in the lists read |
+| 9 | 5847441159984444672 | 11.19 | 1.54238 | 43.8 ± 3.3 | 0.10 | 9 of 9 | not found in the lists read |
+| 10 | 461443903241329280 | 11.61 | 0.73133 | 34.1 ± 2.5 | 0.27 | 5 of 5 | not found in the lists read |
+| 11 | 529719074198782464 | 13.06 | 1.00584 | 63.1 ± 8.5 | 0.47 | 5 of 5 | not found in the lists read |
+| 12 | 5341205386387230464 | 12.99 | 2.09745 | 72.7 ± 13.5 | 0.37 | 9 of 9 | not found in the lists read |
+| 13 | 5630938489997362688 | 11.01 | 1.89128 | 39.1 ± 3.2 | 1.00 | 6 of 6 | not found in the lists read |
+| 14 | 6397807649472535552 | 12.28 | 3.45527 | 38.9 ± 7.7 | 1.36 | 11 of 11 | not found in the lists read |
+| 15 | 5830892822804847104 | 12.35 | 1.50344 | 26.0 ± 5.7 | 0.14 | 5 of 5 | not found in the lists read |
 
 ## Evidence
 - **Speeds.** For every star the listed period was the best one between 0.25 and 300 days. In 1,000 shuffles of the speeds of each star none did as well. The first and the second half of the years give the same period and swing.
@@ -315,15 +320,17 @@ Gaia measured the speed of each of these stars again and again for years. Each s
 - **How sure.** We tested 30 pairs this way. Left out here: five that failed a test, three that others had already reported, one star that others see as pulsating, and six whose search for earlier reports is not finished. One or two of the 15 could still have another cause.
 
 ## What is not ours, and what others saw before
+- Of the 15, 13 have no earlier report as a close pair in the lists we read, and two (nos. 4 and 7) were named before as candidates, without a period. Not checked: the full texts in NASA ADS, and SIMBAD by position on 2 January 2027, when it did not answer (last done on 31 December 2026).
 - The speeds were measured by Gaia and the images by NASA TESS. We add the orbits from the speeds, the match of speeds and light, and the checks. Light periods of some of these stars had been published before, as named below.
 - No. 2: ATLAS (Heinze et al. 2018) published a light period of 9.1996 days for it before us, within 0.13 percent of our orbit. It puts the star in its catch-all class of irregular variables and does not call it a pair. The NGTS survey (Briegal et al. 2022) lists a light rhythm of 4.588 days, half of our orbit, as the turning of a star.
-- No. 4: ATLAS published a light period of 1.2854 days for it before us, twice our orbit; the strongest wave in its fit repeats every 0.6427 days, the same as our orbit, and a weaker one comes twice per orbit, as in the TESS light. It puts the star in the same catch-all class and does not call it a pair. It is also a known X-ray source (Chandra and eROSITA), as many fast close pairs are.
-- X-ray sources seen by eROSITA have been matched by others with nos. 9, 13 and 14.
-- Nos. 5 and 13: in the list of large-amplitude variables from Gaia DR2 (Mowlavi et al. 2021), without a period.
+- No. 4: ATLAS published a light period of 1.2854 days for it before us, twice our orbit; the strongest wave in its fit repeats every 0.6427 days, the same as our orbit, and a weaker one comes twice per orbit, as in the TESS light. It puts the star in the same catch-all class and does not call it a pair. Jack (2019) named it as a candidate double star before us, one of about 35,000, because its speeds from the RAVE survey differ from Gaia's; no period was given. The automatic class of both RAVE spectra (data release 6) is also "binary", and Maan et al. (2025) list it as an active single star or an interacting pair. It is also a known X-ray source (Chandra and eROSITA), as many fast close pairs are, and Gaia DR4 lists it as a flaring star.
+- X-ray sources have been matched by others with nos. 9, 13 and 14 (eROSITA) and no. 6 (Swift).
 - Nos. 5 and 6: listed by ATLAS as candidate variables of class "dubious", with trial periods that do not fit our orbits. The other 11 stars have no entry in this ATLAS table (all 15 looked up on 2 January 2027).
 - Green et al. 2023 searched nos. 4, 6, 8, 9, 10, 11, 13 and 14 for the same kind of light wave and their best period agrees with ours within 1 percent, but they did not choose them as candidates.
 - No. 1 has a neighbor 2.0 arcseconds away with the same distance and motion, already in a list of wide pairs (Hwang et al. 2022). So the system very likely has three stars.
-- No. 7: Gaia published in 2022 a much wider orbit of 665.5 days for this star. Our speeds show both: with that orbit added they fit clearly better (none of 4,000 shuffles does as well). So it is very likely a close pair with a third star far out. The wide orbit is Gaia's, the 5.59-day pair is ours.
+- No. 7: Gaia published in 2022 a much wider orbit of 665.5 days for this star. Our speeds show both: with that orbit added they fit clearly better (none of 4,000 shuffles does as well). So it is very likely a close pair with a third star far out. Bashi and Tokovinin (2024) named it before us as a candidate for just such a system, with a close inner pair, because its speeds change more than the wide orbit allows; they could not give the inner period. RAVE has one spectrum of it, and its automatic class there is between "normal" and "binary". The wide orbit is Gaia's and the earlier sign of an inner pair is theirs; we add the period of 5.59 days.
+- Nos. 11 and 14: Gaia DR4 lists a much wider orbit for each, of about 1,892 and 293.5 days, from their motion on the sky. So each may be a close pair with a third star farther out. The wide orbits are Gaia's. They should move the speeds by only about 3 and 5 km/s, too little for the speeds to show, and taking them into account leaves our short periods as they are.
+- Gaia DR4's automatic classes, without periods: nos. 4, 10, 13 and 14 are called solar-like variables, which have spots. For no. 8 one of its two programs gives 55 percent to a star stretched by a partner, but Gaia assigns no class.
 - Kostov et al. 2025 list nos. 1 and 6 among their targets not yet examined.
 - No. 12: the automatic classes of Gaia DR3 (2022) call it a pulsating star, without a period. Its light is darkest at both line-ups of the orbit, which a pulsation would not follow.
 - For nos. 5, 7 and 15 the best light period of Green et al. 2023 is about half of ours; they did not choose them as candidates either.
@@ -338,3 +345,4 @@ Depth of checking 6 of 10. Strength of evidence 9 of 10 for nos. 1, 2, 3, 4, 5, 
 
 ## Corrections
 - 2027-01-02: The page said that ATLAS lists nos. 2 and 4 as irregular variables, but not that its catalog of 2018 already gives light periods for them that fit our orbits. These periods are now named and credited to Heinze et al. 2018. The line on what we add no longer claims the periods as such. Under Limitations we now say that some of these stars also show a changing wave once per orbit. Our measurements and scores have not changed.
+- 2027-01-02, second correction: We read every credit again. Added: no. 4 had been named as a candidate double star by Jack (2019), and no. 7 as a candidate triple with a close inner pair by Bashi and Tokovinin (2024), both without a period. Both entries were already in the answers we had saved before publishing, and we missed them. Also added: Gaia DR4 lists wider orbits for nos. 11 and 14; no. 6 has an X-ray source matched by others; and Gaia DR4's automatic classes. Removed: the page said that nos. 5 and 13 are in the list of Mowlavi et al. 2021. That was our mistake: the two entries in that list are other, fainter stars about 2 arcseconds away, not our stars. Our measurements and scores have not changed.
