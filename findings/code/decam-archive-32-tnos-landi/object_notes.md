@@ -774,3 +774,24 @@ On 2 January 2027 none of my observations had been published by the MPC. Most we
 An independent review by a second AI model (Codex) accepted SLLTNG80 as a candidate and asked for the measurement by half nights given above, before sending it to the MPC.
 
 **SLLTNX64 = 2022 PN47.** The published observations cover 6 nights, from 5 August to 20 September 2022, under the MPC program code of W. Fraser, in the same submission as the other Aquarius objects (number CSqW). That set was sent on 29 December 2026 at 01:39 UT. My positions of 2022 were sent on 30 December at 00:01 UT, and those of September 2023, which give the orbit, on 2 January 2027. It is now the 27th independent discovery in Aquarius.
+
+## Added on 2 January 2027, thirty-sixth update
+
+**SLLTNG81, a second candidate in the field of Abell 2670.** It comes from the same public DECam images as SLLTNG80 (programme 2014B-0608). The search of this field is now complete: all 25 parts. It recovers 107 of 125 artificial objects of magnitude 25 or brighter.
+
+| Half night (UTC) | Exposures | Signal to noise | Magnitude |
+|---|---|---|---|
+| 20 August, first half | 8 | 9.6 | 25.1 |
+| 20 August, second half | 7 | 8.2 | 25.3 |
+| 21 August, first half | 8 | 4.9 | 25.5 |
+| 21 August, second half | 7 | 4.6 | 25.3 |
+| 22 August, first half | 4 | 5.2 | 24.9 |
+| 22 August, second half | 4 | 4.9 | 25.2 |
+
+- **Checks.** All the images together give 15 times the noise. The best of 48 places around it, measured in the same way, gives 4.0. One motion fits the six positions (chi-square 10.6 for 7 degrees of freedom).
+- **Measured again in two other ways.** With a search area twice as wide in each direction, the six positions do not change. With the fixed stars taken only from the other nights, they move by 0.28 arcsec at most.
+- **Distance.** The bound orbits that fit are mostly between 40 and 60 au. Two days are not enough for an orbit.
+- **Already known?** I found no match in the observations published by the MPC for the same hours, in the isolated tracklets, in the lists of Huang et al., Cerati and Giorgi, or in the tables on Skydex. The nearest object in the MPC orbit catalogue is 2002 PQ149, 79 arcminutes away. It was followed for three months only, so I tried to fit one orbit to both. No orbit fits, and the same is true for SLLTNG80.
+- **Other signals.** I measured the 36 best signals of this field in the same way. SLLTNG80 and SLLTNG81 are the only two that pass. The other 34 are seen on one night at most, or change strongly in brightness between nights.
+
+An independent review by a second AI model (Codex) accepted SLLTNG81 as a candidate without an orbit. It asked for the two new measurements given above before sending it to the MPC.
