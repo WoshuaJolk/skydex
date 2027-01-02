@@ -1,0 +1,9 @@
+{"written": "2027-01-01",
+ "pn_rate_if_on": {"thin": 1.00, "medium": 0.93, "thick": 0.65},
+ "luminosity_if_on": 5.3e43,
+ "note": "EPIC-pn counts per second, 0.3-2 keV, on axis, for the spectrum and brightness Swift saw between the flares (2220 counts, June 2023 to March 2024). 5 July 2026 is 782 days after the second flare began; 493 to 826 days after the first began, the X-rays were on.",
+ "scenarios": [
+  {"name": "X-rays on", "lo": 0.2, "hi": 100, "meaning": "gas is falling in steadily, as at the same time after the first flare: what an exact repeat of the cycle needs. Two unrelated stars can also do this"},
+  {"name": "X-rays weak", "lo": 0.0000001, "hi": 0.2, "meaning": "a thinner or partly covered disc; not an exact repeat of 2022-2024"},
+  {"name": "X-rays off", "lo": -1, "hi": 0.0000001, "meaning": "no inner disc, or one fully hidden; an exact repeat of 2022-2024 is ruled out"}],
+ "ultraviolet": "If the disc is back, the Optical Monitor should see the galaxy near AB 21.3 at 225 nm (11 microjansky); if not, near 22.4 (4 microjansky)."}
