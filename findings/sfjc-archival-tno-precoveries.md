@@ -214,7 +214,7 @@ data:
   release: "Public archive data as of 2026"
   usage_rules: "Public archival data; credit to the original programmes and NOIRLab"
 known_check:
-  date: "2027-01-01"
+  date: "2027-01-02"
   sources:
     - "MPC orbits (MPCORB) of the designated bodies"
     - "Skydex positions"

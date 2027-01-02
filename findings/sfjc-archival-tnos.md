@@ -1,9 +1,9 @@
 ---
 id: "sfjc-archival-tnos"
 name: "SDO Hunter Phoenix (lead: SFJC0010)"
-batch_count: 37
-short_description: "37 faint worlds beyond Neptune found by one amateur in public telescope archives"
-claim: "37 trans-Neptunian object candidates found in archival DECam images (plus CFHT MegaCam and VST where available), each measured on 3-6 nights over 4.2-86 days, at 32-54 AU, none identified with a known or posted object (an identification needs a chance coincidence below 1%); 36 of 37 submitted to the MPC."
+batch_count: 40
+short_description: "40 faint worlds beyond Neptune found by one amateur in public telescope archives"
+claim: "40 trans-Neptunian object candidates found in archival DECam images (plus CFHT MegaCam and VST where available), each measured on 3-6 nights over 4.2-86 days, at 32-54 AU, none identified with a known or posted object (an identification needs a chance coincidence below 1%); 39 of 40 submitted to the MPC."
 claim_type: "new discovery"
 status: "candidate"
 kind: "trans-neptunian-object-candidates"
@@ -58,9 +58,12 @@ identifiers:
   - "SFJC0050 (MPC trkSub S04010A)"
   - "SFJC0051 (MPC trkSub S13837D)"
   - "SFJC0052 (MPC trkSub SPD52A)"
+  - "SFJC0053 (MPC trkSub SSP2B)"
+  - "SFJC0054 (MPC trkSub SSP3D)"
+  - "SFJC0055 (MPC trkSub SSP3E)"
 summary_rows:
   - label: "objects"
-    value: "37 TNO candidates"
+    value: "40 TNO candidates"
     dim: "3-6 nights over 4.2-86 days each, 2003-2025"
   - label: "distances"
     value: "32-54 AU from the Sun"
@@ -69,10 +72,10 @@ summary_rows:
     value: "SFJC0010: 54.4 AU, i 15.1 deg"
     dim: "4 nights over 58 days, 2021"
   - label: "MPC"
-    value: "36 of 37 submitted (Dec 2026-Jan 2027)"
-    dim: "36 waiting for the MPC to verify our archival station code; the rest not yet"
+    value: "39 of 40 submitted (Dec 2026-Jan 2027)"
+    dim: "39 waiting for the MPC to verify our archival station code; the rest not yet"
 viewer_data:
-  export_pill: "37 TNO candidates · archival DECam · SDO Hunter Phoenix"
+  export_pill: "40 TNO candidates · archival DECam · SDO Hunter Phoenix"
   orbits_file: "findings/code/sfjc-archival-tnos/catalog.csv"
   el:
     a: 50.11724
@@ -171,6 +174,12 @@ reproduce:
       label: "SFJC0051: ADES 2022 positions as submitted to the MPC (2027-01-01T09:04:32.316_0000CU0l)"
     - path: "findings/code/sfjc-archival-tnos/ades/SFJC0052.psv"
       label: "SFJC0052: ADES 2022 positions as submitted to the MPC (2027-01-01T16:28:41.793_0000CU9g)"
+    - path: "findings/code/sfjc-archival-tnos/ades/SFJC0053.psv"
+      label: "SFJC0053: ADES 2022 positions as submitted to the MPC (2027-01-01T16:56:24.069_0000CU9o)"
+    - path: "findings/code/sfjc-archival-tnos/ades/SFJC0054.psv"
+      label: "SFJC0054: ADES 2022 positions as submitted to the MPC (2027-01-01T17:29:33.685_0000CUA9)"
+    - path: "findings/code/sfjc-archival-tnos/ades/SFJC0055.psv"
+      label: "SFJC0055: ADES 2022 positions as submitted to the MPC (2027-01-01T17:12:04.225_0000CU9x)"
     - path: "findings/code/sfjc-archival-tnos/timestamps/2026-12-12_list.txt"
       label: "Dated fingerprint list of 2026-12-12"
     - path: "findings/code/sfjc-archival-tnos/timestamps/2026-12-14_list.txt"
@@ -200,17 +209,17 @@ data:
   release: "Public archive data as of 2026"
   usage_rules: "Public archival data; credit to the original programmes and to NOIRLab, CADC and ESO"
 known_check:
-  date: "2027-01-01"
+  date: "2027-01-02"
   sources:
     - "MPC orbit file (MPCORB) and unlinked-observation file (ITF), JPL"
     - "Skydex positions and orbits, including Cerati's GCT catalogue and web list"
     - "GitHub, Zenodo, Hugging Face and arXiv postings"
-  result: "No identification with a known or posted object at a chance below 1%. Objects matched to another searcher's posting are left out. Open possible matches or remarks are stated under Results: SFJC0046, SFJC0051, SFJC0052."
-reported_to: "MPC: 36 of 37 submitted in December 2026 to January 2027 (submission IDs and states in catalog.csv); 36 held by the MPC pending verification of our archival station code. The other 1: not yet."
+  result: "No identification with a known or posted object at a chance below 1%. Objects matched to another searcher's posting are left out. Open possible matches or remarks are stated under Results: SFJC0046, SFJC0051, SFJC0052, SFJC0053, SFJC0054, SFJC0055."
+reported_to: "MPC: 39 of 40 submitted in December 2026 to January 2027 (submission IDs and states in catalog.csv); 39 held by the MPC pending verification of our archival station code. The other 1: not yet."
 ---
 
 ## Plain-language summary
-These are 37 small icy bodies orbiting the Sun beyond Neptune, found by one amateur in old images from public telescope archives. None was in any public list when checked; each was seen on at least three nights over four days or more, enough to show how far away it is.
+These are 40 small icy bodies orbiting the Sun beyond Neptune, found by one amateur in old images from public telescope archives. None was in any public list when checked; each was seen on at least three nights over four days or more, enough to show how far away it is.
 
 ## Introduction
 Public archives of large survey cameras hold many faint trans-Neptunian objects that nobody has reported. This entry lists every SDO Hunter Phoenix candidate whose positions span four days or more. It is updated in place as arcs grow and new candidates pass their checks.
@@ -219,13 +228,19 @@ Public archives of large survey cameras hold many faint trans-Neptunian objects 
 Archival DECam images (and CFHT MegaCam and VST images where available) are shifted and stacked along trial motions of distant bodies, night by night. A candidate must recur on several nights along one orbit and look like a point source on each night's stack. Positions and magnitudes are measured on the stacks against Gaia DR3. A match to a known or posted body counts only when chance gives it under 1%.
 
 ## Results
-The 37 candidates were seen in 2003-2025 on 3-6 nights over 4.2-86 days. They lie 32-54 AU from the Sun, with H_r 6.8-9.8 (about 40-260 km across for albedos 0.15-0.05). The lead object, SFJC0010, is 54 AU away. 36 have been submitted to the MPC. Orbits with their ranges are in catalog.csv, and positions in ades/.
+The 40 candidates were seen in 2003-2025 on 3-6 nights over 4.2-86 days. They lie 32-54 AU from the Sun, with H_r 6.8-9.8 (about 40-260 km across for albedos 0.15-0.05). The lead object, SFJC0010, is 54 AU away. 39 have been submitted to the MPC. Orbits with their ranges are in catalog.csv, and positions in ades/.
 
 SFJC0046: A possible match we could not settle: GCT0105 in G. Cerati's catalog of trans-Neptunian objects from archival images. Its orbit, from a single night, puts it near our object's orbital plane and distance (about 35-36 au), while its inclination (21.5 deg) lies outside our range (17-20 deg). No positions or dates of GCT0105 are published, so the two cannot be compared directly.
 
 SFJC0051: The three positions of 1 January 2016 are single exposures (60 s, r), each detected at S/N 15-16 in a difference image made with a template from other nights; the positions of 6 and 8 January 2016 are stacks of 2-5 exposures (the wide gri filter, so no magnitudes).
 
 SFJC0052: All seven positions are single exposures of archival Subaru Hyper Suprime-Cam images of the HSC Subaru Strategic Program (Public Data Release 3): two or three exposures a night on 9 and 11 January and 5 April 2019, each detected at S/N 11-20; the body was first seen in DECam images of March 2017, too few a night to report.
+
+SFJC0053: All nine positions are single exposures of archival Subaru Hyper Suprime-Cam images of the HSC Subaru Strategic Program (Public Data Release 3), two or three a night on 8, 9 and 11 January and 4 February 2019, found by linking single-exposure detections. Two HSC tracklets among the MPC's unlinked detections (H369650, 15 March 2019; H293169, 5 April 2019) fit the same orbit; none of their positions is in our report.
+
+SFJC0054: All eight positions are single exposures of archival Subaru Hyper Suprime-Cam images of the HSC Subaru Strategic Program (Public Data Release 3), two a night on 4 December 2019 and 2, 20 and 22 January 2020, found by linking single-exposure detections. An HSC tracklet among the MPC's unlinked detections (H487960, made of exposures of 30 January 2020) fits the same orbit; none of its positions is in our report.
+
+SFJC0055: All six positions are single exposures of archival Subaru Hyper Suprime-Cam images of the HSC Subaru Strategic Program (Public Data Release 3), two a night on 20, 22 and 30 January 2020, found by linking single-exposure detections.
 
 ## Discussion
 These are candidates until someone confirms them independently. Arcs of weeks fix distance and inclination well but leave a and e loose, and arcs under a week leave them looser still: catalog.csv gives 10-90% ranges, and the orbit view shows one typical orbit for each. Some candidates are not listed yet: those still being compared with other searchers or observing teams, and those waiting to be measured. New images at the predicted places would confirm each orbit.
@@ -251,3 +266,4 @@ Every number in catalog.csv comes from the attached report files alone (two-body
 - 2027-01-01: added 1 objects (SFJC0050); MPC state updated for SFJC0048.
 - 2027-01-01: added 1 objects (SFJC0051).
 - 2027-01-01: added 1 objects (SFJC0052).
+- 2027-01-02: added 3 objects (SFJC0053, SFJC0054, SFJC0055); the observers' names corrected for SFJC0052 (as the image headers give them, without observing-site tags such as "@ Mitaka").

@@ -1,0 +1,42 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+! fRatio 2.2
+! pixelScale 0.168
+# software
+! astrometry hscPipe (HSC-SSP PDR3 single-visit processing)
+! objectDetection SDO Hunter (linking of single-visit detections)
+# comment
+! line Astrometry and photometry: the HSC-SSP PDR3 single-visit source catalogues (hscPipe),
+! line (continued) calibrated to Pan-STARRS1 DR2 (Aihara et al. 2022, PASJ 74, 247, sec. 5.1); PSF
+! line (continued) magnitudes (AB) in each exposure's own HSC filter, given under the band codes Pg
+! line (continued) Pr Pi Pz.
+! line Positions are from single exposures of archival images: one row per exposure, no stacking.
+! line Archival Subaru HSC images of the HSC Subaru Strategic Program, Public Data Release 3
+! line (continued) (HSC-SSP PDR3; Aihara et al. 2022, PASJ 74, 247).
+! line Subaru HSC programme(s): o18426 (nights MJD 58491, 58492, 58494); o19406 (nights MJD 58518).
+! line Observers as in the image headers: "Kikuta @ Mitaka" (MJD 58491); "Kobayashi, Kawana @
+! line (continued) Mitaka" (MJD 58492); "Ito, Liang @ Mitaka" (MJD 58494); "Kobayashi@Mitaka" (MJD
+! line (continued) 58518).
+! line obsTime = MJD-STR + EXPTIME/2 of each image header (UTC); HSC single-visit header times
+! line (continued) scatter by up to 5 s (rmsTime 1.2 s).
+! line ITF tracklets H293169 and H369650 (T09) fit the same orbit; none of their positions is in
+! line (continued) this file.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||SSP2B|CCD|T09|2019-01-08T13:17:59.881Z|167.119525|0.116205|0.06|0.06|1.2|1.724|PS1_DR2|23.224|0.029|Pi|PS1_DR2|||0.6|200||single exposure
+||SSP2B|CCD|T09|2019-01-08T14:36:16.667Z|167.118995|0.116242|0.06|0.06|1.2|1.776|PS1_DR2|23.180|0.027|Pi|PS1_DR2|||0.6|200||single exposure
+||SSP2B|CCD|T09|2019-01-09T12:35:30.009Z|167.110212|0.116890|0.06|0.06|1.2|1.520|PS1_DR2|23.145|0.038|Pi|PS1_DR2|||0.8|200||single exposure
+||SSP2B|CCD|T09|2019-01-09T13:33:44.661Z|167.109791|0.116926|0.06|0.06|1.2|1.562|PS1_DR2|23.203|0.036|Pi|PS1_DR2|||0.8|200||single exposure
+||SSP2B|CCD|T09|2019-01-11T13:09:26.737Z|167.089552|0.118889|0.06|0.06|1.2|1.601|PS1_DR2|23.012|0.034|Pz|PS1_DR2|||0.6|200||single exposure
+||SSP2B|CCD|T09|2019-01-11T14:13:04.118Z|167.089064|0.118946|0.06|0.06|1.2|1.629|PS1_DR2|22.956|0.032|Pz|PS1_DR2|||0.5|200||single exposure
+||SSP2B|CCD|T09|2019-01-11T15:11:44.909Z|167.088613|0.118994|0.06|0.06|1.2|1.493|PS1_DR2|23.052|0.040|Pz|PS1_DR2|||0.6|200||single exposure
+||SSP2B|CCD|T09|2019-02-04T12:24:23.575Z|166.735943|0.197419|0.06|0.06|1.2|1.259|PS1_DR2|24.438|0.063|Pg|PS1_DR2|||1.0|150||single exposure
+||SSP2B|CCD|T09|2019-02-04T13:15:35.664Z|166.735266|0.197593|0.06|0.06|1.2|1.417|PS1_DR2|24.277|0.046|Pg|PS1_DR2|||0.8|150||single exposure
