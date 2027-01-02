@@ -168,6 +168,8 @@ The joint fit gives a spacing of 0.8400170 +/- 0.0000002 d and a reference minim
 ## Discussion
 The orbital period could be 1.68 d with similar eclipses or 0.84 d with a faint or unseen secondary eclipse. TESS depths depend on the assumed target brightness. Blending remains possible.
 
-The reported Gaia orbit is a catalogue input. To check it, run `SELECT * FROM gaiadr4.nss_two_body_orbit WHERE source_id = 6240909779729601792` in the Gaia Archive. We could not independently retrieve that row during review. The fitted timing amplitude is 3.2 +/- 0.7 min, but 3 of 40 random orientations and phases fit at least as well. Timing alone does not establish a triple. Resolved imaging and radial velocities could test the association.
+The submitter retrieved the Gaia DR4 Orbital solution on 2027-01-01 with `SELECT * FROM gaiadr4.nss_two_body_orbit WHERE source_id = 6240909779729601792`. The supplied extract gives a period of 1152.534 +/- 16.595 d, eccentricity 0.673 +/- 0.129 and inclination 86.95 +/- 4.00 degrees. The photocentre semimajor axis is 1.363 +/- 0.227 mas with catalogue significance 5.99. The parallax is 9.423 +/- 0.084 mas. We did not independently retrieve the row during review.
+
+The outer orbit is consistent with an edge-on view. The mutual inclination remains unknown. The fitted timing amplitude is 3.2 +/- 0.7 min, but 3 of 40 random orientations and phases fit at least as well. Timing alone does not establish a triple. Resolved imaging and radial velocities could test the association.
 
 *AI disclosure. Claude (Anthropic) performed the original search and analysis. ChatGPT (OpenAI) checked the supplied light curves and revised the submission.*
