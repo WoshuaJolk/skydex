@@ -135,7 +135,7 @@ We also tested 69 Gaia DR4 visits for an orbit of 4.79 years.
 ## Results
 The published times drift from -4 minutes in 2015 to -99 minutes in July 2021; only two of them are from before 2019. The next one, in January 2022, is at +98 minutes. That is a jump of 197 minutes in 165 days. Half a cycle is 214.7 minutes, and the drift seen on both sides of the gap accounts for most of the rest.
 
-Our own times cross the gap without a jump. The published times before October 2021 lie 214 minutes from the curve fitted to our times. After half a cycle is taken off their numbers, they lie 1 minute from it.
+Our own times cross the gap without a jump. The published times before October 2021 lie 214 minutes from the curve fitted to our times. After half a cycle is taken off their numbers, they lie a median of 1 minute from it, with a scatter of about 5 minutes.
 
 With this one change the published list gives a period change of -1.5e-6 days per year without a cycle. With a 4.79-year cycle added, its size is 2.0 +- 0.3 minutes and the period change is -1.7e-6. The scatter falls from 18 to under 4 minutes. The attached script uses one middle value per 3 days, which gives a cycle of 65.9 minutes as numbered; the full list gives 62.6. The scatters quoted here are for the 3-day values. Our times give 2.3 +- 0.7 minutes at 4.79 years. The published cycle, added to our times as a test, is recovered as 61.6 minutes.
 
@@ -155,3 +155,7 @@ We began with a test of two stars of the paper, G2161 and V702 Aurigae, and a ru
 The light curves were measured with other programs that are not attached, so the script starts from the measured times.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Stated that the 1 minute offset of the recounted times is a median, and added their scatter. No result changed.
