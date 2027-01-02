@@ -1,0 +1,7 @@
+object,motion_mas_yr,motion_error,predicted_shift_arcsec,margin_at_listed_place,margin_at_predicted_place,margin_at_opposite_place
+J0704+0818,227,54,3.0,154.4,175.4,28.2
+J0225-4438,148,49,3.0,106.4,176.1,24.8
+J0311-6734,173,40,2.7,564.7,843.3,144.3
+J1547-8401,109,30,1.5,280.9,362.5,161.0
+J0741-4429,90,35,1.7,440.9,656.6,216.4
+J1153-8227,158,36,2.7,339.8,714.8,52.3

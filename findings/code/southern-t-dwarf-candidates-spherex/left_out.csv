@@ -1,0 +1,6 @@
+object,name,ra_deg,dec_deg,type,W2_allwise,margin,margin_over_L9,signal,reason
+J0453-4354,WISEA J045319.49-435415.4,73.33121,-43.9043,T3,16.13,229,220,21.6,"Already in the Dark Energy Survey list of dal Ponte et al. 2023, as a T4 at 52 pc from its colours"
+J0327-3129,WISEA J032739.00-312912.9,51.9125,-31.48693,T4,16.18,88,241,17.0,"Margin below 100, and an orange star is about 4 arcsec away"
+J0435-4143,WISEA J043540.58-414344.4,68.91911,-41.72901,T2,16.18,70,58,14.9,"Margin below 100, and the type could be anything from L9 to T3"
+J0650-0314,WISEA J065008.82-031447.1,102.53678,-3.24642,T3,15.63,58,46,19.0,"Margin below 100, and our first visual check was doubtful"
+J0155+5604,WISEA J015529.84+560409.8,28.87436,56.0694,T0,15.55,20,9,18.2,Just at the pass mark; probably at the border between L and T
