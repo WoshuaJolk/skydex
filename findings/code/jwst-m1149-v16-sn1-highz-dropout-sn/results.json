@@ -1,0 +1,93 @@
+{
+  "id": "jwst-m1149-v16-sn1-highz-dropout-sn",
+  "designation": "M1149-V16-SN1",
+  "coords_icrs": {
+    "ra_deg": 177.466488,
+    "dec_deg": 22.515782,
+    "epoch_mjd_peak": 60092.6
+  },
+  "field": "MACS J1149.5+2223 North Parallel (GTO-1199 v16 / GTO-4552)",
+  "peak_epoch_utc": "2023-05-28 to 2023-06-10",
+  "vanished_epoch_utc": "2025-06-09",
+  "baseline_years": 2.03,
+  "photometry_summary": {
+    "F150W_2023_simultaneous_nJy": 1.38,
+    "F150W_2023_sigma_nJy": 1.67,
+    "F150W_2023_snr": 0.83,
+    "F150W_2023_2sig_AB": 30.09,
+    "F356W_2023_nJy": 11.95,
+    "F356W_2023_sigma_nJy": 0.84,
+    "F356W_2023_snr": 14.27,
+    "F356W_2023_AB": 28.71,
+    "F360M_2025_nJy": -0.72,
+    "F360M_2025_sigma_nJy": 1.99,
+    "F360M_2025_snr": -0.36,
+    "F360M_2025_2sig_AB": 29.9,
+    "delta_F356W_F360M_nJy": 12.67,
+    "delta_F356W_F360M_sigma_nJy": 2.16,
+    "delta_F356W_F360M_snr": 5.87,
+    "simultaneous_F150W_minus_F356W_2sig_gt_mag": 1.38,
+    "fade_F356W_to_F360M_2sig_gt_mag": 1.19,
+    "lw_2023_weighted_mean_nJy": 11.42
+  },
+  "stage2_summary": {
+    "exposures_2023_positive": 15,
+    "exposures_2023_total": 15,
+    "exposures_2025_positive": 0,
+    "exposures_2025_total": 6,
+    "dq_4194308_f200w_to_f410m": 0,
+    "dq_4194308_f444w_3x3_edge": 2,
+    "dq_32772_total": 0,
+    "fwhm_range_arcsec": [
+      0.139,
+      0.158
+    ]
+  },
+  "astrometry_13d": {
+    "n_field_anchors": 15,
+    "max_shift_8d_mas": 18.6,
+    "max_shift_12p5d_mas": 28.9,
+    "moving_counterpart_within_10arcsec_2025": 0,
+    "excluded_pm_arcsec_per_yr": 5.0
+  },
+  "sed_models_8band_2023": {
+    "pure_blackbody_av0": {
+      "chi2": 4.27,
+      "T_obs_K": 1433,
+      "example_z": 7.1,
+      "example_T_rest_K": 11604
+    },
+    "uv_blanketed_sn_best": {
+      "chi2": 3.94,
+      "z_best": 6.4,
+      "T_rest_K": 16000,
+      "lam_cut_um": 0.26,
+      "A_V": 0.5,
+      "M_048um_AB": -18.13,
+      "z_1sig_low_dust": [
+        4.0,
+        7.1
+      ],
+      "z_1sig_all_dust": [
+        1.2,
+        6.7
+      ]
+    },
+    "z_gt_10_lya_break_transient": {
+      "chi2": 4.88,
+      "z_best": 15.1,
+      "beta": -2.0,
+      "M_UV_AB": -19.41
+    }
+  },
+  "novelty_check_2027_01_02": {
+    "ned_5arcsec_matches": 0,
+    "ned_positive_control_3c273_rows": 20,
+    "mast_nirspec_matches": 0,
+    "tns_matches": 0,
+    "arxiv_matches": 0,
+    "skydex_head": "7cc182996",
+    "skydex_total_findings": 4557,
+    "skydex_nearest_arcsec": 417.5
+  }
+}
