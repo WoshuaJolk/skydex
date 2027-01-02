@@ -629,3 +629,26 @@ The first report belongs to the observers of 2025. The positions of July 2019 ar
 **SLLTNG71 is SLLTNV6.** I found SLLTNG71 in images of July 2019 when SLLTNV6 was known only from 2021. Later I followed SLLTNV6 back to the same nights and did not notice that it was the same object. The orbit of SLLTNV6, without its own July 2019 positions in the same filter, predicts the three positions of SLLTNG71 within 0.05, 0.06 and 0.09 arcseconds. In positions.csv they are now under SLLTNV6, marked as not used in the orbit because they come largely from the same images. The MPC received them under the name SLLTNG71.
 
 An independent review by a second AI model (Codex) repeated the calculations and agreed with both identifications. It pointed out that the July 2019 images were not an independent test for SLLTNG33.
+
+## Added on 2 January 2027, twenty-seventh update
+
+**Four new candidates of 2015 (SLLTNG76 to SLLTNG79).** They are in DECam images of Sextans. The images of 17 to 24 February 2015 are short exposures of 86 seconds, mostly in the g filter, from programme 2015A-0608, and those of 20 to 22 March 2015 are longer exposures in g and r from programme 2015A-0615. I added all the nights of a field along the possible slow motions, from about 30 au outwards, and then measured the best signals again night by night, without the stars.
+
+| Object | Magnitude | Signal to noise of all the nights | Nights with a position | Distance |
+|---|---|---|---|---|
+| SLLTNG76 | 24.7 | 21.6 in March, 11.9 in February | 17, 18, 19, 22 February; 20, 22 March | about 41 to 42 au |
+| SLLTNG77 | 23.7 | 20.2 | 17, 18, 19, 22 February | about 37 to 40 au |
+| SLLTNG78 | 24.5 | 9.9 | 17, 18, 19, 22 February | about 43 to 53 au |
+| SLLTNG79 | 24.5 | 9.9 | 17, 18, 19 February | about 50 to 63 au |
+
+The distances assume that the object is bound to the Sun and that its orbit is not extremely elongated. The nights are too few for an orbit, and the tilt is not known: for SLLTNG79 and SLLTNG78 the positions even allow orbits in the opposite direction. The magnitudes are brought to the r filter with an assumed colour.
+
+- **Checks.** For each object, 48 places around it, measured in the same way, give at most 3.2. These places did not go through the whole search, so they do not say how often the search itself produces a false object. I have not yet repeated the whole search on a sky with the motion reversed, which would tell.
+- **SLLTNG76** was found in March and then in February, close to where the March motion pointed. I left out 21 March, which is 0.7 arcseconds from the orbit of the other nights, and two weak nights, 20 and 24 February. I also looked in March 2014 and found nothing, but the images cover only part of the area and lose half of the artificial objects, so this says little.
+- **SLLTNG77** is the clearest: it has the same brightness on all four nights.
+- **SLLTNG78** is between 4.5 and 6.4 times the noise on each night. I looked for it in March 2015 and did not find it, but that test did not find the known objects either.
+- **SLLTNG79** is between 4.7 and 6.6 times the noise on three nights. On 22 February there is a weaker signal, slightly off the place, which I did not use.
+
+**Already known?** I compared the four with the MPC orbit catalogue, using the uncertainty of each orbit, with the observations published by the MPC for the same hours, with the isolated tracklets, with the lists of Huang et al., Cerati and Giorgi, and with the tables on Skydex of 2 January 2027. I found no match. As a control, the known object 2015 DP249, in the same images, is found by the MPC comparison. The teams that took these images have reported other objects from them, so they may already have seen these four without publishing them.
+
+An independent review by a second AI model (Codex) repeated several measurements and accepted the four as candidates. It advised against sending the positions to the MPC until they are measured again more carefully, and I follow that advice.
