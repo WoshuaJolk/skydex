@@ -96,6 +96,10 @@ reproduce:
     label: Original GALAH test
   - path: findings/code/gaia-dr4-active-dwarf-velocity-bias/halpha2.py
     label: Corrected H-alpha test
+  - path: findings/code/gaia-dr4-active-dwarf-velocity-bias/temperature.py
+    label: Temperature check added in the correction (not pre-registered)
+  - path: findings/code/gaia-dr4-active-dwarf-velocity-bias/temperature.csv
+    label: Colours and reference temperatures for that check
   repo: null
   data_inputs: "Gaia DR4 gaia_source and ap_emission (ESA TAP), APOGEE DR17 apogeeStar (SkyServer), GALAH DR4 mainstartable (Data Central TAP), Hunt & Reffert 2024 clusters (J/A+A/686/A42)"
 credit:
@@ -113,7 +117,8 @@ known_check:
   - arXiv searches on Gaia DR4 velocities, young and active stars
   - Gaia DR4 papers 2612.06191, 2612.02792, 2612.05093 and the ESA known-issues page
   - Kounkel et al. 2022, MNRAS 517, 1946 (arXiv 2209.14319)
-  result: "No earlier report of this offset found. Kounkel et al. reported large unexplained scatter, not an offset, in DR3 velocities of young stars. The DR4 velocity validation paper (Katz et al. 2026) was not public and could not be checked."
+  - Gagné et al. 2026 (arXiv 2602.15695), section IV.7.3
+  result: "Partly known. Gagné et al. 2026 reported a blueshift of up to about 1 km/s for K dwarfs in young associations in Gaia DR3, and suggested magnetic activity or gravitational redshift as possible reasons. No earlier report found for DR4, or of a test against other surveys with matched inactive stars. Kounkel et al. reported large unexplained scatter, not an offset, in DR3 velocities of young stars. The DR4 velocity validation paper (Katz et al. 2026) was not public and could not be checked."
 reported_to: "not yet"
 ---
 
@@ -124,7 +129,7 @@ Gaia measures how fast stars move towards or away from us, but for small, magnet
 I searched for young stars thrown out of 156 young clusters and found none: 10 young stars trace back to a cluster at 20 km/s or more, 13 head towards one, and chance predicts 11 and 11. With 270 usable young stars, that is too few to rule out a small number of ejections. The one star that passed the orbit cuts failed vetting because its Gaia velocity readings scatter by 235 km/s, so I tested Gaia's velocities for such stars.
 
 ## Methods
-I compared active dwarfs (`activityindex` ≥ 0.05, 3000–5600 K, within 1 kpc, quoted velocity error ≤ 3 km/s) with inactive ones (< 0.03) of the same brightness and temperature. Half the APOGEE stars suggested the offset and the other half tested it; GALAH then served as a third survey, with its prediction written down first. Errors allow for clustering on the sky.
+I compared active dwarfs (`activityindex` ≥ 0.05, 3000–5600 K, within 1 kpc, quoted velocity error ≤ 3 km/s) with inactive ones (< 0.03) of the same brightness and temperature. Half the APOGEE stars suggested the offset and the other half tested it; GALAH then served as a third survey, with its prediction written down first. Errors in the two main results allow for clustering on the sky; the others are plain bootstrap errors.
 
 ## Results
 The test half gives −0.91 ± 0.12 km/s, matching −0.93 ± 0.17 in the first half. Against APOGEE the offset grows with activity, to −2.3 ± 0.6 km/s for the most active stars. DR3 had a larger offset than DR4 for the same GALAH stars (−1.35 ± 0.24 against −0.75 ± 0.14).
@@ -138,6 +143,13 @@ The test half gives −0.91 ± 0.12 km/s, matching −0.93 ± 0.17 in the first 
 | Inactive against inactive | +0.01 ± 0.07 | 230 |
 
 ## Discussion
+Gagné et al. (2026) had already seen K dwarfs in young groups blueshifted by up to about 1 km/s in Gaia DR3, and named activity as one possible reason. This comparison shows that an offset remains in DR4. It is specific to Gaia: a real shift of the star's light, such as gravitational redshift, would appear in all three surveys and cancel.
+
+The size depends on Gaia's temperatures. Against APOGEE it is −0.36 ± 0.12 km/s for active stars that Gaia does not make hotter than APOGEE does, and −1.79 ± 0.19 where Gaia is at least 400 K hotter. Matching on both colour and temperature leaves 163 stars and −0.38 ± 0.16. GALAH shows no clear trend of this kind (−0.65 ± 0.15 with both matched). Wrong temperatures alone do not explain it: inactive stars that Gaia makes at least 200 K too hot show no offset (+0.03 ± 0.10 and −0.04 ± 0.07). These checks were added after publication and were not pre-registered.
+
 The cause is open. Activity, fast rotation and errors in Gaia's temperatures occur together in these stars. Gaia also measures activity after aligning each spectrum with its own velocity, so part of the link could run backwards: stars chosen by Hα show a smaller offset, and none where Gaia's index is low. My first Hα test selected the wrong end of the scale and failed; the table gives the corrected run.
 
 GALAH alone does not show the growth with activity. A test inside 14 clusters was too imprecise to help (0.02 ± 0.64 km/s). The offset is a sample median and should not be used to correct single stars, but 1 km/s moves a traced orbit by about 10 pc in 10 million years. Remeasuring Gaia's public spectra with the calcium lines masked would show whether emission in those lines is responsible.
+
+## Corrections
+- 2027-01-02: Credited Gagné et al. (2026), an earlier report of a similar offset in Gaia DR3 that the first version missed when it said none was found. Added the temperature check, which shows the APOGEE offset is smaller for stars with consistent temperatures. Clarified which errors allow for sky clustering. The published measurements are unchanged.
