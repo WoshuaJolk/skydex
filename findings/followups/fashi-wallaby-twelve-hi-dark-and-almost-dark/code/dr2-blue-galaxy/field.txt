@@ -1,0 +1,1 @@
+select ls_id,ra,dec,dered_mag_g,dered_mag_r,type,maskbits from ls_dr9.tractor where ra between 250.55 and 253.35 and dec between 54.44 and 56.04 and type in ('DEV','EXP','SER','REX') and dered_mag_r between 0 and 20
