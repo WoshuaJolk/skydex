@@ -148,7 +148,7 @@ So the outer orbit is seen nearly edge-on, like the pair itself. A third star th
 We first fitted one outer orbit to the positions and the eclipse times together. It fits very well: 92 for 101 data points, with a dark star of about 0.13 to 0.16 suns on an orbit of 7 to 8 years. **This looked like a proof, but it is not:**
 
 - We replaced the eclipse times by random bends. All 45 fitted as well.
-- The eclipse times turned upside down fit equally well.
+- The eclipse times turned upside down fit equally well. This alone says nothing, because positions on the sky cannot tell near from far.
 - The size seen by Gaia may be 0.1 to 5 times the size seen in the eclipses. The fit stays good.
 
 The reason is simple. Gaia watched from 2014 to 2019, TESS from 2019 to 2024, and an orbit of free shape can join almost any two curves. We therefore give no orbit and no mass from this fit.
@@ -174,3 +174,7 @@ The reason is simple. Gaia watched from 2014 to 2019, TESS from 2019 to 2024, an
 
 - Time a few main eclipses each year. If a third star causes the bend, the clock must turn back. A bend that goes on means something else.
 - Gaia's full ten years will cover much more of the outer orbit.
+
+## Correction
+
+- 2 January 2027: the first version listed the upside-down test as if it counted against the common orbit. It always gives the same fit, so it is no test. The random bends are, and the conclusion stays.
