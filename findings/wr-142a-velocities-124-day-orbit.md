@@ -3,7 +3,7 @@ id: wr-142a-velocities-124-day-orbit
 name: "WR 142a: the Wolf-Rayet star itself moves on its 124-day Gaia orbit"
 batch_count: null
 short_description: "Old Keck spectra show a Wolf-Rayet star swinging by 40 km/s around an unseen companion of unknown kind"
-claim: "Public Keck spectra from 2005 to 2018 show the Wolf-Rayet star WR 142a (WC8) moving with a semi-amplitude of 40 km/s (34 to 47, 95 %), which supports the 124-day orbit that two teams published from Gaia DR4. The companion gives at most 29 % of the light near 1.08 micron. What it is stays open: this is not evidence for a black hole."
+claim: "Public Keck spectra from 2005 to 2018 show the Wolf-Rayet star WR 142a (WC8) moving with a semi-amplitude of 40 km/s (34 to 47, 95 %), which supports the 124-day orbit that two teams published from Gaia DR4. The companion gives at most 29 % of the light near 1.08 micron, a limit worked out after the spectra had been seen. What it is stays open: this is not evidence for a black hole."
 claim_type: confirmation
 kind: "Wolf-Rayet star with an unseen companion"
 uat:
@@ -35,7 +35,7 @@ summary_rows:
   dim: "34 to 47 km/s (95 %)"
 - label: Period, velocities alone
   value: 125.0 d
-  dim: "124.7 to 125.2 d leave a scatter of 8 km/s or less; the best fit, 124.97 d, is 2.6 published errors from the 124.34 +- 0.24 d of Gaia"
+  dim: "124.7 to 125.2 d leave a scatter of 8 km/s or less; the best fit, 124.97 d, is 2.6 published errors from the 124.34 +- 0.24 d of Gaia; two later fits of the Gaia passes give 124.4 +- 0.4 d: no conflict, but they could hardly have shown one"
 - label: Companion
   value: about 6 to 16 Suns
   dim: "for 34 to 47 km/s, a star of 7 to 20 Suns and the tilt of the Gaia orbit; 5 to 18 with the error of the tilt"
@@ -50,21 +50,21 @@ reproduce:
   - path: findings/code/wr-142a-velocities-124-day-orbit/wr142a-nightly-velocities.csv
     label: The ten nightly velocities (copy of the table in the Zenodo record)
   repo: https://doi.org/10.5281/zenodo.25825233
-  data_inputs: "Keck Observatory Archive, NIRSPEC spectra of WR 142a, filter NIRSPEC-1. Methods, controls and the failed test are described in the Zenodo note."
+  data_inputs: "Keck Observatory Archive, NIRSPEC spectra of WR 142a, filter NIRSPEC-1. Methods, controls and the failed test are described in the Zenodo note. My fit of the Gaia passes uses the public Gaia DR4 epoch astrometry of source 2068434332539101056; its code is available on request, and the code of Avi Agola's fit is public with the follow-up under this page."
 credit:
   observed_by: "W. M. Keck Observatory, NIRSPEC (engineering time in 2005 and July 2007; programmes led by Armandroff, Urbaneja and H. Lewis), through the Keck Observatory Archive; ESA Gaia"
   measured_by: "Prashanth BN, with AI agents (Claude, Anthropic) that wrote the programs, ran the analysis and drafted the text"
-  found_by: "The orbit: Deshmukh et al. 2026 (arXiv:2612.37682) and Liu et al. 2026 (arXiv:2612.38816). The velocities: Prashanth BN (@praz88)"
+  found_by: "The orbit: Deshmukh et al. 2026 (arXiv:2612.37682) and Liu et al. 2026 (arXiv:2612.38816). The velocities: Prashanth BN (@praz88). Avi Agola (@Phytonking) was the first I know of to compare the single Gaia passes with these velocities, in the follow-up under this page."
 data:
   survey: "Keck NIRSPEC; Gaia"
-  release: "Keck Observatory Archive, nights from 2005 to 2018; Gaia DR4 through the two papers"
-  usage_rules: "Public archive data; derived table only, CC BY 4.0. This research has made use of the Keck Observatory Archive (KOA), which is operated by the W. M. Keck Observatory and the NASA Exoplanet Science Institute (NExScI), under contract with the National Aeronautics and Space Administration."
+  release: "Keck Observatory Archive, nights from 2005 to 2018; Gaia DR4 through the two papers and, for the period, its epoch astrometry of source 2068434332539101056"
+  usage_rules: "Public archive data; derived table only, CC BY 4.0. This research has made use of the Keck Observatory Archive (KOA), which is operated by the W. M. Keck Observatory and the NASA Exoplanet Science Institute (NExScI), under contract with the National Aeronautics and Space Administration. This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement."
 known_check:
   date: '2026-12-31'
   sources:
   - "arXiv, SIMBAD (Harvard copy, to October 2026), Zenodo, GitHub (repositories), Hugging Face and the web"
   - "SkyDex, open and closed requests included"
-  result: "The orbit is known: two teams published it from Gaia DR4 on 22 and 23 December 2026, from the motion of the light. No published velocities of WR 142a were found. Of a 2007 meeting abstract on helium lines of Wolf-Rayet binaries with the same instrument (2007AAS...20925420H) only a summary could be read; it names no velocities. SkyDex names the star once, on helium-stars-outside-wolf-rayet-catalog, as a known star with a helium line."
+  result: "The orbit is known: two teams published it from Gaia DR4 on 22 and 23 December 2026, from the motion of the light. No published velocities of WR 142a were found before this page; the follow-up under it, of the same day, measured 45 Gaia spectra. Of a 2007 meeting abstract on helium lines of Wolf-Rayet binaries with the same instrument (2007AAS...20925420H) only a summary could be read; it names no velocities. Before this page SkyDex named the star once, on helium-stars-outside-wolf-rayet-catalog, as a known star with a helium line."
 reported_to: "Public note, not peer reviewed: doi:10.5281/zenodo.25825233 (31 December 2026)"
 ---
 
@@ -87,10 +87,10 @@ A circular orbit fitted to the velocities and the published period together give
 | 124.97 d, velocities alone | 40.7 km/s | 6.1 km/s |
 
 ## Discussion
-**The period does not agree well.** The velocities alone want 124.97 days, 2.6 published errors from the 124.34 +- 0.24 days of Deshmukh et al., and I cannot explain it; the 124.37 +- 0.64 days of Liu et al. allow it. If the nights are shuffled and the period may move, as it does to 124.82 days for the real order, they fit as well as the real order with a chance of 0.0002. With the period held at 124.34 days, where the real order itself fits worse, the chance is 0.0045. The fits with the period held or free, and the trials with a scatter of 6.9 km/s, were made after the result was known.
+**The period is not settled.** The velocities alone want 124.97 days, 2.6 published errors from the 124.34 +- 0.24 days of Deshmukh et al.; the 124.37 +- 0.64 days of Liu et al. allow it. In the follow-up under this page Avi Agola (@Phytonking) fitted the single Gaia passes and found 124.4 +- 0.4 days. My own fit, made after reading it, gives the same: the same passes, a separate program, and about 0.14 mas of error added to each pass. With that error there is no conflict, but the passes are not sharp enough to show one: of 500 artificial orbits of 124.97 days, only 35 % excluded 124.34 days at 95 %. If the nights are shuffled and the period may move, as it does to 124.82 days for the real order, they fit as well as the real order with a chance of 0.0002. With the period held at 124.34 days, where the real order itself fits worse, the chance is 0.0045. The fits with the period held or free, and the trials with a scatter of 6.9 km/s, were made after the result was known.
 
 **What failed.** A search for faint lines of the companion found only 15 of 100 artificial companions giving 13 % of the light, where 80 were needed, so it was not run on WR 142a and says nothing about its companion.
 
 **What would decide it.** Sharper and cleaner infrared spectra near both ends of the velocity curve. Lines moving against the star would prove an ordinary companion; their absence would strengthen the case for a dark one without proving it.
 
-Claude (Anthropic) was used, at my direction, to write the analysis code, analyze the data, make the figures, search the literature, and draft this text. I reviewed the text and take responsibility for it. Licence CC BY 4.0.
+Claude (Anthropic) was used, at my direction, to write the analysis code, analyze the data, make the figures, search the literature, and draft this text. I reviewed the text and take responsibility for it. Corrected on 2 January 2027: the first version of this page called the difference between the periods a disagreement I could not explain. The velocities, the table, the program and the figure are unchanged. Licence CC BY 4.0.
