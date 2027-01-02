@@ -1,9 +1,9 @@
 ---
 id: "sfjc-archival-tnos"
 name: "SDO Hunter Phoenix (lead: SFJC0010)"
-batch_count: 41
-short_description: "41 faint worlds beyond Neptune found by one amateur in public telescope archives"
-claim: "41 trans-Neptunian object candidates found in archival DECam images (plus CFHT MegaCam and VST where available), each measured on 3-6 nights over 4.2-86 days, at 32-54 AU, none identified with a known or posted object (an identification needs a chance coincidence below 1%); 40 of 41 submitted to the MPC."
+batch_count: 42
+short_description: "42 faint worlds beyond Neptune found by one amateur in public telescope archives"
+claim: "42 trans-Neptunian object candidates found in archival DECam images (plus CFHT MegaCam and VST where available), each measured on 3-6 nights over 4.2-86 days, at 32-54 AU, none identified with a known or posted object (an identification needs a chance coincidence below 1%); 41 of 42 submitted to the MPC."
 claim_type: "new discovery"
 status: "candidate"
 kind: "trans-neptunian-object-candidates"
@@ -62,9 +62,10 @@ identifiers:
   - "SFJC0054 (MPC trkSub SSP3D)"
   - "SFJC0055 (MPC trkSub SSP3E)"
   - "SFJC0056 (MPC trkSub S21020J)"
+  - "SFJC0057 (MPC trkSub S21028O)"
 summary_rows:
   - label: "objects"
-    value: "41 TNO candidates"
+    value: "42 TNO candidates"
     dim: "3-6 nights over 4.2-86 days each, 2003-2025"
   - label: "distances"
     value: "32-54 AU from the Sun"
@@ -73,10 +74,10 @@ summary_rows:
     value: "SFJC0010: 54.4 AU, i 15.1 deg"
     dim: "4 nights over 58 days, 2021"
   - label: "MPC"
-    value: "40 of 41 submitted (Dec 2026-Jan 2027)"
-    dim: "40 waiting for the MPC to verify our archival station code; the rest not yet"
+    value: "41 of 42 submitted (Dec 2026-Jan 2027)"
+    dim: "41 waiting for the MPC to verify our archival station code; the rest not yet"
 viewer_data:
-  export_pill: "41 TNO candidates · archival DECam · SDO Hunter Phoenix"
+  export_pill: "42 TNO candidates · archival DECam · SDO Hunter Phoenix"
   orbits_file: "findings/code/sfjc-archival-tnos/catalog.csv"
   el:
     a: 50.11724
@@ -183,6 +184,8 @@ reproduce:
       label: "SFJC0055: ADES 2022 positions as submitted to the MPC (2027-01-01T17:12:04.225_0000CU9x)"
     - path: "findings/code/sfjc-archival-tnos/ades/SFJC0056.psv"
       label: "SFJC0056: ADES 2022 positions as submitted to the MPC (2027-01-02T07:35:06.586_0000CUN1)"
+    - path: "findings/code/sfjc-archival-tnos/ades/SFJC0057.psv"
+      label: "SFJC0057: ADES 2022 positions as submitted to the MPC (2027-01-02T05:31:45.675_0000CUKJ)"
     - path: "findings/code/sfjc-archival-tnos/timestamps/2026-12-12_list.txt"
       label: "Dated fingerprint list of 2026-12-12"
     - path: "findings/code/sfjc-archival-tnos/timestamps/2026-12-14_list.txt"
@@ -220,11 +223,11 @@ known_check:
     - "Skydex positions and orbits, including Cerati's GCT catalogue and web list"
     - "GitHub, Zenodo, Hugging Face and arXiv postings"
   result: "No identification with a known or posted object at a chance below 1%. Objects matched to another searcher's posting are left out. Open possible matches or remarks are stated under Results: SFJC0046, SFJC0051, SFJC0052, SFJC0053, SFJC0054, SFJC0055."
-reported_to: "MPC: 40 of 41 submitted in December 2026 to January 2027 (submission IDs and states in catalog.csv); 40 held by the MPC pending verification of our archival station code. The other 1: not yet."
+reported_to: "MPC: 41 of 42 submitted in December 2026 to January 2027 (submission IDs and states in catalog.csv); 41 held by the MPC pending verification of our archival station code. The other 1: not yet."
 ---
 
 ## Plain-language summary
-These are 41 small icy bodies orbiting the Sun beyond Neptune, found by one amateur in old images from public telescope archives. None was in any public list when checked; each was seen on at least three nights over four days or more, enough to show how far away it is.
+These are 42 small icy bodies orbiting the Sun beyond Neptune, found by one amateur in old images from public telescope archives. None was in any public list when checked; each was seen on at least three nights over four days or more, enough to show how far away it is.
 
 ## Introduction
 Public archives of large survey cameras hold many faint trans-Neptunian objects that nobody has reported. This entry lists every SDO Hunter Phoenix candidate whose positions span four days or more. It is updated in place as arcs grow and new candidates pass their checks.
@@ -233,7 +236,7 @@ Public archives of large survey cameras hold many faint trans-Neptunian objects 
 Archival DECam images (and CFHT MegaCam and VST images where available) are shifted and stacked along trial motions of distant bodies, night by night. A candidate must recur on several nights along one orbit and look like a point source on each night's stack. Positions and magnitudes are measured on the stacks against Gaia DR3. A match to a known or posted body counts only when chance gives it under 1%.
 
 ## Results
-The 41 candidates were seen in 2003-2025 on 3-6 nights over 4.2-86 days. They lie 32-54 AU from the Sun, with H_r 6.8-9.8 (about 40-260 km across for albedos 0.15-0.05). The lead object, SFJC0010, is 54 AU away. 40 have been submitted to the MPC. Orbits with their ranges are in catalog.csv, and positions in ades/.
+The 42 candidates were seen in 2003-2025 on 3-6 nights over 4.2-86 days. They lie 32-54 AU from the Sun, with H_r 6.8-9.8 (about 40-260 km across for albedos 0.15-0.05). The lead object, SFJC0010, is 54 AU away. 41 have been submitted to the MPC. Orbits with their ranges are in catalog.csv, and positions in ades/.
 
 SFJC0046: A possible match we could not settle: GCT0105 in G. Cerati's catalog of trans-Neptunian objects from archival images. Its orbit, from a single night, puts it near our object's orbital plane and distance (about 35-36 au), while its inclination (21.5 deg) lies outside our range (17-20 deg). No positions or dates of GCT0105 are published, so the two cannot be compared directly.
 
@@ -273,3 +276,4 @@ Every number in catalog.csv comes from the attached report files alone (two-body
 - 2027-01-01: added 1 objects (SFJC0052).
 - 2027-01-02: added 3 objects (SFJC0053, SFJC0054, SFJC0055); the observers' names corrected for SFJC0052 (as the image headers give them, without observing-site tags such as "@ Mitaka").
 - 2027-01-02: added 1 objects (SFJC0056); Bitcoin dating updated for SFJC0041, SFJC0042, SFJC0043, SFJC0044, SFJC0045, SFJC0046, SFJC0047, SFJC0048, SFJC0049, SFJC0050, SFJC0051, SFJC0052, SFJC0053, SFJC0054, SFJC0055.
+- 2027-01-02: added 1 objects (SFJC0057).

@@ -1,0 +1,34 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name J. Nagasako
+! name J. Silva
+! name A. Acohido
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S21028O|CCD|T14|2025-05-24T07:43:24.517Z|210.253447|-11.578177|0.05|0.05|0.5|1.22|Gaia3|24.032|0.069|Pr|Gaia3|0.01|93|0.7|900|K|3 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-05-24T08:16:02.902Z|210.253076|-11.578041|0.05|0.05|0.5|1.18|Gaia3|24.007|0.075|Pr|Gaia3|0.01|100|0.7|900|K|3 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-05-26T07:48:21.314Z|210.222166|-11.567631|0.05|0.05|0.5|1.15|Gaia3|24.297|0.080|Pr|Gaia3|0.01|95|0.7|1200|K|4 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-05-26T08:22:25.727Z|210.221811|-11.567512|0.05|0.05|0.5|1.21|Gaia3|24.162|0.071|Pr|Gaia3|0.01|97|0.7|1201|K|4 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-05-31T07:27:33.994Z|210.148134|-11.542825|0.10|0.11|0.5|0.88|Gaia3|||||0.02|109|0.8|750|K|5 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-05-31T07:45:32.913Z|210.147907|-11.542761|0.10|0.10|0.5|0.86|Gaia3|||||0.02|109|0.7|750|K|5 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-06-18T06:34:57.050Z|209.933936|-11.472843|0.07|0.09|0.5|0.99|Gaia3|||||0.03|110|0.9|750|K|5 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-06-18T06:55:58.182Z|209.933793|-11.472810|0.07|0.08|0.5|1.02|Gaia3|||||0.03|109|1.0|1051|K|7 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-06-19T06:50:30.961Z|209.924630|-11.469951|0.09|0.10|0.5|0.95|Gaia3|||||0.02|107|0.7|600|K|4 exposures shifted along the motion and stacked
+||S21028O|CCD|T14|2025-06-19T07:09:41.875Z|209.924516|-11.469918|0.09|0.11|0.5|0.89|Gaia3|||||0.02|108|0.7|600|K|4 exposures shifted along the motion and stacked
