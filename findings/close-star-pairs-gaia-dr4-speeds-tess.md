@@ -282,7 +282,8 @@ known_check:
     - "SIMBAD by position (South African mirror) and today's VSX by position"
     - "Gaia DR4 and DR3 orbit, eclipse and period tables, OpenOrbit (El-Badry et al. 2026), SB9, whole ASAS-SN variable list, IJspeert et al. 2024, Prsa et al. 2022, Czavalinga et al. 2023, Kostov et al. 2025, Green et al. 2023, GALAH and APOGEE double-star lists"
     - "Skydex by number and place"
-  result: "We found no earlier report of these 15 as pairs with these periods. Earlier hints that others published are named below. Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files."
+    - "ATLAS catalog of candidate variable stars (Heinze et al. 2018, table 4), all 15 stars by place, looked up again on 2027-01-02"
+  result: "We found no earlier report of these 15 as pairs with these periods. Light periods of some of them had been published before, among them those of nos. 2 and 4 in the ATLAS catalog (Heinze et al. 2018); these and other earlier hints are named below. Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files."
 ---
 
 ## Plain-language summary
@@ -314,12 +315,12 @@ Gaia measured the speed of each of these stars again and again for years. Each s
 - **How sure.** We tested 30 pairs this way. Left out here: five that failed a test, three that others had already reported, one star that others see as pulsating, and six whose search for earlier reports is not finished. One or two of the 15 could still have another cause.
 
 ## What is not ours, and what others saw before
-- The speeds were measured by Gaia and the images by NASA TESS. We add the periods, the match of speeds and light, and the checks.
-- No. 2: the NGTS survey (Briegal et al. 2022) lists a light rhythm of 4.588 days, half of our orbit, as the turning of a star. ATLAS (Heinze et al. 2018) also lists it as an irregular variable.
-- No. 4: ATLAS lists it as an irregular variable. It is also a known X-ray source (Chandra and eROSITA), as many fast close pairs are.
+- The speeds were measured by Gaia and the images by NASA TESS. We add the orbits from the speeds, the match of speeds and light, and the checks. Light periods of some of these stars had been published before, as named below.
+- No. 2: ATLAS (Heinze et al. 2018) published a light period of 9.1996 days for it before us, within 0.13 percent of our orbit. It puts the star in its catch-all class of irregular variables and does not call it a pair. The NGTS survey (Briegal et al. 2022) lists a light rhythm of 4.588 days, half of our orbit, as the turning of a star.
+- No. 4: ATLAS published a light period of 1.2854 days for it before us, twice our orbit; the strongest wave in its fit repeats every 0.6427 days, the same as our orbit, and a weaker one comes twice per orbit, as in the TESS light. It puts the star in the same catch-all class and does not call it a pair. It is also a known X-ray source (Chandra and eROSITA), as many fast close pairs are.
 - X-ray sources seen by eROSITA have been matched by others with nos. 9, 13 and 14.
 - Nos. 5 and 13: in the list of large-amplitude variables from Gaia DR2 (Mowlavi et al. 2021), without a period.
-- Nos. 5 and 6: listed by ATLAS as candidate variables of class "dubious".
+- Nos. 5 and 6: listed by ATLAS as candidate variables of class "dubious", with trial periods that do not fit our orbits. The other 11 stars have no entry in this ATLAS table (all 15 looked up on 2 January 2027).
 - Green et al. 2023 searched nos. 4, 6, 8, 9, 10, 11, 13 and 14 for the same kind of light wave and their best period agrees with ours within 1 percent, but they did not choose them as candidates.
 - No. 1 has a neighbor 2.0 arcseconds away with the same distance and motion, already in a list of wide pairs (Hwang et al. 2022). So the system very likely has three stars.
 - No. 7: Gaia published in 2022 a much wider orbit of 665.5 days for this star. Our speeds show both: with that orbit added they fit clearly better (none of 4,000 shuffles does as well). So it is very likely a close pair with a third star far out. The wide orbit is Gaia's, the 5.59-day pair is ours.
@@ -330,7 +331,10 @@ Gaia measured the speed of each of these stars again and again for years. Each s
 ## Limitations
 - We give no masses and no sizes. The unseen partner may be a faint ordinary star in every pair.
 - The speeds scatter around each orbit more than Gaia's listed errors say. The errors of K given here include that scatter.
-- The light wave can include spots or heating next to the stretching.
+- The light wave can include spots or heating next to the stretching. The wave size in the table is only the part that comes twice per orbit, as stretching makes. In nos. 4, 5, 6, 9, 11, 12 and 14 a wave that comes once per orbit was larger than that part in some TESS months, and it changes from month to month, most likely because of spots. In no. 4 it was 1.1 to 3.5 percent, while the twice-per-orbit part stayed between 1.0 and 1.2 percent.
 
 ## Our own scores
 Depth of checking 6 of 10. Strength of evidence 9 of 10 for nos. 1, 2, 3, 4, 5, 6, 8, 10, 12 and 13, and 8 of 10 for the others. These are our own AI estimates.
+
+## Corrections
+- 2027-01-02: The page said that ATLAS lists nos. 2 and 4 as irregular variables, but not that its catalog of 2018 already gives light periods for them that fit our orbits. These periods are now named and credited to Heinze et al. 2018. The line on what we add no longer claims the periods as such. Under Limitations we now say that some of these stars also show a changing wave once per orbit. Our measurements and scores have not changed.
