@@ -711,3 +711,14 @@ In the table, the 2022 positions of SLLTNX64 carry station code 568 and the new 
 **SLLTNG12 is 2022 QR305.** I repeated the comparison for every object before this update. Between two checks about an hour and a half apart, SLLTNG12 began to match a designated object, within 0.2 arcseconds on four nights. Its published observations come from the same CFHT images, from 28 August to 26 November 2022. The first report belongs to others, and the candidates go from 209 to 208. New designations are still appearing, so more objects of these fields may turn out to be known.
 
 An independent review by a second AI model repeated the fits from different starting orbits, estimated the chance of a wrong link at about 1 in 1,000 or less for each object, and asked for several of the cautions above.
+
+## Added on 2 January 2027, thirty-first update
+
+**Who sent the positions first?** I asked this for the 42 objects from CFHT images of 2022 that now have an MPC designation based on observations of others.
+
+- **Method.** Each observation published by the MPC has an identifier. Four of its characters look like the sequence number that also ends every submission receipt. In my 58 receipts, from 25 December 2026 to 2 January 2027, this number always grows with time. So it can be placed between my own submissions.
+- **Taurus, 16 objects:** SLLTNX75, X77, X79, X81, X83 to X88, SLLTNG9, G11, G12, G13, G16 and G17. The other set has the number CTq9, between my receipts of 31 December, 10:39 UT, and 1 January, 14:44 UT. Mine were sent on 30 December at 14:38 UT (SLLTNX) and 20:11 UT (SLLTNG).
+- **Aquarius, 26 objects.** The other set has the number CSqW, between my receipts of 29 December, 00:38 and 07:46 UT. Mine were sent on 30 December at 00:01 UT, and SLLTNX90 later that day.
+- **Limits.** The MPC does not document this use of the identifiers. A file that was sent again, or processed again, could have a later number than its first version. Old observations, of 2014 and 2015, follow a different numbering and cannot be compared. An independent review by a second AI model (Codex) found the order consistent, but not proof of priority. The MPC assigns the discovery credit.
+
+In the tables, the column earlier_report gives the MPC designation also for these 42 objects. It does not mean that the other report came first.
