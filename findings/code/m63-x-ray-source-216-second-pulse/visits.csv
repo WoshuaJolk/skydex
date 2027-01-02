@@ -1,0 +1,5 @@
+visit,telescope,observation,date,zero_mjd,length_s,photons,sum_of_weights,lead_scientist
+1,XMM-Newton,0885180101,2021-12-06,59554.3040543,131123,18039,6930,Dominic Walton
+2,XMM-Newton,0961271301,2025-06-08,60834.6275483,131397,12557,4816,Ciro Pinto
+3,XMM-Newton,0961271401,2025-06-10,60836.7874613,41213,3510,1290,Ciro Pinto
+4,XMM-Newton,0961271501,2025-06-11,60837.4516011,28429,3297,1513,Ciro Pinto
