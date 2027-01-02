@@ -614,3 +614,18 @@ The elements are barycentric. The orbit rests on 16 positions on 16 nights in fo
 DECam programmes: 2015A-0608 (discovery), 2015A-0615, 2014A-0608, 2013A-0609, 2013A-0611, 2022B-297190 and 2023A-881453; 2014B-0404, 2021B-0909, 2019A-0305, 2021A-0149 and 2021A-0922 for the second test.
 
 I found no match in MPCORB, in the isolated tracklets of the MPC, in the MPC service for near duplicates on the nights used, in the lists of Huang et al., Cerati and Giorgi or in the tables on Skydex. An independent review by a second AI model (Codex) twice asked for more evidence and accepted the object after the second test. The 16 positions were sent to the MPC on 1 January 2027 and received.
+
+## Added on 2 January 2027, twenty-sixth update
+
+**SLLTNG33 is 2025 NS88.** I had listed it as new from three nights of June 2018. The MPC has 2025 NS88 from 27 observations between 2025-07-01 and 2025-08-11, all made by others. My check compared positions of the same dates, so it could not see the match. I then fitted one orbit to the observations of 2025 and to my five positions of 2018.
+
+- The five positions raise the chi-square by 18.6 for 10 measurements. In 1200 trials with the 2018 positions moved at random, the smallest increase was 53.5.
+- The object is also in the DECam images of July 2019, at 50 times the noise, about 7 arcseconds from the place predicted from 2018 and 2025 (expected error 5) and with the same brightness. This is not an independent test: I had already seen that source in the same images on 28 December and noted it as probably 2025 NS88, without connecting it to SLLTNG33.
+- All the positions together give a = 39.407 ± 0.004 au, e = 0.2472 and i = 5.146° (barycentric), with chi-square 46.3 for 64 degrees of freedom. The semi-major axis is close to the 3:2 resonance with Neptune. I have not tested whether the object is in it.
+- My first position of 16 June 2018 is about 0.6 arcseconds from the orbit and is doubtful. Without it the orbit changes very little.
+
+The first report belongs to the observers of 2025. The positions of July 2019 are not in positions.csv and have not been sent to the MPC: I want to measure them again first.
+
+**SLLTNG71 is SLLTNV6.** I found SLLTNG71 in images of July 2019 when SLLTNV6 was known only from 2021. Later I followed SLLTNV6 back to the same nights and did not notice that it was the same object. The orbit of SLLTNV6, without its own July 2019 positions in the same filter, predicts the three positions of SLLTNG71 within 0.05, 0.06 and 0.09 arcseconds. In positions.csv they are now under SLLTNV6, marked as not used in the orbit because they come largely from the same images. The MPC received them under the name SLLTNG71.
+
+An independent review by a second AI model (Codex) repeated the calculations and agreed with both identifications. It pointed out that the July 2019 images were not an independent test for SLLTNG33.
