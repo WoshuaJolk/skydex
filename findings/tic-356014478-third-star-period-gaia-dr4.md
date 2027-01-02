@@ -1,8 +1,8 @@
 ---
 id: tic-356014478-third-star-period-gaia-dr4
-name: "TIC 356014478 Has No Heavy Third Star on a 329-Day Orbit"
-short_description: "Gaia DR4 shows a 248-day orbit, not the published 329-day orbit with a third star of 9.6 solar masses"
-claim: "Eclipse timing gave TIC 356014478 a third body of 9.58 +/- 2.87 solar masses on a 328.6 +/- 0.8 d orbit (arXiv:2604.04004), which the authors call unrealistically large. That body would move the inner pair by about 3.7 milliarcseconds on the sky. The individual Gaia DR4 positions show at most 0.11 mas at that period and a clear orbit of 248.4 +/- 0.8 d, in agreement with the Gaia DR4 orbit table (248.6 d)."
+name: "TIC 356014478 Has a 248-Day Orbit, and the 329-Day Eclipse Signal Is Its Neighbour's"
+short_description: "The eclipses and their 329-day wave come from the star 6.2 arcsec away. The 248-day orbit is this star's own"
+claim: "Eclipse timing gave TIC 356014478 a third body of 9.58 +/- 2.87 solar masses on a 328.6 +/- 0.8 d orbit (arXiv:2604.04004). The eclipses and that 328.6 d wave in fact belong to the neighbour 6.2 arcsec away, TIC 356014480, as a follow-up by Avi Agola showed and our own test confirms. Gaia DR4 positions of TIC 356014478 show its own orbit of 248.4 +/- 0.8 d (orbit table: 248.6 d). The two periods belong to two stars and do not contradict each other."
 claim_type: audit
 kind: literature-correction
 uat:
@@ -28,16 +28,16 @@ summary_rows:
     dim: "our fit to 66 visits; Gaia DR4 orbit 248.6 +/- 0.6 d"
   - label: "Period published before"
     value: "328.6 +/- 0.8 d"
-    dim: "eclipse timing, arXiv:2604.04004"
-  - label: "Motion expected from the published star"
-    value: "3.7 +/- 0.3 mas"
-    dim: "size of the inner pair's orbit, if the third body is dark"
-  - label: "Motion seen at that period"
-    value: "below 0.11 mas"
-    dim: "99.7 percent limit, fitted together with the 248-day orbit"
-  - label: "Third body of the 248-day orbit"
-    value: "about 0.6 to 0.8 solar masses"
-    dim: "dark body, inner pair of 1.6 to 2.4"
+    dim: "eclipse timing, arXiv:2604.04004; the eclipses are the neighbour's"
+  - label: "Where the eclipses are"
+    value: "TIC 356014480"
+    dim: "the neighbour 6.2 arcsec away, Gaia DR4 1636535307469149056"
+  - label: "Wave in its eclipse times"
+    value: "328 d, 44 minutes each way"
+    dim: "207 TESS eclipses; follow-up by Avi Agola"
+  - label: "Companion of the 248-day orbit"
+    value: "about 0.5 solar masses (0.32 to 0.72)"
+    dim: "Gaia DR4 mass table, for a star of 0.86"
 reproduce:
   command: "python3 findings/code/tic-356014478-third-star-period-gaia-dr4/check_tic356.py"
   files:
@@ -175,7 +175,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-TIC 356014478 is a pair of stars that eclipse each other every 9.5 days. Small shifts in the times of the eclipses were read as the pull of a third body of nearly 10 solar masses, circling every 329 days. A body that heavy would swing the pair visibly on the sky. Gaia does not see that swing. It sees a smaller one that repeats every 248 days, which fits an ordinary small third star.
+Two stars lie 6.2 arcsec apart and look like one to the TESS telescope. One of them holds a pair that eclipses every 9.5 days, with shifts in the eclipse times that repeat every 329 days. These were listed under TIC 356014478. The eclipses in fact come from the neighbour. TIC 356014478 itself swings on the sky every 248 days, because an unseen companion circles it.
 
 ## Introduction
 Borkovits and co-workers (2026, arXiv:2604.04004) fitted the eclipse times of many TESS triple-star candidates. For TIC 356014478 they give an outer period of 328.6 +/- 0.8 d, an eccentricity of 0.19, an outer semimajor axis of 458 +/- 38 solar radii and a third body of 9.58 +/- 2.87 solar masses, with 80 percent of the total mass. Their table marks the mass as unrealistically large. Mitnyan and co-workers (2024, arXiv:2402.01486) had found 328 +/- 1 d and a third body of 4.85 +/- 0.67 solar masses from fewer eclipse times. Their table also lists the Gaia DR3 orbit of 250 +/- 1 d for the same star, so the disagreement between the two periods was already on record. Gaia DR4 now gives the position of the star at each visit.
@@ -186,15 +186,19 @@ We averaged the Gaia DR4 positions within each of 66 visits and fitted a positio
 ## Results
 Our fit gives 248.4 +/- 0.8 d, eccentricity 0.28 +/- 0.06, a size of 0.590 +/- 0.020 mas and a tilt of 73.5 +/- 1.8 deg. No trial period more than 10 percent away comes close (chi-square 303 against 54). With 328.6 d as the only orbit, chi-square is 1567 with the published eccentricity and 1501 with the eccentricity free.
 
-The published body would move the inner pair by 3.68 +/- 0.31 mas with Gaia's parallax of 2.161 mas, or 3.78 mas with the parallax corrected for its estimated bias (2.221 mas). Fitted together with the 248 d orbit, a second orbit at 328.6 d has a size of 0.045 mas and lowers chi-square by only 4.9 for five more numbers. 99.7 percent of the allowed values are below 0.11 mas. No other starting point of the second orbit in its cycle gives a larger size.
+If TIC 356014478 held the eclipsing pair, which it does not, the published body would move it by 3.68 +/- 0.31 mas with Gaia's parallax of 2.161 mas, or 3.78 mas with the parallax corrected for its estimated bias (2.221 mas). Fitted together with the 248 d orbit, a second orbit at 328.6 d has a size of 0.045 mas and lowers chi-square by only 4.9 for five more numbers. 99.7 percent of the allowed values are below 0.11 mas. No other starting point of the second orbit in its cycle gives a larger size.
 
 A bright third star could hide its motion only if it gave at least 78 percent of all the light. The whole system has an absolute G magnitude of about 5.6, far fainter than a star of 9.6 solar masses.
 
-A second star of almost the same brightness, Gaia DR4 1636535307469149056, lies 6.2 arcsec away with the same parallax and motion, so the two are probably a wide pair. Its 61 visits are fitted by a single star (chi-square 53). Holding an orbit of 328.6 d with the published eccentricity gives 48 and a size of 0.026 mas. The 3.7 mas motion is therefore absent from the neighbour too.
+A second star of almost the same brightness, Gaia DR4 1636535307469149056, lies 6.2 arcsec away with the same parallax and motion, so the two are probably a wide pair. Its 61 visits are fitted by a single star (chi-square 53). Holding an orbit of 328.6 d with the published eccentricity gives 48 and a size of 0.026 mas. The light of the neighbour does not move by 3.7 mas either. This does not rule out the published body there, because the eclipsing pair may give only a small part of that light.
 
-For the 248 d orbit, a third body that gives no light has about 0.6 solar masses for an inner pair of 1.6, and about 0.76 for a pair of 2.4. The corrected parallax lowers these by 0.02.
+For the 248 d orbit, Gaia DR4's mass table gives the star 0.86 solar masses and its companion 0.50 (0.32 to 0.72).
 
 ## Discussion
-The TIC catalogue gives this Gaia source for TIC 356014478. The neighbour is close enough to share its TESS pixel, and we have not checked which of the two shows the eclipses. We have not refitted the eclipse times, so we do not know what produced the 328.6 d solution. We also have not tested whether the 248 d orbit accounts for the timing shifts. A new fit of the eclipse times with the period held at 248 d would settle that. The test assumes that the published semimajor axis is that of the third body around the pair, which matches the listed masses and period.
+The TIC catalogue gives this Gaia source for TIC 356014478, and the first version of this entry had not checked which of the two stars shows the eclipses. It is the neighbour, as Avi Agola showed in a [follow-up](https://skydex.org/tic-356014478-third-star-period-gaia-dr4#followup-the-two-periods-belong-to-two-stars). We repeated the test. In the TESS images the light lost in eclipse sits on the neighbour (fraction 1.01 +/- 0.04, 37 sectors). In ZTF, which sees the two stars separately, the neighbour dips by 2.33 +/- 0.18 percent and TIC 356014478 by -0.02 +/- 0.18. Our times of 207 eclipses swing with a period of 328 d and 44 minutes each way; a 248 d wave does not fit them. So Gaia and the eclipse times do not disagree. The follow-up also finds that a third star of about one solar mass fits the times nearly as well as one of 10; we have not repeated that.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: The eclipses and the 328.6 d signal belong to the neighbour TIC 356014480, not to TIC 356014478 (was: a published 329-day star was not seen by Gaia; our position test looked at the wrong star). Changed: name, short description, claim, summary rows, summary, results, discussion. Found by [Avi Agola's follow-up](https://skydex.org/tic-356014478-third-star-period-gaia-dr4#followup-the-two-periods-belong-to-two-stars). The 248-day orbit and all fitted numbers stay.
