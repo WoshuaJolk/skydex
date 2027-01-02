@@ -1,0 +1,41 @@
+{
+  "source_id": 2006044263226439168,
+  "simbad_id": "V* KW Cep",
+  "allwise_id": "J222313.64+560853.2",
+  "dr3_dr4_plx_sigma": 1.62,
+  "J_minus_K": 1.33,
+  "W1_minus_W4": 0.38,
+  "lpv_period_d": 164.1,
+  "kinematics": {
+    "dr3": {
+      "d_kpc": 4.06,
+      "z_kpc": -0.069,
+      "R_kpc": 9.95,
+      "dU_kms": 43.0,
+      "dV_kms": -13.5,
+      "dW_kms": 2.8,
+      "v_pec_3d_kms": 45.2,
+      "M_K": -8.93
+    },
+    "dr4_zp": {
+      "d_kpc": 4.05,
+      "z_kpc": -0.069,
+      "R_kpc": 9.95,
+      "dU_kms": 40.4,
+      "dV_kms": -13.4,
+      "dW_kms": 2.3,
+      "v_pec_3d_kms": 42.7,
+      "M_K": -8.93
+    },
+    "dr4_raw": {
+      "d_kpc": 5.26,
+      "z_kpc": -0.089,
+      "R_kpc": 10.71,
+      "dU_kms": 52.9,
+      "dV_kms": 3.4,
+      "dW_kms": 0.5,
+      "v_pec_3d_kms": 53.0,
+      "M_K": -9.5
+    }
+  }
+}
