@@ -1,0 +1,10 @@
+plate,jacket_in_parent,glass_reading,confidence,edge,photo,sha256
+ac16005,ac16055,ac16055,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/ac16005/download?image_type=plate&portion=all,bff71cdce21389d26e0bf6f6aa3e062695ffec809247a16f8d82f4d5d5e6bdca
+am11639,am11658,am11658,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/am11639/download?image_type=plate&portion=all,606aeafe7048353b69312cf959976f3274d3061f92f9e1057b4260b72644eebf
+ir20020,ir07043,ir07043,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/ir20020/download?image_type=plate&portion=all,804994bff0ef618bb1aa05e70b8f7c2e5b69d1a388bd1ee008dc4c88f4cd1f9f
+ma07468,ma07467,ma07467,clear,right (inset),https://api.starglass.cfa.harvard.edu/public/plates/p/ma07468/download?image_type=plate&portion=all,54891df1258611b9c7c4eaf308edc636cccbf294b2d17b33aa328ef9f7ed7140
+mc15592,mc15992,mc15992,tentative,left,https://api.starglass.cfa.harvard.edu/public/plates/p/mc15592/download?image_type=plate&portion=all,0c093a5fbdbd0752ef222f722e4d3f9ae9f35d9dfc4ff15fabb590127b67fc49
+mc22783,mc22683,mc22683,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/mc22783/download?image_type=plate&portion=all,eecc648575495f061b312e41afe82f2ba78e3e9b9801402a14af762fcc98157a
+mc22788,mc22688,mc22688,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/mc22788/download?image_type=plate&portion=all,becf661ee1dae28d1995fe1e0626a54718d721875c07d1a7a3507d18564179ae
+md10827,md10927,md10927,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/md10827/download?image_type=plate&portion=all,9321e7fb079321801f15b78432a6e1c7627255ab8073f278249a2d90b58e93c1
+mf28629,mf28630,mf28630,clear,right,https://api.starglass.cfa.harvard.edu/public/plates/p/mf28629/download?image_type=plate&portion=all,56873ac646d99fcd38d327c7e8a6748c6975c4062370f3eb3ed64f4460701b09
