@@ -6,6 +6,7 @@ One card for each of the 207 candidates listed on https://skydex.org/decam-archi
 |---|---|---|
 | [Sextans, March 2014](evidence/2014-march.md) | 13 | 1 |
 | [Virgo and Libra, spring 2014](evidence/2014-spring.md) | 15 | 9 |
+| [Aquarius, August 2014](evidence/2014-august.md) | 1 | 0 |
 | [Sextans, February and March 2015](evidence/2015-sextans.md) | 5 | 1 |
 | [Virgo and Libra, spring 2015](evidence/2015-spring.md) | 3 | 2 |
 | [Taurus, autumn 2014 and 2015](evidence/2015-autumn.md) | 31 | 2 |
@@ -13,7 +14,7 @@ One card for each of the 207 candidates listed on https://skydex.org/decam-archi
 | [Sagittarius, July 2019](evidence/2019-july.md) | 21 | 2 |
 | [Sagittarius, summer 2021](evidence/2021-summer.md) | 40 | 15 |
 | [Cancer, January 2022](evidence/2022-january.md) | 11 | 0 |
-| [Aquarius, August 2022](evidence/2022-august.md) | 4 | 3 |
+| [Aquarius, August 2022](evidence/2022-august.md) | 3 | 2 |
 | [Taurus, October 2022](evidence/2022-october.md) | 9 | 6 |
 | [Libra, February to April 2023](evidence/2023-spring.md) | 2 | 1 |
 | [Other fields, August 2022 and June 2023](evidence/2023-june.md) | 2 | 1 |

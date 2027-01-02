@@ -750,3 +750,27 @@ On 2 January 2027 none of my observations had been published by the MPC. Most we
 - The two nights are in a season that DECam had already covered. They confirm the object with a second telescope, but they do not add an opposition.
 
 **SLLTNG15 = 2022 QS305.** The published observations cover 8 nights, from 29 August to 26 November 2022, under the MPC program code of W. Fraser. My 7 positions were sent on 30 December 2026 at 20:11 UT. The other set was sent on 31 December at 22:56 UT. It is now one of the independent discoveries.
+
+## Added on 2 January 2027, thirty-fifth update
+
+**SLLTNG80, a new candidate in the field of the galaxy cluster Abell 2670.** The public DECam images of programme 2014B-0608 were taken on four nights, from 20 to 23 August 2014 (UTC), to study galaxies. I added the nights along many possible slow motions, and then measured the best signals again, night by night and without the stars.
+
+| Half night (UTC) | Exposures | Signal to noise | Magnitude |
+|---|---|---|---|
+| 20 August, first half | 8 | 14.2 | 24.7 |
+| 20 August, second half | 7 | 16.0 | 24.7 |
+| 21 August, first half | 8 | 9.4 | 24.8 |
+| 21 August, second half | 7 | 7.4 | 24.7 |
+| 22 August, first half | 3 | 4.6 | 24.6 |
+| 22 August, second half | 3 | 6.2 | 24.8 |
+
+- **Checks.** All the images together give 23 times the noise. The best of 48 places around it, measured in the same way, gives 2.9. It moves within each night as well as between nights, and one motion fits the six positions (chi-square 3.7 for 7 degrees of freedom).
+- **23 August.** The object is not seen on this night. Those images are in the g filter and much less sharp, so this is not surprising, but I have not measured how faint they go at that place.
+- **Distance.** Roughly 41 to 54 au, if the object is bound to the Sun. Two days are not enough for an orbit.
+- **Other dates.** I found no other DECam or CFHT image that could contain it in the months around August 2014.
+- **Already known?** I found no match in the observations published by the MPC for the same hours, in the isolated tracklets, in the lists of Huang et al., Cerati and Giorgi, or in the tables on Skydex. The nearest objects in the MPC orbit catalogue, 2004 PB108 and 2002 PP149, have long arcs and are 44 and 77 arcminutes away. 2025 OB737 has a short arc, but none of the possible orbits of SLLTNG80 comes within 15 degrees of it in July 2025.
+- **Rejected.** Two other signals of the same search changed in brightness by about 3 magnitudes from one night to the next, so I do not list them. So far 11 of the 25 parts of the field have been searched properly. The rest will follow.
+
+An independent review by a second AI model (Codex) accepted SLLTNG80 as a candidate and asked for the measurement by half nights given above, before sending it to the MPC.
+
+**SLLTNX64 = 2022 PN47.** The published observations cover 6 nights, from 5 August to 20 September 2022, under the MPC program code of W. Fraser, in the same submission as the other Aquarius objects (number CSqW). That set was sent on 29 December 2026 at 01:39 UT. My positions of 2022 were sent on 30 December at 00:01 UT, and those of September 2023, which give the orbit, on 2 January 2027. It is now the 27th independent discovery in Aquarius.

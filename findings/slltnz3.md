@@ -100,7 +100,7 @@ known_check:
     - "Skydex positions, as of 28 December 2026"
     - "Published lists of Cerati, Giorgi and Huang et al."
   result: "No match found. No known object with a semi-major axis above 80 au has an orbital plane within 1.1° of this one."
-reported_to: "The 7 positions of 2018 to 2021 were sent to the Minor Planet Center on 28 December 2026 (submission 2026-12-28T21:37:42.239_0000CSnV). Receipt only, no designation yet. The four CFHT positions of July 2019 have not been sent yet. The two probable positions of 2005 were not sent"
+reported_to: "The 7 positions of 2018 to 2021 were sent to the Minor Planet Center on 28 December 2026 (submission 2026-12-28T21:37:42.239_0000CSnV). Receipt only, no designation yet. The four CFHT positions of July 2019 were sent on 2 January 2027 (submission 2027-01-02T08:13:02.210_0000CUNw). The two probable positions of 2005 were not sent"
 ---
 
 ## Plain-language summary
