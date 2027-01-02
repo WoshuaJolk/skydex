@@ -203,6 +203,8 @@ reproduce:
       label: "Dated fingerprint list of 2026-12-31"
     - path: "findings/code/sfjc-archival-tno-precoveries/timestamps/2027-01-01_list.txt"
       label: "Dated fingerprint list of 2027-01-01"
+    - path: "findings/code/sfjc-archival-tno-precoveries/timestamps/2027-01-02_list.txt"
+      label: "Dated fingerprint list of 2027-01-02"
   repo: null
   data_inputs: "NOIRLab Astro Data Archive (DECam InstCal images) and NOIRLab Source Catalog DR2"
 credit:
@@ -263,3 +265,4 @@ The link chances come from one orbit fitted through our positions and the publis
 - 2027-01-01: Bitcoin dating updated for 2017 SE279, 2026 GY25.
 - 2027-01-01: added 2 objects (2026DF65, 2025OC345).
 - 2027-01-01: MPC state updated for 2025 OC345.
+- 2027-01-02: Bitcoin dating updated for 2017 SE279, 2025 OC345, 2026 DF65.
