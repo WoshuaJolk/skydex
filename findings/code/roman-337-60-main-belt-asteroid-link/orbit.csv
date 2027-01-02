@@ -1,0 +1,14 @@
+quantity,value,fit_error
+semi_major_axis_au,2.8641115,6e-08
+eccentricity,0.0734712,3e-07
+inclination_deg,1.2408161,2e-05
+ascending_node_deg,217.5448808,0.0007
+argument_of_perihelion_deg,172.8927856,0.0007
+mean_anomaly_deg,328.0152061,0.0002
+epoch_mjd_tdb,61338.2022,
+period_years,4.847,
+nights_total,12.0,
+nights_in_center_file,10.0,
+positions_used,39.0,
+typical_offset_arcsec_per_axis,0.52,
+largest_offset_arcsec,1.8,
