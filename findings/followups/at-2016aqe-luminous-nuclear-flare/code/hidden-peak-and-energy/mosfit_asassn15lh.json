@@ -1,0 +1,735 @@
+{
+ "ASASSN-15lh-gaia": {
+  "name": "ASASSN-15lh-gaia",
+  "alias": [
+   {
+    "value": "ASASSN-15lh-gaia",
+    "source": "1"
+   }
+  ],
+  "sources": [
+   {
+    "name": "this work",
+    "alias": "1"
+   }
+  ],
+  "ebv": [
+   {
+    "value": "0.03",
+    "source": "1"
+   }
+  ],
+  "photometry": [
+   {
+    "time": "57108.915",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "21.7522",
+    "upperlimit": true
+   },
+   {
+    "time": "57108.915",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.3866",
+    "upperlimit": true
+   },
+   {
+    "time": "57108.915",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.1037",
+    "upperlimit": true
+   },
+   {
+    "time": "57144.888",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.1159",
+    "e_magnitude": "0.0399"
+   },
+   {
+    "time": "57144.888",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.4774",
+    "e_magnitude": "0.0981"
+   },
+   {
+    "time": "57144.888",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.1340",
+    "upperlimit": true
+   },
+   {
+    "time": "57203.705",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "16.9125",
+    "e_magnitude": "0.0177"
+   },
+   {
+    "time": "57203.705",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "17.7197",
+    "e_magnitude": "0.0466"
+   },
+   {
+    "time": "57203.739",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "17.2218",
+    "e_magnitude": "0.0127"
+   },
+   {
+    "time": "57262.624",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "17.9498",
+    "e_magnitude": "0.0308"
+   },
+   {
+    "time": "57262.624",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.1344",
+    "e_magnitude": "0.0649"
+   },
+   {
+    "time": "57262.757",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.0628",
+    "e_magnitude": "0.0194"
+   },
+   {
+    "time": "57284.541",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.1199",
+    "e_magnitude": "0.0183"
+   },
+   {
+    "time": "57284.541",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "17.9803",
+    "e_magnitude": "0.0260"
+   },
+   {
+    "time": "57284.541",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.2976",
+    "e_magnitude": "0.0704"
+   },
+   {
+    "time": "57320.397",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.2725",
+    "e_magnitude": "0.0197"
+   },
+   {
+    "time": "57320.397",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.1950",
+    "e_magnitude": "0.0305"
+   },
+   {
+    "time": "57320.397",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.5002",
+    "e_magnitude": "0.0825"
+   },
+   {
+    "time": "57372.614",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.5436",
+    "e_magnitude": "0.0235"
+   },
+   {
+    "time": "57372.614",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.5575",
+    "e_magnitude": "0.0877"
+   },
+   {
+    "time": "57418.155",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.7463",
+    "e_magnitude": "0.0530"
+   },
+   {
+    "time": "57418.173",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.7864",
+    "e_magnitude": "0.0288"
+   },
+   {
+    "time": "57418.240",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.8466",
+    "e_magnitude": "0.1345"
+   },
+   {
+    "time": "57421.756",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.8789",
+    "e_magnitude": "0.0474"
+   },
+   {
+    "time": "57421.800",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.7967",
+    "e_magnitude": "0.0270"
+   },
+   {
+    "time": "57421.863",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.8124",
+    "e_magnitude": "0.1292"
+   },
+   {
+    "time": "57466.742",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.0252",
+    "e_magnitude": "0.0334"
+   },
+   {
+    "time": "57466.742",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.1415",
+    "e_magnitude": "0.0678"
+   },
+   {
+    "time": "57466.742",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.3197",
+    "e_magnitude": "0.1753"
+   },
+   {
+    "time": "57487.742",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.1550",
+    "e_magnitude": "0.0375"
+   },
+   {
+    "time": "57487.742",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.0971",
+    "e_magnitude": "0.0644"
+   },
+   {
+    "time": "57487.742",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.6613",
+    "e_magnitude": "0.2373"
+   },
+   {
+    "time": "57521.598",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.2541",
+    "e_magnitude": "0.0393"
+   },
+   {
+    "time": "57521.598",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.0649",
+    "e_magnitude": "0.0600"
+   },
+   {
+    "time": "57521.598",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.7363",
+    "e_magnitude": "0.2552"
+   },
+   {
+    "time": "57565.047",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.1984",
+    "e_magnitude": "0.0677"
+   },
+   {
+    "time": "57565.114",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.3408",
+    "e_magnitude": "0.0564"
+   },
+   {
+    "time": "57565.114",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.1024",
+    "e_magnitude": "0.2360"
+   },
+   {
+    "time": "57581.130",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.4053",
+    "e_magnitude": "0.1852"
+   },
+   {
+    "time": "57581.218",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.5046",
+    "e_magnitude": "0.0493"
+   },
+   {
+    "time": "57581.230",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.2916",
+    "e_magnitude": "0.0638"
+   },
+   {
+    "time": "57639.960",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.8010",
+    "e_magnitude": "0.0620"
+   },
+   {
+    "time": "57665.334",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.8667",
+    "e_magnitude": "0.0696"
+   },
+   {
+    "time": "57665.334",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.7039",
+    "e_magnitude": "0.1002"
+   },
+   {
+    "time": "57665.334",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.5848",
+    "e_magnitude": "0.2211"
+   },
+   {
+    "time": "57734.115",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.0095",
+    "e_magnitude": "0.0811"
+   },
+   {
+    "time": "57747.405",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.0038",
+    "e_magnitude": "0.0756"
+   },
+   {
+    "time": "57747.405",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.7813",
+    "e_magnitude": "0.1132"
+   },
+   {
+    "time": "57747.405",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.4032",
+    "e_magnitude": "0.1871"
+   },
+   {
+    "time": "57792.963",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.0887",
+    "e_magnitude": "0.0886"
+   },
+   {
+    "time": "57792.963",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.3423",
+    "e_magnitude": "0.2717"
+   },
+   {
+    "time": "57792.963",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.0483",
+    "upperlimit": true
+   },
+   {
+    "time": "57799.645",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.1829",
+    "e_magnitude": "0.0924"
+   },
+   {
+    "time": "57799.645",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.8798",
+    "e_magnitude": "0.1304"
+   },
+   {
+    "time": "57799.645",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.9457",
+    "e_magnitude": "0.3149"
+   },
+   {
+    "time": "57842.382",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.3769",
+    "e_magnitude": "0.1049"
+   },
+   {
+    "time": "57842.382",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "18.7546",
+    "e_magnitude": "0.0643"
+   },
+   {
+    "time": "57842.382",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.2994",
+    "e_magnitude": "0.1854"
+   },
+   {
+    "time": "57867.054",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.3735",
+    "e_magnitude": "0.1122"
+   },
+   {
+    "time": "57867.054",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.9066",
+    "e_magnitude": "0.1394"
+   },
+   {
+    "time": "57867.054",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.8657",
+    "e_magnitude": "0.2983"
+   },
+   {
+    "time": "57898.543",
+    "u_time": "MJD",
+    "band": "G",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "20.4774",
+    "e_magnitude": "0.1272"
+   },
+   {
+    "time": "57898.543",
+    "u_time": "MJD",
+    "band": "BP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.7840",
+    "e_magnitude": "0.1811"
+   },
+   {
+    "time": "57898.543",
+    "u_time": "MJD",
+    "band": "RP",
+    "system": "AB",
+    "source": "1",
+    "telescope": "Gaia",
+    "instrument": "GaiaDR4",
+    "magnitude": "19.7595",
+    "e_magnitude": "0.3113"
+   }
+  ],
+  "redshift": [
+   {
+    "value": "0.2326",
+    "source": "1"
+   }
+  ]
+ }
+}

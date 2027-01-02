@@ -1,0 +1,170 @@
+{
+ "tde_shock": {
+  "starmass": {
+   "min_value": 0.01,
+   "max_value": 30
+  },
+  "nhhost": {
+   "min_value": 1e+16,
+   "max_value": 1e+23,
+   "log": true
+  },
+  "b": {
+   "min_value": 0.0,
+   "max_value": 2.0
+  },
+  "bhmass": {
+   "min_value": 50000.0,
+   "max_value": 10000000000.0,
+   "log": true
+  },
+  "frad": {
+   "min_value": 0.005,
+   "max_value": 0.2,
+   "log": true
+  },
+  "efficiency": {
+   "min_value": 0.01,
+   "max_value": 0.1,
+   "log": true
+  },
+  "texplosion": {
+   "min_value": -500.0,
+   "max_value": 0.0
+  },
+  "variance": {
+   "min_value": 0.001,
+   "max_value": 1.0,
+   "log": true
+  },
+  "lphoto": {
+   "min_value": 0.0,
+   "max_value": 2.0
+  },
+  "Rph0": {
+   "min_value": 0.0001,
+   "max_value": 10000.0,
+   "log": true
+  },
+  "lumdist": {
+   "min_value": 1851.0,
+   "max_value": 2371.6
+  }
+ },
+ "slsn": {
+  "nhhost": {
+   "min_value": 1e+16,
+   "max_value": 1e+23,
+   "log": true
+  },
+  "Pspin": {
+   "min_value": 1.0,
+   "max_value": 10.0
+  },
+  "Bfield": {
+   "min_value": 0.1,
+   "max_value": 10.0
+  },
+  "Mns": {
+   "min_value": 1.0,
+   "max_value": 2.0
+  },
+  "thetaPB": {
+   "min_value": 0.0,
+   "max_value": 1.57079632679
+  },
+  "texplosion": {
+   "min_value": -500.0,
+   "max_value": 0.0
+  },
+  "kappa": {
+   "min_value": 0.05,
+   "max_value": 0.2
+  },
+  "kappagamma": {
+   "min_value": 0.1,
+   "max_value": 10000.0,
+   "log": true
+  },
+  "mejecta": {
+   "min_value": 0.1,
+   "max_value": 100.0,
+   "log": true
+  },
+  "vejecta": {
+   "min_value": 5000.0,
+   "max_value": 20000.0
+  },
+  "temperature": {
+   "min_value": 3000.0,
+   "max_value": 30000.0
+  },
+  "variance": {
+   "min_value": 0.001,
+   "max_value": 1.0,
+   "log": true
+  },
+  "lumdist": {
+   "min_value": 1851.0,
+   "max_value": 2371.6
+  }
+ },
+ "csm": {
+  "nhhost": {
+   "min_value": 1e+16,
+   "max_value": 1e+23,
+   "log": true
+  },
+  "texplosion": {
+   "min_value": -500.0,
+   "max_value": 0.0
+  },
+  "temperature": {
+   "min_value": 1000.0,
+   "max_value": 30000.0,
+   "log": true
+  },
+  "s": {
+   "min_value": 0.0,
+   "max_value": 1.0
+  },
+  "n": {
+   "value": 12.0
+  },
+  "delta": {
+   "value": 0.0
+  },
+  "r0": {
+   "value": 6.685
+  },
+  "mcsm": {
+   "min_value": 0.1,
+   "max_value": 300.0,
+   "log": true
+  },
+  "mejecta": {
+   "min_value": 0.1,
+   "max_value": 300.0,
+   "log": true
+  },
+  "vejecta": {
+   "min_value": 1000.0,
+   "max_value": 100000.0,
+   "log": true
+  },
+  "rho": {
+   "min_value": 1e-15,
+   "max_value": 1e-11,
+   "log": true
+  },
+  "variance": {
+   "min_value": 0.001,
+   "max_value": 1.0,
+   "log": true
+  },
+  "lumdist": {
+   "min_value": 1851.0,
+   "max_value": 2371.6
+  }
+ }
+}

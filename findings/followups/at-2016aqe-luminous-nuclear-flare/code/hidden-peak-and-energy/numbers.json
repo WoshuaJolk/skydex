@@ -1,0 +1,342 @@
+{
+ "asassn": {
+  "blank_fields": {
+   "bins": 88,
+   "mean": -0.2508,
+   "sd": 0.8778,
+   "lowest": -2.655,
+   "highest": 2.358
+  },
+  "target_quiet_bins": {
+   "bins": 25,
+   "rms": 1.246,
+   "highest": 2.487
+  },
+  "errors_scaled_by": 1.246,
+  "flux_uJy": [
+   {
+    "mjd_from": 57391,
+    "mjd_to": 57420,
+    "mjd": 57403.37,
+    "n": 32,
+    "flux": 49.85,
+    "error": 38.67
+   },
+   {
+    "mjd_from": 57420,
+    "mjd_to": 57437,
+    "mjd": 57428.35,
+    "n": 40,
+    "flux": 178.8,
+    "error": 30.71
+   },
+   {
+    "mjd_from": 57437,
+    "mjd_to": 57455,
+    "mjd": 57443.29,
+    "n": 18,
+    "flux": 208.1,
+    "error": 58.97
+   },
+   {
+    "mjd_from": 57455,
+    "mjd_to": 57470,
+    "mjd": 57460.83,
+    "n": 19,
+    "flux": 262.4,
+    "error": 51.46
+   },
+   {
+    "mjd_from": 57470,
+    "mjd_to": 57485,
+    "mjd": 57479.4,
+    "n": 12,
+    "flux": 237.2,
+    "error": 69.84
+   },
+   {
+    "mjd_from": 57485,
+    "mjd_to": 57500,
+    "mjd": 57489.89,
+    "n": 12,
+    "flux": 250.8,
+    "error": 72.35
+   },
+   {
+    "mjd_from": 57500,
+    "mjd_to": 57520,
+    "mjd": 57510.06,
+    "n": 15,
+    "flux": 154.5,
+    "error": 44.04
+   },
+   {
+    "mjd_from": 57520,
+    "mjd_to": 57545,
+    "mjd": 57539.92,
+    "n": 16,
+    "flux": 169.4,
+    "error": 55.32
+   },
+   {
+    "mjd_from": 57545,
+    "mjd_to": 57575,
+    "mjd": 57558.13,
+    "n": 34,
+    "flux": 35.79,
+    "error": 36.53
+   },
+   {
+    "mjd_from": 57575,
+    "mjd_to": 57600,
+    "mjd": 57589.78,
+    "n": 20,
+    "flux": 56.09,
+    "error": 58.99
+   },
+   {
+    "mjd_from": 57600,
+    "mjd_to": 57650,
+    "mjd": 57604.92,
+    "n": 16,
+    "flux": 14.74,
+    "error": 62.94
+   },
+   {
+    "mjd_from": 57437.6,
+    "mjd_to": 57482,
+    "mjd": 57462.36,
+    "n": 46,
+    "flux": 251.0,
+    "error": 36.1
+   },
+   {
+    "mjd_from": 57482,
+    "mjd_to": 57528,
+    "mjd": 57504.61,
+    "n": 27,
+    "flux": 180.5,
+    "error": 37.62
+   },
+   {
+    "mjd_from": 57437.6,
+    "mjd_to": 57528,
+    "mjd": 57482.61,
+    "n": 73,
+    "flux": 217.2,
+    "error": 26.05
+   }
+  ]
+ },
+ "energy_erg": {
+  "0.34": {
+   "low": {
+    "temperature_K": [
+     18000,
+     18000,
+     13000
+    ],
+    "peak_luminosity": 1.666e+45,
+    "energy": 1.762e+52
+   },
+   "middle": {
+    "temperature_K": [
+     28000,
+     28000,
+     19000
+    ],
+    "peak_luminosity": 4.03e+45,
+    "energy": 4.057e+52
+   },
+   "high": {
+    "temperature_K": [
+     36000,
+     36000,
+     25000
+    ],
+    "peak_luminosity": 7.226e+45,
+    "energy": 7.233e+52
+   },
+   "seen_330_1000nm_only": 7.447e+51
+  },
+  "0.367": {
+   "low": {
+    "temperature_K": [
+     18000,
+     18000,
+     13000
+    ],
+    "peak_luminosity": 1.925e+45,
+    "energy": 2e+52
+   },
+   "middle": {
+    "temperature_K": [
+     28000,
+     28000,
+     19000
+    ],
+    "peak_luminosity": 4.609e+45,
+    "energy": 4.555e+52
+   },
+   "high": {
+    "temperature_K": [
+     36000,
+     36000,
+     25000
+    ],
+    "peak_luminosity": 8.235e+45,
+    "energy": 8.086e+52
+   },
+   "seen_330_1000nm_only": 8.728e+51
+  },
+  "0.42": {
+   "low": {
+    "temperature_K": [
+     18000,
+     18000,
+     13000
+    ],
+    "peak_luminosity": 2.482e+45,
+    "energy": 2.492e+52
+   },
+   "middle": {
+    "temperature_K": [
+     28000,
+     28000,
+     19000
+    ],
+    "peak_luminosity": 5.828e+45,
+    "energy": 5.557e+52
+   },
+   "high": {
+    "temperature_K": [
+     36000,
+     36000,
+     25000
+    ],
+    "peak_luminosity": 1.033e+46,
+    "energy": 9.785e+52
+   },
+   "seen_330_1000nm_only": 1.155e+52
+  }
+ },
+ "black_hole": {
+  "limits_sun_like_star": {
+   "spin 0": 90000000.0,
+   "spin 0.68": 190500000.0,
+   "spin 1": 724400000.0
+  },
+  "Kormendy & Ho 2013, bulges": {
+   "p16": 327700000.0,
+   "median": 717900000.0,
+   "p84": 1574000000.0,
+   "chance_below_limit": {
+    "spin 0": 0.003622,
+    "spin 0.68": 0.04537,
+    "spin 1": 0.5047
+   },
+   "if_a_flare_is_seen": {
+    "spin 0": {
+     "p16": 57320000.0,
+     "median": 74570000.0,
+     "p84": 85990000.0
+    },
+    "spin 0.68": {
+     "p16": 102900000.0,
+     "median": 147400000.0,
+     "p84": 177700000.0
+    },
+    "spin 1": {
+     "p16": 213900000.0,
+     "median": 392900000.0,
+     "p84": 598200000.0
+    }
+   }
+  },
+  "Greene et al. 2020, early types": {
+   "p16": 126700000.0,
+   "median": 595400000.0,
+   "p84": 2776000000.0,
+   "chance_below_limit": {
+    "spin 0": 0.1121,
+    "spin 0.68": 0.2318,
+    "spin 1": 0.5504
+   },
+   "if_a_flare_is_seen": {
+    "spin 0": {
+     "p16": 17840000.0,
+     "median": 43940000.0,
+     "p84": 73730000.0
+    },
+    "spin 0.68": {
+     "p16": 26840000.0,
+     "median": 76700000.0,
+     "p84": 146300000.0
+    },
+    "spin 1": {
+     "p16": 44760000.0,
+     "median": 166500000.0,
+     "p84": 440800000.0
+    }
+   }
+  },
+  "Greene et al. 2020, all types": {
+   "p16": 46730000.0,
+   "median": 317000000.0,
+   "p84": 2155000000.0,
+   "chance_below_limit": {
+    "spin 0": 0.2571,
+    "spin 0.68": 0.3959,
+    "spin 1": 0.6652
+   },
+   "if_a_flare_is_seen": {
+    "spin 0": {
+     "p16": 6400000.0,
+     "median": 25930000.0,
+     "p84": 62220000.0
+    },
+    "spin 0.68": {
+     "p16": 8643000.0,
+     "median": 40390000.0,
+     "p84": 116600000.0
+    },
+    "spin 1": {
+     "p16": 12280000.0,
+     "median": 70810000.0,
+     "p84": 297700000.0
+    }
+   }
+  },
+  "Reines & Volonteri 2015, active nuclei": {
+   "p16": 10830000.0,
+   "median": 39870000.0,
+   "p84": 147000000.0,
+   "chance_below_limit": {
+    "spin 0": 0.7326,
+    "spin 0.68": 0.8831,
+    "spin 1": 0.987
+   },
+   "if_a_flare_is_seen": {
+    "spin 0": {
+     "p16": 5588000.0,
+     "median": 18400000.0,
+     "p84": 49090000.0
+    },
+    "spin 0.68": {
+     "p16": 6127000.0,
+     "median": 21660000.0,
+     "p84": 69220000.0
+    },
+    "spin 1": {
+     "p16": 6414000.0,
+     "median": 23580000.0,
+     "p84": 85910000.0
+    }
+   }
+  },
+  "Ramsden et al. 2022, disruption hosts": [
+   7462000.0,
+   10150000.0
+  ]
+ }
+}
