@@ -1,0 +1,105 @@
+{
+ "target": {
+  "ra_deg": 80.23413604550805,
+  "dec_deg": -69.52726386671024,
+  "skycell_1006_1008": "082m68x33y39",
+  "detector_1018": "WFI02"
+ },
+ "archive": "https://stpubdata.s3.amazonaws.com/roman/public/ (anonymous public bucket, MAST/STScI)",
+ "file_paths": "Level-4 catalogue: <program>/L4/<archive_file>. Level-2 image: <program>/L2/<obs_id>_cal.asdf with obs_id from l2_frames.csv.",
+ "listing_query": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/<program>/L4/<name prefix>",
+ "exact_exposures": "The archive_file column of lightcurves_p1006_p1008_p1018.csv names the source file of every row, including rows left out of the fits.",
+ "photometry": "Column psf_flux of the nearest catalogue source within 0.25 arcsec. Program 1018 rows use one exposure and detector per file.",
+ "timing": {
+  "header_keywords": "Level-4 parquet metadata roman.meta.coadd_info.time_first, time_last and exposure_time",
+  "program_1006": "time_first + 33.2 s. This is half the 66.41 s exposure in F062, F087, F106, F129, F158 and F184. F146 exposures are 60.09 s, so half an exposure is 30.04 s and the F146 times are 3.2 s late by that definition.",
+  "program_1008": "Midpoint of time_first and time_last (exposures of 240 s in F146 and 265 s in F062 and F087, elapsed 290 s and 316 s).",
+  "program_1018": "Midpoint of exposure start and end (66.41 s exposures, 69.57 s elapsed). Measured the same way, Program 1006 times would be 1.6 s later, or 1.6 s earlier in F146.",
+  "barycentric": "UTC to BJD_TDB with the light-travel time from the centre of the Earth, not from Roman at L2. The difference is at most about 5 s (6e-5 d)."
+ },
+ "exposure_selection": {
+  "program_1006": "Catalogues of skycell 082m68x33y39: all F146, F087 and F062 files of at least 5 MB and the 12 largest in each of F106, F129, F158, F184 and F213. 252 files contain the target (none in F213).",
+  "program_1006_quality_cut": "Used in the fits if n_comparison >= 10 and ensemble_mad < 0.25: 207 of 252.",
+  "program_1008": "Same skycell, F062, F087 and F146 files of at least 4 MB: 12.",
+  "program_1018": "All 216 WFI02 exposures of 2026-11-17, less 10 without a usable flux."
+ },
+ "ensemble_scale": "Median over the stars of (flux in this exposure / flux in the reference catalogue), matched within 0.25 arcsec. ensemble_mad is the median absolute deviation divided by that median.",
+ "comparison_stars_program_1006": {
+  "rule": "First 30 sources in file order, 3-40 arcsec from the target, psf_flux 8000-80000 nJy.",
+  "reference_catalogue": "roman/public/1006/L4/r01006_p_v01002001007014_082m68x33y39_f146_cat.parquet",
+  "columns": [
+   "ra_deg",
+   "dec_deg",
+   "reference_psf_flux_njy"
+  ],
+  "stars": [
+   [80.22868, -69.538025, 15496.6],
+   [80.229373, -69.538063, 8041.2],
+   [80.230599, -69.537973, 8691.3],
+   [80.238577, -69.537976, 11726.5],
+   [80.230991, -69.53776, 11786.8],
+   [80.231776, -69.537701, 8630.7],
+   [80.2205, -69.537278, 40582.5],
+   [80.241927, -69.537759, 11508.6],
+   [80.232971, -69.537605, 19485.8],
+   [80.239199, -69.537632, 13071.7],
+   [80.226719, -69.537355, 52863.5],
+   [80.242395, -69.537504, 9243.1],
+   [80.236535, -69.537345, 25430.4],
+   [80.223735, -69.537232, 16661.7],
+   [80.241526, -69.537397, 19966.7],
+   [80.235121, -69.537325, 12627.7],
+   [80.221054, -69.537065, 30564.4],
+   [80.227649, -69.537155, 10691.5],
+   [80.230461, -69.537198, 8090.1],
+   [80.233631, -69.537119, 20337.1],
+   [80.242062, -69.537212, 8177.6],
+   [80.245065, -69.537292, 10403.6],
+   [80.231298, -69.537067, 16881.7],
+   [80.232857, -69.537067, 16963.9],
+   [80.222449, -69.536869, 33684.0],
+   [80.235451, -69.537028, 9084.1],
+   [80.228245, -69.536853, 8935.5],
+   [80.217422, -69.53662, 25082.6],
+   [80.238304, -69.536909, 22986.4],
+   [80.235437, -69.536859, 14624.2]
+  ]
+ },
+ "comparison_stars_program_1008": {
+  "rule": "First 25 sources in file order, 3-45 arcsec from the target, psf_flux 8000-80000 nJy.",
+  "reference_catalogue": "roman/public/1008/L4/r01008_p_v01001001002005_082m68x33y39_f062_cat.parquet",
+  "columns": [
+   "ra_deg",
+   "dec_deg",
+   "reference_psf_flux_njy"
+  ],
+  "stars": [
+   [80.23043, -69.539623, 21665.9],
+   [80.237631, -69.539586, 15692.4],
+   [80.231583, -69.539525, 8703.7],
+   [80.226399, -69.539211, 11185.7],
+   [80.24133, -69.5394, 9435.1],
+   [80.224816, -69.539098, 14378.8],
+   [80.227079, -69.5391, 9753.0],
+   [80.240686, -69.539014, 59206.8],
+   [80.226022, -69.538868, 18446.2],
+   [80.233456, -69.53891, 8231.9],
+   [80.241698, -69.53893, 65636.6],
+   [80.221139, -69.538462, 25075.5],
+   [80.220281, -69.538443, 20064.0],
+   [80.223197, -69.538366, 56539.2],
+   [80.237998, -69.538467, 46930.6],
+   [80.227873, -69.538217, 18128.8],
+   [80.220476, -69.538055, 17174.0],
+   [80.243663, -69.538202, 33230.2],
+   [80.224439, -69.537979, 8671.7],
+   [80.229063, -69.537497, 54974.4],
+   [80.245023, -69.538102, 57227.0],
+   [80.216726, -69.537758, 8048.1],
+   [80.230994, -69.53777, 9282.2],
+   [80.249561, -69.538053, 9108.5],
+   [80.235669, -69.537738, 38654.3]
+  ]
+ },
+ "comparison_stars_program_1018": "Listed with separations and fluxes in comparison_stars_p1018.csv. No ensemble correction was applied to Program 1018."
+}
