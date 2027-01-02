@@ -1,0 +1,4 @@
+sample,days_apart,galaxies_compared,galaxies_passing
+control,under 30,5654,2
+search,90 or more,8604,64
+fresh control (not used to set the cuts),under 30,2439,1
