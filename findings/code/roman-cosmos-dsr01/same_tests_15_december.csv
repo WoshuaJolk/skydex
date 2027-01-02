@@ -1,0 +1,31 @@
+object,kind,images,images_above_3,images_usable,most_above_3_at_40_places_beside,stack_score,best_of_120_displaced,single_image_positions,chi2_fixed_place,chi2_straight_line,degrees_of_freedom,width_arcsec
+DSR01,this work,14,10,13,2,16.8,6.6,9,40799,16.4,14,0.21
+RD-25,published,14,13,14,0,19.5,6.1,10,64628,19.1,16,0.20
+SFJC-C1,published,14,14,14,2,27.8,9.4,12,41147,20.4,20,0.23
+SFJC-C2,published,14,14,14,1,28.5,5.3,14,67074,34.3,24,0.21
+SFJC-C3,published,21,16,20,3,28.2,8.1,11,33108,33.4,18,0.28
+SFJC-C4,published,21,18,21,2,26.9,10.3,9,15485,4.3,14,0.30
+SFJC-C5,published,14,11,14,3,20.0,6.1,10,44152,5.2,16,0.25
+SFJC-C6,published,14,14,14,0,23.1,7.8,13,72699,34.9,22,0.20
+SFJC-C7,published,14,14,14,3,25.5,9.2,13,65311,25.5,22,0.24
+SFJC-C9,published,14,11,14,1,17.8,7.1,11,116963,40.1,18,0.20
+CT1,published,21,21,21,3,36.7,11.2,17,145890,20.7,30,0.29
+J095902.4+024026,published,14,14,14,4,29.9,10.9,0,,,,0.29
+J095919.9+025004,published,21,21,21,2,35.4,11.0,21,121750,62.3,38,0.23
+J100014.3+023847,published,21,19,19,4,32.5,8.3,19,88573,38.6,34,0.23
+J100300.0+020042,published,21,21,21,3,34.7,9.9,13,39255,18.1,22,0.28
+J100015.1+021539,published,14,7,14,4,19.5,10.8,0,,,,0.31
+F000,false detection of the mirrored search,21,7,21,3,8.8,7.0,2,,,,0.43
+F001,false detection of the mirrored search,21,1,19,7,6.7,11.1,1,,,,0.38
+F002,false detection of the mirrored search,14,3,13,3,9.9,7.4,0,,,,0.92
+F003,false detection of the mirrored search,21,4,21,7,8.1,13.4,4,5174,4.2,4,0.28
+F004,false detection of the mirrored search,14,2,14,1,6.7,5.3,1,,,,0.20
+F005,false detection of the mirrored search,14,2,14,2,9.0,8.4,0,,,,0.47
+F006,false detection of the mirrored search,14,2,14,3,6.2,9.7,0,,,,0.52
+F007,false detection of the mirrored search,21,1,18,3,3.7,6.8,0,,,,0.13
+F008,false detection of the mirrored search,28,3,21,3,7.7,7.4,1,,,,0.21
+F009,false detection of the mirrored search,21,2,21,2,8.7,8.2,0,,,,0.27
+F013,false detection of the mirrored search,14,0,14,2,3.9,6.2,1,,,,0.30
+F029,false detection of the mirrored search,21,3,17,1,7.1,7.2,1,,,,0.30
+F056,false detection of the mirrored search,14,0,14,3,5.9,9.1,1,,,,0.42
+F062,false detection of the mirrored search,14,0,14,0,3.5,5.1,1,,,,0.24
