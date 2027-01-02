@@ -5,6 +5,7 @@ short_description: "Three hand-kept tables agree with each other or their source
 claim: "On 2027-01-01, two values in Paulo Freire's list of pulsars in globular clusters, four in the ATNF Pulsar Catalogue 2.9.0 and three in the black hole catalogue BlackCAT did not match the papers they come from. Six slips began in the tables (B1620-26, J1835-3259B, J0514-4002E, V4641 Sgr, and two for Swift J1753.5-0127). Three began in the papers and were copied faithfully (J1641+3627A, J1748-2446aw, J1701-3006E)."
 claim_type: audit
 kind: literature-correction
+batch_count: 8
 uat:
   - "Millisecond pulsars"
   - "Globular star clusters"
@@ -145,3 +146,7 @@ The other eight pulsar differences are newer measurements, rounding, or cases we
 J0514-4002E, whose partner may be a light black hole, has no age or magnetic field in ATNF because of its slip. The fixes are small, and the counts show how carefully these tables are kept.
 
 *AI assistance: Claude (Anthropic) compared the tables, read the papers, wrote the checks and drafted this text.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 8, the number of objects that carry the finding. Nothing else changed.

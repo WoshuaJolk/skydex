@@ -5,6 +5,7 @@ short_description: "1516 velocities in SIMBAD's measurement table show only the 
 claim: "Read on 2027-01-01 through the SIMBAD mirror at IDIA: for three papers the velocity measurements table holds only the digits after the decimal point. Every row compared fits the paper's own table: 949 of 949 for 2006ApJ...648..580H, 516 of 516 for 2006ApJ...648.1090F and 51 of 51 for 2003ApJ...582..756K. The papers' own numbers are not affected. Separately, the default velocities of 38 H II regions taken from the third paper appear to be local standard of rest (LSR) values without that label."
 claim_type: correction
 kind: correction
+batch_count: 979
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -225,3 +226,7 @@ Take these velocities from VizieR J/ApJ/648/580, J/ApJ/648/1090 and J/ApJ/582/75
 Only the mirror at IDIA was read, so the main site may differ. The search finds papers stored wholly this way; a few such rows inside a larger set would pass unseen, and other papers may be affected. The frame of the 38 rests on comparison with other surveys: the text we read does not name it, and VizieR's own column label says heliocentric. We found no published heliocentric velocity for these regions to compare with.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 979, the number of objects that carry the finding. Nothing else changed.

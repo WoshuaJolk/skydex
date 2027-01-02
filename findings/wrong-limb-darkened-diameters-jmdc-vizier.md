@@ -5,6 +5,7 @@ short_description: "A diameter column that holds the limb-darkening factor for o
 claim: "In the JMMC Measured Stellar Diameters Catalogue as served by the IDIA mirror of VizieR (II/345), read on 2027-01-01, the limb-darkened diameter of 74 stars from one paper holds the correction factor (1.017 to 1.030). The paper and the current JMDC file give 1.046 to 3.970 mas. The JMDC page itself held the factor in 2021 and 2022."
 claim_type: audit
 kind: literature-correction
+batch_count: 74
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -140,3 +141,7 @@ No other paper shows either slip.
 The largest of the 74 errors is a factor of 3.86. Our first rule asked for a factor of 10, which these rows miss; a later comparison of the two diameter columns found them. We had also planned to check, over the whole table, that LDdiam is mu-lambda times the uniform-disk diameter. That check failed as planned, since mu-lambda holds something other than such a factor in 338 rows; where it lies between 1 and 1.2, 131 of 132 rows from other papers agree. Nine single rows from eight other papers have unusual ratios and were not followed up. II/345 was read at one mirror, and the main site may hold a newer version. The fault is in the values, and the JMDC page of 2021 and 2022 shows the same ones, so it did not start at the mirror. 36 of its 2013 rows found no partner in the current file. Both papers were read as preprints.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 74, the number of objects that carry the finding. Nothing else changed.

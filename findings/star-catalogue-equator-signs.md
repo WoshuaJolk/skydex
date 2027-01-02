@@ -5,6 +5,7 @@ short_description: "Three VizieR tables have lost the minus sign of the declinat
 claim: "In the VizieR tables of III/21 (radial velocities, 1953), II/169 (Geneva photometry, 1988) and III/148A appendix 2 (interstellar lines, 1991), read at the IDIA mirror, 350 rows (280 stars) give a northern declination to a star less than a degree south of the equator. Each listed position is more than 6 arcmin from the star named in the row and within 3 arcmin of it once the sign is reversed. The file behind III/21 does hold the right sign, in a second place that the table does not use."
 claim_type: audit
 kind: literature-correction
+batch_count: 280
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -186,3 +187,7 @@ Match by star number and take coordinates from SIMBAD or Gaia. The J2000 columns
 - Whether the printed catalogues have the fault was not checked.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 280, the number of objects that carry the finding. Nothing else changed.

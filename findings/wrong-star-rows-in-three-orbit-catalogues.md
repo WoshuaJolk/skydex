@@ -5,6 +5,7 @@ short_description: "Rows of three double-star catalogues that carry the number o
 claim: "In three catalogues as read on 2027-01-01, 73 rows carry a star number that belongs to another star or a position away from their star: 36 in the Sixth Catalog of Orbits of Visual Binary Stars (ORB6), 29 in the SB9 catalogue of spectroscopic binary orbits as served by VizieR, and 8 in the Multiple Star Catalog (MSC). Twelve of the SB9 positions follow one slip, a lost leading zero in the seconds."
 claim_type: audit
 kind: literature-correction
+batch_count: 69
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -148,3 +149,7 @@ The test passes about 99 per cent of all rows, including 49 of 50 random ORB6 ro
 Rows without an HD or HIP number were not tested, nor MSC rows newer than its December 2023 copy. ORB6 offsets under one degree are not counted, since fast-moving stars produce them. We could not reach the SB9 web page, so some SB9 rows may be right there. Two SB9 rows (559 and 2587) hold the right number beside the wrong one. Maintainers may know of some rows.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 69, the number of objects that carry the finding. Nothing else changed.

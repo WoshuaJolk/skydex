@@ -5,6 +5,7 @@ short_description: "Gaia distances keep 28 of 38 fast white dwarfs above the 200
 claim: "Oppenheimer et al. (2001) listed 38 cool white dwarfs as members of the Galactic halo, using distances estimated from colour. With Gaia DR4 distances and proper motions and the same method, 28 of the 38 still move faster than their limit of 94 km/s in the plane of the Galaxy, 10 do not, and 14 move faster than 200 km/s. Passing 94 km/s does not by itself mark a halo star: in our model, stars of the thick disc picked the same way in 2001 would give 25 to 31 of 38 above 94 km/s, but at most about 1 above 200 km/s."
 claim_type: audit
 kind: catalogue-test
+batch_count: 38
 uat:
   - "White dwarf stars"
   - "Stellar kinematics"
@@ -117,3 +118,7 @@ Ten parallaxes measured from the ground by Ducourant et al. agree with Gaia with
 - Except for the 13 stars above, the speeds rest on the assumption of no motion out of the plane.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 38, the number of objects that carry the finding. Nothing else changed.

@@ -5,6 +5,7 @@ short_description: "The much-used uvby-beta star catalogue has lost the minus si
 claim: "In the archived file of II/215 (Hauck and Mermilliod 1998, uvby-beta photometry), 185 rows (183 stars) have the sign of the B1950 declination reversed. Listed between +00 and +01 degrees, they sit more than 5 arcmin from the star named in the row and within 2 arcmin of it once the sign is flipped. Every row listed +00 whose star lies more than 5 arcmin south is affected (175 of 175)."
 claim_type: audit
 kind: literature-correction
+batch_count: 183
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -218,3 +219,7 @@ Match by HD or other number, and take coordinates from SIMBAD. The J2000 columns
 - Rows without an HD number outside the 00 zone were not checked, and the photometry was not tested.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 183, the number of objects that carry the finding. Nothing else changed.

@@ -5,6 +5,7 @@ short_description: "Twelve quasars carry the ratios of 12 others, eight ratios a
 claim: "Three published tables of black holes in the early universe each contain some cells that do not fit their own rows. In Table 1 of XQR-30 (Mazzucchelli et al. 2023), the last 12 quasars carry the Eddington ratios of the first 12. In the X-shooter/ALMA paper (Farina et al. 2022), eight ratios from the C IV line, in four quasars, are 4.3 to 5.5 times higher than the table's own luminosity and mass give. In the JADES census (Juodzbalis et al. 2026), the mass of GN-11836 is printed as 10^6.06 Suns, but its own row gives 10^6.97. Every other ratio in the tables agrees. Figures in the first and third papers show the right values, and the median of the second does not change."
 claim_type: audit
 kind: literature-correction
+batch_count: 17
 uat:
   - "Quasars"
   - "Supermassive black holes"
@@ -164,3 +165,7 @@ We recomputed 247 ratios with each paper's own constant. As a control, 90 per ce
 The last four rows give two C IV recipes (VP06, Coatman). Tortosa et al. (2024, arXiv:2410.12786) print two of these values, 0.57 for J1030+05 and 0.48 for J1306+03, citing XQR-30. Their own luminosities and masses give 0.56 and 0.51, so their table is hardly affected.
 
 *AI assistance: Claude (Anthropic) did the queries, coding, checks and drafting under the author's direction.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 17, the number of objects that carry the finding. Nothing else changed.

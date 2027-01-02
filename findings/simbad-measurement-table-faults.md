@@ -5,6 +5,7 @@ short_description: "Proper motions 1000 times too small, lost minus signs, swapp
 claim: "As read on the IDIA mirror on 2027-01-01, SIMBAD's measurement tables hold a wrong column, unit or sign for ten references, and 10 objects have a main proper motion 1000 times too small as a result. In each case the value differs from what the field is for."
 claim_type: correction
 kind: correction
+batch_count: 1088
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -116,3 +117,7 @@ Two further references, 2011AJ....142..136L and 2014A&A...565A.100M, give iron a
 Across 20 random references per table, no row showed the proper motion, swap or scaling patterns; v sin i equalled its error in 135 of 16,922 rows. This control compares SIMBAD rows with each other and with SIMBAD's main values, not with papers. The acceptance rule (80% of at least 20 rows, under 30% when shuffled) was written after the first screens. Only the mirror was read: the main SIMBAD site was unavailable to us, so we cannot say whether it shows the same rows. For 2012A&A...542A.105L, 2012MNRAS.425.2840D and 2019MNRAS.489.1533L we read the arXiv version only, which may differ from the journal. Large references were skipped, and other faults may remain.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 1088, the number of objects that carry the finding. Nothing else changed.

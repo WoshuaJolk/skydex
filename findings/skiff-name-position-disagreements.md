@@ -5,6 +5,7 @@ short_description: "Rows whose position is that of a star with a number one char
 claim: "In VizieR B/mk/mktypes as read on 2027-01-01, the star name and the position disagree in 60 rows (56 names): the position is that of a star whose HD or BD number is one slip from the printed one, and the listed magnitude, the listed type or another row agrees."
 claim_type: audit
 kind: literature-correction
+batch_count: 56
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -131,3 +132,7 @@ Either field can be the one that slipped. For HD 52597 the remark gives MWC 832,
 Listed magnitudes may have been taken with the position and do not show which field is right. Where a slip arose is not known. Not tested: about 700,000 rows named otherwise, and 1,155 HD and 68,446 BD, CD and CPD rows whose numbers our lists lack. Rows may have changed since our copy.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 56, the number of objects that carry the finding. Nothing else changed.

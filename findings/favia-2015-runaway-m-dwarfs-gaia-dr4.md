@@ -5,6 +5,7 @@ short_description: "Measured distances put 18 of 20 candidate runaway red dwarfs
 claim: "Favia, West and Theissen (2015) listed 20 M dwarfs as runaway candidates, moving faster than 400 km/s in the frame of the Galaxy, with distances estimated from colour because none had been measured. With Gaia DR4 distances and proper motions and the radial velocities of that paper, 18 move slower than 400 km/s and 2 move at 404 and 416 km/s, each with an error of 8 km/s. The median speed is 280 km/s and none reaches the escape speed near the Sun (550 ± 50 km/s in the paper). Colour distances from the same catalogue are right on average; choosing stars for high speed picks those whose distance came out too large. The star listed at 659 km/s, which the authors named for a test with Gaia, moves at 319 km/s."
 claim_type: audit
 kind: catalogue-test
+batch_count: 20
 uat:
   - "M dwarf stars"
   - "Runaway stars"
@@ -118,3 +119,7 @@ The selection makes the difference. We gave random stars of normal metallicity t
 - A single star in a pair too close for Gaia to separate cannot be ruled out, though nothing in the DR4 astrometry suggests one.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 20, the number of objects that carry the finding. Nothing else changed.

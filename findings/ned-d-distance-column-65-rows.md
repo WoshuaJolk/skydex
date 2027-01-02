@@ -5,6 +5,7 @@ short_description: "A list of distances found without redshift has 25 rows that 
 claim: "In NED-D release 17.1.2, the 25 distance moduli credited to Terlevich et al. (2015) lie within 0.011 mag of a standard redshift curve, while the moduli computed from that paper's own table scatter about it by 0.91 mag. These 25 rows and 40 others also have a value in column D (metric distance, Mpc) that differs by a factor of 1+z from the list's own definition: 51 are too small (by up to 3.3 times) and 14 too large. For 7 of the 65 we did not settle whether column D or the modulus is at fault."
 claim_type: audit
 kind: literature-correction
+batch_count: 56
 uat:
   - "Galaxy distances"
   - "Astronomy databases"
@@ -165,3 +166,7 @@ The 25 moduli cannot serve as tests of cosmology. We do not know how the values 
 Another 23 rows differ by a factor H0/100, which may be intended, and 42 fit no pattern; neither group is counted.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 56, the number of objects that carry the finding. Nothing else changed.

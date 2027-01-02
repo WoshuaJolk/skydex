@@ -5,6 +5,7 @@ short_description: "Gaia DR4 distances show that 252 entries in the Variable Sta
 claim: "The International Variable Star Index (VSX) lists 252 stars as Cepheids that are too faint to be Cepheids of any kind. With Gaia DR4 parallaxes, each is at least 2.35 magnitudes below both the classical and the type II relation between period and brightness. Of 1,053 VSX Cepheids that Gaia DR4 also calls Cepheids, 10 fail the same test. For 176 of the 252, another catalogue already gives a different class, most often a spotted, rotating star. For 76 we found no other class. That survey lists of Cepheids contain such stars was known; the new part is the list."
 claim_type: audit
 kind: correction
+batch_count: 252
 uat:
   - "Cepheid variable stars"
   - "Variable stars"
@@ -199,3 +200,7 @@ A parallax can be wrong. As a test we matched 9,660 OGLE Cepheids of the Magella
 Limits: the light curves have 49 to 239 points each, and the weaker cases were not measured. The colour test was added after we had seen the first 63 light curves. Each star needs a closer look before its type is changed. The other classes are automatic too; ASAS-SN still calls 33 of the 252 Cepheids. The cut was raised from 4 to 8 times the scatter after a first run, and the 64 stars in between are in the file as grade B.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from a large language model (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 252, the number of objects that carry the finding. Nothing else changed.

@@ -5,6 +5,7 @@ short_description: "Seven gamma-ray bursts carry a wrong time, position or redsh
 claim: "On 2027-01-01 at least seven of the 2,046 rows of the Swift GRB Table held a value that the burst's own GCN circulars contradict: five times (GRB 081203B, 130606B, 190531B, 220511A, 241229B), two positions (130606B, 250317B) and one redshift (100316D, 0.014 instead of 0.059). Six of the eight cells hold the value of another burst. HEASARC's copy of the table has the same eight values."
 claim_type: audit
 kind: literature-correction
+batch_count: 7
 uat:
   - "Gamma-ray bursts"
   - "Astronomy databases"
@@ -134,3 +135,7 @@ Early values do not explain these cells: six belong to other bursts, and for the
 Limits: redshifts were not searched in full, so more rows may need a correction. Two keep a host redshift that a later circular replaced and are not counted here: GRB 150101B (0.093; 0.134 in GCN 17281) and GRB 200522A (photometric 0.4; 0.554 in GCN 28038). Durations, fluxes and magnitudes were not tested. An error that is also in a circular could escape. GRB 100316D may already be corrected in Veres and Racz (2026), of which we could read only the abstract. GRBweb shows the table's values beside others and uses right ones for all seven bursts.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic; Muse, Meta) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 7, the number of objects that carry the finding. Nothing else changed.

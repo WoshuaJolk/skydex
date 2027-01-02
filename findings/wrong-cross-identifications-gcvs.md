@@ -5,6 +5,7 @@ short_description: "Names in the GCVS identification file whose own position is 
 claim: "In the identification file of the General Catalogue of Variable Stars (GCVS) as read on 2027-01-01, 44 names listed for 41 variables belong more than 1 degree away. In 15, a southern star has a BD number with a plus sign."
 claim_type: audit
 kind: literature-correction
+batch_count: 41
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -142,3 +143,7 @@ BD numbers with a plus sign were given north of the 1855 equator. Precession sin
 Of BD names that SIMBAD knows, 11146 of 11162 agree, and 50 of 50 random ones. Flagged rows with fewer than two supports stay open (22), and two near 1 degree are left out. Names whose region or zone could hide a fault were not tested. The history of GCVS position corrections and light curves were not checked.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 41, the number of objects that carry the finding. Nothing else changed.

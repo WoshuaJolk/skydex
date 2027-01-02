@@ -5,6 +5,7 @@ short_description: "Velocities and TESS light show that these stars change brigh
 claim: "Eleven stars that variable-star catalogues list as Cepheids are close binaries. In Gaia DR4 their velocities run through one cycle while the listed period runs twice, and TESS light has two minima per orbit at the two phases where the velocity crosses its mean. A pulsating star would go through one velocity cycle per light cycle. Gaia DR4 already holds the orbits, and other lists had already rejected seven of the eleven as Cepheids or called them rotating stars; the new part is that they are binaries."
 claim_type: audit
 kind: literature-correction
+batch_count: 11
 uat:
   - "Cepheid variable stars"
   - "Ellipsoidal variable stars"
@@ -151,3 +152,7 @@ Gaia DR4 already has the orbits. Schmidt et al. (2011) measured ASAS J073841+091
 Limits: the control Cepheids are classical, while several of these stars are listed as type II. Eclipses may add to the minima.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 11, the number of objects that carry the finding. Nothing else changed.

@@ -5,6 +5,7 @@ short_description: "Near the equator, many rows of a much-used list of stellar r
 claim: "In the copy of III/244/catalog (Glebocki and Gnacinski 2005) served by VizieR's IDIA mirror, 206 of the 601 rows (155 of 365 stars) listed 5 arcmin to 1 degree from the celestial equator and resolved by SIMBAD have the declination sign reversed: they sit more than 10 arcmin from the named star and within 2 arcmin of it once the sign is flipped. No reversed row was found among 31,700 rows farther from the equator that have a Hipparcos position."
 claim_type: audit
 kind: literature-correction
+batch_count: 155
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -153,3 +154,7 @@ Match these stars by name. For a position search within a degree of the equator,
 - Rows beyond 1 degree were checked only if they have a Hipparcos number.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 155, the number of objects that carry the finding. Nothing else changed.

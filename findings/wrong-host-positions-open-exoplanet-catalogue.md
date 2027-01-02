@@ -5,6 +5,7 @@ short_description: "Planet systems listed more than an arcminute from their host
 claim: "In the Open Exoplanet Catalogue as read on 2027-01-01, 47 planet systems have positions more than 60 arcsec from the host star in both the NASA Exoplanet Archive and SIMBAD. In 25, the arcminutes of the listed and the true declination add to 60, as a line in an import script of the project would produce."
 claim_type: audit
 kind: literature-correction
+batch_count: 47
 uat:
   - "Astronomy databases"
   - "Catalogs"
@@ -139,3 +140,7 @@ K2-164 and K2-204 are listed north of the equator and lie south of it.
 The catalogue is run by volunteers, asks for corrections, and agrees with both sources in nearly every case: the same comparison agrees for 3593 of 3652 systems matched in both, and for 50 of 50 random ones. 13 systems found by one source only stay open (HATS-19, HATS-20 and HATS-21 among them show the same pattern), and 13 where another listed name agrees are not counted. Systems with neither match were not tested, and offsets under 60 arcsec were not looked at. The data file lists every flagged system.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 47, the number of objects that carry the finding. Nothing else changed.

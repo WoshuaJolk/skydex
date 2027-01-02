@@ -5,6 +5,7 @@ short_description: "Most 2011 runaway flags hold; 114 stars it missed are fast i
 claim: "Tetzlaff et al. (2011) searched 7663 Hipparcos stars they took as young for runaways. With Gaia DR4, 114 stars that are not among their 2547 candidates move faster than their 20 km/s tangential limit by more than three measurement errors under each of ten models of Galactic rotation and solar motion, with no sign of a binary in DR4. Of the stars they flagged on tangential velocity, 1087 of 1340 with a DR4 motion (81 per cent) are still above the limit."
 claim_type: audit
 kind: literature-correction
+batch_count: 114
 uat:
   - "Runaway stars"
   - "Proper motions"
@@ -111,3 +112,7 @@ Distance is the cause: with the Gaia parallax and the old Hipparcos motion, 91 p
 - The test rule for the flags was set on the first match alone (82 per cent held); the wider match was added later.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: Added batch_count: 114, the number of objects that carry the finding. Nothing else changed.
