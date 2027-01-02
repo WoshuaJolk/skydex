@@ -1,0 +1,1 @@
+select t.ls_id,t.ra,t.dec,t.type,t.dered_mag_r,t.shape_r,t.maskbits,p.z_phot_median,p.z_phot_std,p.z_spec from ls_dr9.tractor as t left join ls_dr9.photo_z as p on t.ls_id=p.ls_id where t.dered_mag_r between 0 and 21 and t.type in ('REX','DEV','EXP','SER') and (t.ra<0.06 or t.ra>359.94) and (t.dec between 5.39 and 5.51 or t.dec between 24.85 and 24.96)

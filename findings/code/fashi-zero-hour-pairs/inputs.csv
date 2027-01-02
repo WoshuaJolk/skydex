@@ -1,0 +1,8 @@
+file,source,sha256
+dr1.csv,https://zcp521.github.io/img/Table2-FASHI_extragalactic_HI_source_catalog.csv,e0346a4bedba17630d52f364676417a0fb270777ec3bcf62d57b2efddc6712a6
+dr2.csv,https://nadc.china-vo.org/res/file_upload/download?id=1538184,9c612acac23776b99630f72330f818ca01b6e76517d0107a7872b056b703db4a
+cross.csv,https://nadc.china-vo.org/res/file_upload/download?id=1538185,eab413cf007256c94450393987dc15dd7f471a1aefec569e96817e2ecaa8d61f
+a100.csv,https://egg.astro.cornell.edu/alfalfa/data/a100files/a100.code12.table2.190808.csv,a029d2786d0c41098777f1c2a17d2a4c993d1654a5144618b7998a537d6bdcd6
+seamls.csv,positions-source.csv,8a6b4808a200c22545cdb1b83d3b9db04e8e3a2d82e57b77ce966cc04614e976
+ned105367.fits.gz,https://ned.ipac.caltech.edu/spc1/2018/2018ApJ...861...49H/20/AGC_105367:S:HI:hgk2018.fits.gz,0e7f7d0d683c5dde8b1acb4bfa072bd567b2423f039b2f9e32890f15f653ffc9
+ned333313.fits.gz,https://ned.ipac.caltech.edu/spc1/2018/2018ApJ...861...49H/17/AGC_333313:S:HI:hgk2018.fits.gz,64b157bfe675b43b6c64da5a5e6ece75d14d477f6c359a411cc823d0061c1268
