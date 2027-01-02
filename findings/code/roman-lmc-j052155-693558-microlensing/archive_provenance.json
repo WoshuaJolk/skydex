@@ -1,0 +1,157 @@
+{
+ "target_name": "Roman J052155.05-693558.8",
+ "internal_ids": [
+  "wfi10_d0_24922",
+  "wfi10_d1_49740"
+ ],
+ "ra_icrs_deg": 80.479379,
+ "dec_icrs_deg": -69.59967,
+ "audit_utc": "2027-01-02",
+ "roman_programs": [
+  {
+   "proposal_id": 1028,
+   "role": "F146, MJD 61301.2 to 61327.1 (4 frames) and 61382.8 (2 frames)"
+  },
+  {
+   "proposal_id": 1035,
+   "role": "F158, MJD 61322.0 (unusable: comparison scatter 80 percent) and 61326.0"
+  },
+  {
+   "proposal_id": 1008,
+   "role": "Eight filters, MJD 61337.3 to 61337.4, already slightly brightened"
+  },
+  {
+   "proposal_id": 1006,
+   "role": "Eight filters, MJD 61353.8 to 61354.4, rising"
+  },
+  {
+   "proposal_id": 1018,
+   "role": "F146 every 2 minutes, fading: MJD 61361.7 (216 rows) and 61374.0 (648 rows)"
+  }
+ ],
+ "photometry": {
+  "level2_photometry": "Calibrated Level-2 images resampled to north up, east left, 0.11 arcsec per pixel, 101 x 101 pixels. Apertures of 2.2, 3.0 and 4.0 pixels centered on the fixed sky position; sky is the median of the pixels from 8 to 13 pixels, both ends included. ap*_corr = ap*_raw / comp_scale.",
+  "comparison_stars": "15 stars in the same 11 arcsec cutouts (11 in the worst F158 frame, MJD 61321.996, which is not used in any fit and whose star selection we could not reproduce). Their positions, F146 fluxes (ap22 and ap40 with the target sky annulus; ap25 with the annulus of comp_scale) and light centers are in comparison_stars_f146.csv.",
+  "flux_unit": "Count rates (DN/s). nJy = counts * conv_mjysr * pixel_area_sr * 1e15, using the values of the frame whose count scale the number is on: the frame itself for ap*_raw, the reference frame for ap*_corr. Multiplying ap*_corr by the frame's own factor mixes two detectors.",
+  "zero_point": "Program 1006 raw F146 flux gives 20.178 AB, against 20.179 in the Level-4 catalogue (median of the 14 finite ensemble-corrected fluxes, in nJy, before MJD 61354 in j1_pid1006_f146_lc.csv). Program 1008 comparison stars come out 14 to 25 percent brighter than in Program 1006 with the delivered factors, in every filter. The cause is not known. Comparison-star scaling removes it from all flux ratios; absolute fluxes use Program 1006.",
+  "level4": "Program 1018: single-exposure catalogue PSF fluxes, all 864 rows kept, 11 without a valid flux and flagged, 853 valid. Four valid rows come from the same exposures as the four Program 1018 Level-2 frames (file lines 7, 213, 237 and 851; MJD 61361.683004, 61361.957766, 61374.000486 and 61374.839130). They stay in the table, but analyze.py leaves them out of the bins and the slopes. Of the other 849, clipping removes 3 and 846 contribute. Program 1006: 30 catalogue detections, 27 with an ensemble correction.",
+  "orientation_check": "Nine Gaia DR3 stars in the cutout fall on image stars only for north up, east left.",
+  "times": "mjd_mid is mid-exposure UTC; bjd_tdb includes the barycentric correction.",
+  "comp_scale": "Comparison-star fluxes use a 2.5-pixel aperture with sky from 6 to 9.5 pixels. comp_scale is the median over the stars of flux / reference flux, and comp_mad is 1.4826 times the median absolute deviation of those ratios, divided by comp_scale. Reference: the Program 1008 frame in every filter except F146; in F146, the pixel-by-pixel median image of the four Program 1018 frames. For F146 the fluxes and reference fluxes are the columns ap25 and ref25 of comparison_stars_f146.csv, and analyze.py checks that they give comp_scale and comp_mad to better than 1e-4.",
+  "image_table": "l2_cutouts_f146.csv holds the full 101 x 101 pixels of two F146 frames, not a cropped stamp. With sky from 8 to 13 pixels it gives the stored 2.2, 3.0 and 4.0 pixel fluxes to better than 0.002 counts (checked by analyze.py). An earlier draft of this file gave the annulus as 8 to 12 pixels by mistake, which shifts the 4-pixel flux by up to 2.4 counts.",
+  "early_frames": "5 x 5 pixels around the target. MJD 61301: 11 pixels with nonzero DQ, bitmask 0x4 (JUMP_DET), comparison scatter 5.61 percent. MJD 61317: 20 pixels, bitmask 0x4, 17.95 percent. Neither has a DO_NOT_USE pixel (dnu_5x5 = 0), which alone does not certify clean photometry."
+ },
+ "prior_art_checks": {
+  "skydex_upstream_main": {
+   "commit_sha": "3d3d59353459819560bf01039df9f72417782662",
+   "checked": "re-run, 2027-01-02",
+   "method": "text search of all 68,353 tracked files for the coordinates (RA 80.478-80.480 next to Dec -69.599/-69.600), the name string and both catalogue IDs",
+   "matches": 0,
+   "status": "NO MATCH",
+   "earlier_commit_checked": "14fa44b9882d03ef5001065aa524cff08adc2ce8 (0 within 2 arcsec)"
+  },
+  "rubin_szapudi_2026_arxiv_2612_34368v1": {
+   "checked_full_html_bytes": 322953,
+   "matches": 0,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "ogle4_ews_2026_live": {
+   "url": "https://ogle.astrouw.edu.pl/ogle4/ews/2026/ews.html",
+   "checked": "re-run, 2027-01-02",
+   "matches": 0,
+   "status": "NOT INFORMATIVE",
+   "note": "The 2026 OGLE EWS listing includes BLG, GD, and DG events; no LMC field was identified, so this listing cannot exclude an LMC event."
+  },
+  "ogle4_variables_125570": {
+   "matches_within_2as": 0,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "vsx_12202": {
+   "matches_within_2as": 0,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "cao2026_rlmcv_45586": {
+   "matches_within_2as": 0,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "scopeml_roman_13301": {
+   "matches_within_2as": 0,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "vishnu597_hf_4076": {
+   "matches_within_2as": 0,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "nichher_zenodo_25522370": {
+   "nearest_arcsec": 15.49,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH"
+  },
+  "simbad": {
+   "radius_arcsec": 6,
+   "hits": 0,
+   "checked": "re-run, 2027-01-02, Cape Town mirror (main site down)",
+   "positive_control": "R136 at the same server returned 499 objects",
+   "status": "NO MATCH"
+  },
+  "ned": {
+   "url": "https://ned.ipac.caltech.edu/tap/sync",
+   "radius_arcsec": 6,
+   "hits": 1,
+   "checked": "re-run, 2027-01-02",
+   "positive_control": "a 1 arcmin search at R136 returned objects",
+   "hit": {
+    "name": "2MASS J05215503-6935554",
+    "ra_deg": 80.479301,
+    "dec_deg": -69.598724,
+    "separation_arcsec": 3.41
+   },
+   "status": "NO MATCH",
+   "note": "The one entry is a different star 3.4 arcsec north of the target: it falls on comparison star 1, which is resolved from the target. The first pass recorded zero hits, and a later attempt met a server error; this result replaces both."
+  },
+  "gaia_dr4_3as": {
+   "nearest_arcsec": 2.076,
+   "nearest_source_id": 4657985151871060864,
+   "checked": "first pass, 2027-01-02T06:19:32Z",
+   "status": "NO MATCH within 2.0 arcsec"
+  },
+  "gaia_dr3": {
+   "radius_arcsec": 6,
+   "nearest_arcsec": 2.07,
+   "checked": "re-run, 2027-01-02, ESA archive",
+   "status": "NO MATCH within 2.0 arcsec"
+  },
+  "gaia_science_alerts": {
+   "alerts_in_file": 27077,
+   "matches_within_30as": 0,
+   "checked": "re-run, 2027-01-02",
+   "status": "NO MATCH"
+  },
+  "openalex": {
+   "checked": "re-run, 2027-01-02",
+   "targeted_queries": {
+    "\"Roman J052155\"": 0,
+    "\"J052155.05-693558.8\"": 0,
+    "\"80.479379\"": 0
+   },
+   "targeted_matches": 0,
+   "status": "NO MATCH",
+   "bare_number_query": {
+    "query": "\"052155\"",
+    "count": 50,
+    "note": "Full-text hits on a bare digit string. All 50 titles were read: none concerns this object, the LMC, microlensing or Roman (most are medicine and biology)."
+   }
+  },
+  "not_checked": [
+   "Transient Name Server (needs an account)",
+   "MOA and KMTNet alert pages",
+   "OGLE or other archival photometry at this position before September 2026"
+  ]
+ }
+}
