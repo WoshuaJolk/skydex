@@ -733,3 +733,20 @@ In the tables, the column earlier_report gives the MPC designation also for thes
 | 26 in Aquarius | 2026-12-29 01:39:52 | 2026-12-30 00:01:36 (SLLTNX90: 18:00:26) |
 
 On 2 January 2027 none of my observations had been published by the MPC. Most were in the processing queue that the MPC calls "whatcode". Some were marked as near-duplicates or as needing manual attention.
+
+## Added on 2 January 2027, thirty-fourth update
+
+**SLLTNZ3 in CFHT images of July 2019.** The orbit from DECam gave its place on 1 and 2 July 2019 (UTC) to better than 1 arcsec. I then looked there in 80 exposures of CFHT MegaCam (run 19AC24, gri filter, 205 s each) that had not been used before.
+
+| Night (UTC) | Exposures | Signal to noise |
+|---|---|---|
+| 1 July 2019 | 40 | 23.6 |
+| 2 July 2019 | 40 | 29.1 |
+| Both | 80 | 37.2 |
+
+- The best of 48 control places, measured with the same motion, gives 5.7.
+- Two separate stacks per night give four positions. All four lie within 0.15 arcsec of the place predicted from DECam alone.
+- One of the four stacks is about 0.4 mag brighter than the others. I have not found the reason, so I give no magnitudes.
+- The two nights are in a season that DECam had already covered. They confirm the object with a second telescope, but they do not add an opposition.
+
+**SLLTNG15 = 2022 QS305.** The published observations cover 8 nights, from 29 August to 26 November 2022, under the MPC program code of W. Fraser. My 7 positions were sent on 30 December 2026 at 20:11 UT. The other set was sent on 31 December at 22:56 UT. It is now one of the independent discoveries.
