@@ -3,7 +3,7 @@ id: decam-archive-32-tnos-landi
 name: "Landi survey (lead: SLLTNN26)"
 batch_count: 208
 short_description: "Landi survey: candidate Kuiper belt objects found in archival telescope images"
-claim: "Two hundred and eight trans-Neptunian object candidates measured in public archival images (1780 positions: 1249 from DECam, 224 from CFHT MegaCam, 288 from Subaru HSC and 19 from VST OmegaCAM). Orbits are fitted for 56 of them, seen in 2 to 5 oppositions between 2011 and 2024. The other 152 have no determined orbit: they were seen in one season only, over 2 to 64 days. The same search also found, without prior knowledge of them, 60 objects also reported by others. Of these, 42 are independent discoveries that received an MPC designation from the observations of others after I had found them, 12 are other objects with an MPC designation, one has observations at the MPC but no designation, and five were published by Huang et al. They are listed separately and not counted."
+claim: "Two hundred and eight trans-Neptunian object candidates measured in public archival images (1780 positions: 1249 from DECam, 224 from CFHT MegaCam, 288 from Subaru HSC and 19 from VST OmegaCAM). Orbits are fitted for 56 of them, seen in 2 to 5 oppositions between 2011 and 2024. The other 152 have no determined orbit: they were seen in one season only, over 2 to 64 days. The same search made 42 independent discoveries of objects that now have an MPC designation, based on the observations of another team. They have their own table. It also found 18 objects reported earlier by others: 12 with an MPC designation, one with observations at the MPC but no designation, and five published by Huang et al. None of these 60 objects is counted among the 208."
 claim_type: new discovery
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -266,7 +266,7 @@ reported_to: "Minor Planet Center, 25 December 2026 to 1 January 2027 (submissio
 
 **[See the image evidence for all 208 candidates](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md)**
 
-Public telescope archives hold thousands of images taken for other purposes. I search them for faint points that move slowly from night to night: icy bodies beyond Neptune. So far I have 208 candidates with no earlier report that I could find. For 56 of them, images from different years are linked by a single orbit. Another 42 objects were found independently by two teams, and now have an official designation based on the observations of the other team. The search also found 12 more objects with a designation. For 29 of these 54, my positions extend the published observations to other years.
+Public telescope archives hold thousands of images taken for other purposes. I search them for faint points that move slowly from night to night: icy bodies beyond Neptune. So far I have 208 candidates with no earlier report that I could find. For 56 of them, images from different years are linked by a single orbit. I also made 42 independent discoveries: objects that another team found separately, and that now have an official designation based on the observations of that team. The search also found 12 more objects with a designation. For 29 of these 54, my positions extend the published observations to other years.
 
 ## Introduction
 
@@ -347,7 +347,7 @@ The uncertainties come from the fit alone. They assume that all the positions be
 
 ### Independent discoveries and rediscovered objects
 
-**Independent discoveries that now have an MPC designation.** I found these 42 objects in the public CFHT images of 2022 and sent them to the MPC on 30 December 2026. At that time I knew of no public list that contained them. The MPC has since given them designations based on observations reported under the MPC program code of W. Fraser. The archive lists the same person as principal investigator of the CFHT programmes that took the images, including the CLASSY survey. Two teams found them independently.
+**Independent discoveries that now have an MPC designation.** I found these 42 objects in the public CFHT images of 2022 and sent them to the MPC on 30 December 2026. They were not in the lists I had checked before sending them: the MPC orbit catalogue of 24 December and the Isolated Tracklet File. On the afternoon of 30 December I also compared the objects then on this page with all the observations published by the MPC on the same nights. Six of the Aquarius objects were already there with a designation: SLLTNX46, SLLTNX54, SLLTNX61, SLLTNX68, SLLTNX70 and SLLTNX72. The other 19 Aquarius objects and the 10 Taurus objects compared that day were not. The designations of all 42 are based on observations reported under the MPC program code of W. Fraser. The archive lists the same person as principal investigator of the CFHT programmes that took the images, including the CLASSY survey. Two teams found them independently.
 
 The last two columns give the dates of the two submissions, from the MPC service that reports the status of submitted observations. MPC submission records show that my first submissions preceded theirs by approximately 27 to 32 hours for the 16 objects in Taurus, and followed theirs by approximately 22 to 40 hours for the 26 objects in Aquarius. My observations are still awaiting processing at the MPC and have not yet been published. The MPC determines discovery credit.
 
@@ -666,6 +666,7 @@ New observations are welcome as a follow-up to this entry, above all images at t
 
 ## Corrections
 
+- **2027-01-02, thirty-third update:** the 42 independent discoveries are now named in the summary, with the result of the comparison of 30 December. The previous text implied that all 42 had been designated after I found them. For six objects I cannot say this: they already had a designation on the afternoon of 30 December. No count has changed.
 - **2027-01-02, thirty-second update:** the dates of the other submissions now come from MPC records. They were an estimate in the previous update, and the order is unchanged.
 - **2027-01-02, thirty-first update:** the 42 objects from CFHT images that now have an MPC designation are presented as independent discoveries, in their own table, with the dates of the two submissions. The twenty-ninth update said that they had been reported by others before me. The MPC identifiers suggest this for 26 of them, and the opposite for 16. No count of candidates has changed.
 - **2027-01-02, thirtieth update:** four candidates have an orbit. SLLTNG6, SLLTNX78 and SLLTNX82 were followed back to August 2022 and found again in November and December 2024; SLLTNX64 was found again in September 2023. SLLTNG6 is probably in the 3:2 resonance with Neptune. The new positions have not been sent to the MPC yet. SLLTNG12 is no longer counted as new: it is 2022 QR305, a designation that became visible at the MPC on 2 January.
