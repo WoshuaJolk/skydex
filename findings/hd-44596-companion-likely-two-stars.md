@@ -2,7 +2,7 @@
 id: hd-44596-companion-likely-two-stars
 name: "HD 44596's Heavy Companion Is Too Faint to Be One Star"
 short_description: "Its pulses and Gaia DR4 give the companion 2 suns, but only a tenth of the light of a 2-sun star"
-claim: "The pulsating star HD 44596 and an unseen companion circle each other every 200 days. The delays of its pulses and the Gaia DR4 tilt (112.4 +/- 0.9 deg) give the companion 2.0 suns (1.9 to 2.1), against 1.34 in Gaia DR4's mass table. The motion of the light shows that the companion supplies about 16 percent of it (14 to 18), roughly a tenth of what one ordinary star of that mass would give. Two stars of about one sun each fit both numbers; so does a 1.2-sun star with a dark 0.8-sun partner."
+claim: "The pulsating star HD 44596 and an unseen companion circle each other every 200 days. The delays of its pulses and the Gaia DR4 tilt (112.4 +/- 0.9 deg) give the companion 2.0 suns (1.9 to 2.1), against 1.34 in Gaia DR4's mass table. The motion of the light shows that the companion supplies about 16 percent of it (14 to 18), roughly a tenth of what one ordinary star of that mass would give. Two stars of about one sun each fit both numbers. A follow-up by Avi Agola finds that the companion is two stars circling every 5.065 d, and we find the same period in Gaia's speeds."
 claim_type: audit
 kind: measurement
 uat:
@@ -113,8 +113,12 @@ The pulsating star's orbit has a radius of 0.57 to 0.58 au. The companion then h
 Gaia DR4 also has an orbit from the lines in its spectra. The speed is 26.9 +/- 0.9 km/s, about three quarters of what the pulses require. Light from the companion mixed into the lines lowers a measured speed in the same way. Gaia DR4's mass table, which combines this speed with the positions, puts the companion's light at 3 percent of the star's (1 to 5). With that speed in place of the pulses the companion would have 1.33 suns, which matches the table's 1.34. We rely on the pulses, which mixed light does not slow.
 
 ## Discussion
-Two ordinary stars of about one sun each would together have an absolute magnitude of 3.7 to 4.0, which matches. A star of 1.2 suns with a white dwarf of 0.8 suns would have 3.8 and fits equally well. A single dark object does not fit, because something must supply a sixth of the light. An unrelated star too close for Gaia to separate could supply it, and we cannot exclude that.
+Two ordinary stars of about one sun each would together have an absolute magnitude of 3.7 to 4.0, which matches. A star of 1.2 suns with a white dwarf of 0.8 suns would have 3.8 and matches the brightness equally well. Avi Agola's [follow-up](https://skydex.org/hd-44596-companion-likely-two-stars#followup-two-stars-found-with-a-five-day-orbit) finds the companion to be two stars circling every 5.065 d. It reports the light of both in Gaia's spectra, masses of about 1.17 and 0.88 suns, and a much worse fit with a dark partner. We checked the period with Gaia's 33 speeds, which give 5.067 d on top of the 200 d orbit. We have not repeated the work on the spectra. A single dark object does not fit, because something must supply a sixth of the light. An unrelated star too close for Gaia to separate could supply it, and we cannot exclude that.
 
 The mass of the pulsating star comes from Gaia DR4's model of its brightness and color. A lower mass would lower the companion's mass by a smaller amount. After removing the pulses we saw no eclipses deeper than about 0.03 percent in the TESS data, so two close stars would have to miss each other as seen from here. Spectra with high resolution could show the companion's lines and settle whether it is one star or two.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: The companion is a close pair with a period of 5.065 d, found by [Avi Agola's follow-up](https://skydex.org/hd-44596-companion-likely-two-stars#followup-two-stars-found-with-a-five-day-orbit) (was: two stars, or a star and a white dwarf, fit equally well). Changed: claim and discussion. Masses, tilt and light share stay.
