@@ -11,6 +11,7 @@ claim: "Of 1,586 FASHI DR2 pairs within 60 arcsec, only two differ by less than 
 claim_type: catalog audit
 kind: Possible repeated hydrogen detections
 uat: ["H I line emission", "Radio source catalogs", "Radio spectroscopy"]
+topic: extragalactic
 hunt: hi-dark-galaxies
 identifiers: ["FASHI 20260000001", "FASHI 20260177834", "FASHI 20260000002", "FASHI 20260177833", "AGC 105367", "AGC 333313"]
 summary_rows:
@@ -165,6 +166,10 @@ In each field, DR2 Table 3 links only the first member to Arecibo. Both spectra 
 
 ## Discussion
 
-The 60″ cut is exploratory. At 90″ there are ten pairs below 1 km/s. The wider coordinate and velocity tolerances described for merging extraction methods also admit pairs elsewhere.
+The 60″ cut is exploratory. At 90″ there are ten pairs below 1 km/s. Applying the paper’s wider merger tolerances to the final table (2′ per coordinate and 50 km/s) gives 356 pairs, 13 with gaps below 1 km/s. The two methods used to find sources are not distinguished in the release.
 
 One member in each field nearly coincides with a bright optical galaxy or [shares Arecibo coordinates](https://skydex.org/fashi-alfalfa-position-dependence). The Arecibo beam blends each field, and the shared integral cannot tell us how much FAST flux is repeated. Check the original FAST cubes and extraction histories before adding masses or treating the second rows as distinct dark clouds.
+
+## Corrections
+
+- 2027-01-02 — Set the topic to extragalactic and made the wider comparison in box.csv explicit. The two flagged matches and their measurements are unchanged.
