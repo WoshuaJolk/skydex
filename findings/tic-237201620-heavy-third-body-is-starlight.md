@@ -2,7 +2,7 @@
 id: tic-237201620-heavy-third-body-is-starlight
 name: "The 2.7-Sun Third Body in TIC 237201620 Shines, but Not as One Star"
 short_description: "Its mass suggested a possible black hole. Gaia DR4 shows it gives at least half of the light"
-claim: "The eclipsing pair TIC 237201620 circles a third body every 4.7 years, and the eclipse times imply at least 2.7 suns for it if the pair has 1.9. Gaia DR4 shows the system's light moving on an orbit six times smaller than the pair's (0.42 to 0.44 against 2.76 au). The third body must then give 48 to 72 percent of the light and is not a black hole. It is also at least three times fainter than one ordinary star of its mass. Two stars of about 1.35 suns each fit its mass and its light."
+claim: "The eclipsing pair TIC 237201620 circles a third body every 4.7 years, and the eclipse times imply at least 2.7 suns for it if the pair has 1.9. Gaia DR4 shows the system's light moving on an orbit six times smaller than the pair's (0.42 to 0.44 against 2.76 au). The third body must then give 48 to 72 percent of the light and is not a black hole. It is also at least three times fainter than one ordinary star of its mass. A follow-up by Avi Agola finds two unequal stars (mass ratio 0.65) circling every 14.67 d and favors the higher share; we find the same period in Gaia's speeds."
 claim_type: audit
 kind: multiple-star-system
 uat:
@@ -26,7 +26,7 @@ summary_rows:
     dim: "for a pair of 1.88 suns (1.5 to 2.2)"
   - label: "Its share of the light"
     value: "about 50% or about 70%"
-    dim: "absolute G 2.4 to 3.0; one ordinary star of 2.2 suns already has 1.0"
+    dim: "absolute G 2.4 to 3.0; the follow-up's spectra favor the higher share"
   - label: "Motion of the pair"
     value: "2.76 au"
     dim: "from eclipses up to 22 minutes early or late"
@@ -125,13 +125,17 @@ With the published clock orbit held fixed, chi-square for the Gaia positions fal
 
 A dark third body would let the light follow the pair on its full 2.76 au. The light moves six times less, so the third body gives either 48 to 53 percent of the light or 65 to 72 percent. The first case has the light on the pair's side of the orbit, the second on the third body's side. Its absolute G magnitude is 2.4 to 3.0. An ordinary star of 2.2 suns already has 1.0, and a heavier one is brighter still. Two stars of 1.35 suns each together have 2.5.
 
-The 35 Gaia spectra show clear lines that do not swing with the eclipse period. The close pair's own lines would swing by more than 100 km/s, so the lines belong to the third body, or to one of the stars in it, which favors the larger share. Motion with the third body also fits better than motion with the pair, but shuffled dates do as well in 8 percent of cases.
+The 35 Gaia spectra show clear lines that do not swing with the eclipse period. The close pair's own lines would swing by more than 100 km/s, so the lines belong to the third body, or to one of the stars in it, which favors the larger share. Motion with the third body also fits better than motion with the pair, but shuffled dates do as well in 8 percent of cases. Gaia's 34 valid speeds run from -80 to +15 km/s and swing with a period of 14.68 d, which the first version of this entry missed.
 
 ## Discussion
-The result needs only the pair's orbit and the small motion of the light. It holds for a pair of 1.5 to 2.2 suns, for which the third body has 2.4 to 2.9. A star of about 1.6 suns with a dark companion of about 1.1 suns would also give enough light, so a white dwarf in the system is not excluded.
+The result needs only the pair's orbit and the small motion of the light. It holds for a pair of 1.5 to 2.2 suns, for which the third body has 2.4 to 2.9. A star of about 1.6 suns with a dark companion of about 1.1 suns would also give enough light. Avi Agola's [follow-up](https://skydex.org/tic-237201620-heavy-third-body-is-starlight#followup-two-unequal-stars-with-a-14-7-day-orbit) finds instead two shining stars circling every 14.67 d, the fainter with 0.65 of the mass of the brighter, and reports a much worse fit if it is dark. It also finds that the third body gives 76 percent (71 to 81) of the lines. We checked the period with Gaia's speeds; we have not repeated the work on the spectra.
 
 The TESS data cover little more than one turn of the orbit. The error of 4 days covers only the scatter of the times. If the pair's own period is allowed to change steadily, the fit gives 1649 +/- 16 days and lowers the third body's mass from 2.7 to 2.6 suns. The Gaia positions are older and agree with the published date of closest approach to within about 50 days, so the orbit does repeat. The Gaia fit is worse than its errors suggest, by a factor of 1.25, and we raised the error of the size to match only in the comparison in au. Odd and even visits differ in tilt by 18 deg. The mass changes by less than 3 percent over that range.
 
 High-resolution spectra could show the lines of the two stars and measure their masses directly.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 1 January 2027: The third body is two unequal stars with a 14.67 d orbit, found by [Avi Agola's follow-up](https://skydex.org/tic-237201620-heavy-third-body-is-starlight#followup-two-unequal-stars-with-a-14-7-day-orbit) (was: two stars of about 1.35 suns, or a white dwarf not excluded). Changed: claim, one summary row, results and discussion. The third body's mass and the Gaia orbit stay.
