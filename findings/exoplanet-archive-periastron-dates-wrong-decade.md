@@ -42,6 +42,9 @@ summary_rows:
 - label: Shown in the one-row-per-planet table
   value: "32 planets"
   dim: "plus 2 likely"
+- label: Wrong for other reasons
+  value: "12 more dates"
+  dim: "found in a later check, not in the 57"
 reproduce:
   command: python3 findings/code/exoplanet-archive-periastron-dates-wrong-decade/reproduce.py
   files:
@@ -148,13 +151,20 @@ The best of the 30,001 shifts is −10,000 days. There, 2% of the velocity scatt
 | Johnson et al. 2010 | 1 | +40,000 | Label says 2,400,000, values count from 2,440,000 |
 | Boisse et al. 2012 | 2 | −50,000 | Paper prints five digits labelled JD; the archive added 2,450,000 instead of 2,400,000 |
 
-The archive's one-row-per-planet table shows 32 of the confirmed dates. Of the 19 with a published eccentricity of at least 0.1, 12 are wrong by more than a quarter of an orbit.
+The archive's one-row-per-planet table shows 32 of the confirmed dates. Of the 19 with a published eccentricity of at least 0.1, 12 are wrong by more than a quarter of an orbit (11 to 14 once the errors in the periods are included).
+
+A later check fitted each of the 53 planets from Ment et al. on its own. For 49, the corrected date falls within 0.01 orbit of where the velocities put closest approach; as listed, none do. Other papers give dates precise enough to compare for 41 of the 59 planets, and 76 of 80 comparisons agree after the correction, against 19 as listed. Many of those papers share observations.
 
 ## Discussion
 A wrong date puts a planet at the wrong place on its orbit, which matters most for eccentric planets such as HD 33283 b and HD 148164 b. I found no published result that was spoiled by it. Seven of the orbits are circular, so their date is only a reference point.
 
-"Confirmed" means the listed date is wrong and the paper shows why. Five confirmed dates rest on that alone: the two from Boisse et al., whose velocity tables do name 2,400,000, and HD 219828 b, HD 219828 c and HD 79498 b, which have only seven velocities each.
+"Confirmed" means the listed date is wrong and the paper shows why. The two dates from Boisse et al., whose velocity tables do name 2,400,000, rest on that alone. HD 219828 b, HD 219828 c and HD 79498 b have only seven velocities each, but dates in other papers support their corrections.
 
 Two planets are only likely cases. HD 207832 b does not fit at the shifted date even after I corrected its velocities for stellar activity (a separate check, not in the files here), so its printed date seems to have a second problem. HIP 74890 b fits at neither date, and its printed error is 380 days of an 822-day orbit.
 
 Two more suspect dates are not counted. HD 160691 d is listed as 2400052 (the year 1859) because Benedict et al. (2022) print only "52"; I cannot correct it. For HD 134987 c (Jones et al. 2010) the archive added 2,450,000 to the printed number, but 2,440,000 to its sister planet's number in the same table row. That looks 10,000 days too late, but it is exactly two of the planet's orbits, so its place on the orbit hardly changes. Wrong dates that still look plausible would escape this search.
+
+The later check found 12 more wrong dates, not counted in the 57. Nine come from Feng et al. (2022), whose table repeats one date, with the same error bars, for several planets of a star. For three, HD 82943 b (Lee et al. 2006) and HD 128311 b and c (Rein 2015), the archive lists the starting date of the paper's fit as the periastron date. The planets and the evidence are in the follow-up "The corrected dates hold up planet by planet, and 12 more dates are wrong for other reasons". There may be more.
+
+## Corrections
+- 2027-01-02: Added the results of a second check by the same author, and 12 more dates that are wrong for other reasons. The 57 dates and their corrections are unchanged. HD 219828 b, HD 219828 c and HD 79498 b no longer rest on the label alone. In dates.csv, `orbit_fraction_off` is now marked as unreliable for HD 179079 b, HD 89307 b, HD 154345 b and GJ 649 b, whose periods are too uncertain to count orbits across the shift.
