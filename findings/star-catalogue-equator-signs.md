@@ -179,7 +179,7 @@ A test added after seeing this explains it. Flipped in J2000, 329 rows (323 star
 - III/148A: six interstellar velocities are attached to the wrong line of sight.
 - III/42: a position search for an MK type misses 323 stars.
 
-Match by star number and take coordinates from SIMBAD or Gaia. The J2000 columns that VizieR computes carry the same fault. Related entries on other catalogues: [II/215](https://skydex.org/uvby-catalogue-positions) and [III/244](https://skydex.org/vsini-catalogue-declination-signs).
+Match by star number and take coordinates from SIMBAD or Gaia. The J2000 columns that VizieR computes carry the same fault. Owen Colegrove's earlier entry, [38 star tables with lost minus signs](https://skydex.org/lost-minus-signs-18-star-tables), reports the same kind of fault in other VizieR tables. Related entries on other catalogues: [II/215](https://skydex.org/uvby-catalogue-positions) and [III/244](https://skydex.org/vsini-catalogue-declination-signs).
 
 ## Limits
 - Only rows whose star number SIMBAD resolves were compared, so the counts are lower limits.
@@ -191,3 +191,4 @@ Match by star number and take coordinates from SIMBAD or Gaia. The J2000 columns
 ## Corrections
 
 - 1 January 2027: Added batch_count: 280, the number of objects that carry the finding. Nothing else changed.
+- 2 January 2027: Added credit and a link to Owen Colegrove's earlier entry on the same kind of fault in other tables. No count or result changed.
