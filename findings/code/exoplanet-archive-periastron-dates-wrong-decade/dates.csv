@@ -1,0 +1,60 @@
+planet,source,listed_jd,shift_days,corrected_jd,status,where_the_error_starts,default_row,used_in_composite_table,period_days,eccentricity,omega_deg,orbit_fraction_off,note
+HAT-P-1 b,Ment et al. 2018,2463897.11172,-10000,2453897.11172,confirmed,paper table label,0,1,4.4652934,0,253.1,0.494,circular orbit: the date is only a reference point
+HAT-P-12 b,Ment et al. 2018,2464187.027,-10000,2454187.027,confirmed,paper table label,0,1,3.2130589,0,354.3,0.299,circular orbit: the date is only a reference point
+HAT-P-2 b,Ment et al. 2018,2463982.4915,-10000,2453982.4915,confirmed,paper table label,1,1,5.6335158,0.5172,188.01,0.090,
+HAT-P-3 b,Ment et al. 2018,2464187.008,-10000,2454187.008,confirmed,paper table label,0,1,2.899736,0,107.7,0.410,circular orbit: the date is only a reference point
+HAT-P-4 b,Ment et al. 2018,2464187.86,-10000,2454187.86,confirmed,paper table label,0,1,3.056328,0.084,97.4,0.100,
+HD 10442 b,Ment et al. 2018,2463972,-10000,2453972,confirmed,paper table label,0,0,1053.2,0.09,217,0.495,
+HD 109749 b,Ment et al. 2018,2463015.166,-10000,2453015.166,confirmed,paper table label,1,1,5.239891,0,109.8,0.437,circular orbit: the date is only a reference point
+HD 11506 b,Ment et al. 2018,2463391.8,-10000,2453391.8,confirmed,paper table label,0,1,1622.1,0.3743,220.16,0.165,
+HD 11506 c,Ment et al. 2018,2463230,-10000,2453230,confirmed,paper table label,0,0,223.41,0.193,259,0.239,
+HD 125612 b,Ment et al. 2018,2463221.8,-10000,2453221.8,confirmed,paper table label,0,0,557.04,0.4553,42,0.048,
+HD 125612 c,Ment et al. 2018,2463057.6,-10000,2453057.6,confirmed,paper table label,0,0,4.15514,0.049,123,0.342,
+HD 125612 d,Ment et al. 2018,2464508,-10000,2454508,confirmed,paper table label,0,0,2835,0.1172,313.2,0.473,
+HD 148164 b,Ment et al. 2018,2463472.7,-10000,2453472.7,confirmed,paper table label,1,1,328.55,0.587,141.5,0.437,
+HD 148164 c,Ment et al. 2018,2464193,-10000,2454193,confirmed,paper table label,1,1,5062,0.125,152,0.024,
+HD 149026 b,Ment et al. 2018,2463208.8,-10000,2453208.8,confirmed,paper table label,0,0,2.8758911,0.051,109,0.183,
+HD 149143 b,Ment et al. 2018,2463199.12,-10000,2453199.12,confirmed,paper table label,1,1,4.07182,0.0167,217,0.096,
+HD 1605 b,Ment et al. 2018,2463760,-10000,2453760,confirmed,paper table label,1,1,577.2,0.095,216,0.325,
+HD 1605 c,Ment et al. 2018,2464691,-10000,2454691,confirmed,paper table label,1,1,2149,0.099,233,0.347,
+HD 163607 b,Ment et al. 2018,2463584.7,-10000,2453584.7,confirmed,paper table label,0,0,75.195,0.744,79.7,0.012,
+HD 163607 c,Ment et al. 2018,2463887,-10000,2453887,confirmed,paper table label,0,0,1267.4,0.076,287,0.110,
+HD 164509 b,Ment et al. 2018,2463741,-10000,2453741,confirmed,paper table label,1,1,280.17,0.238,326,0.307,
+HD 171238 b,Ment et al. 2018,2463101,-10000,2453101,confirmed,paper table label,0,0,1532,0.234,97,0.473,
+HD 17156 b,Ment et al. 2018,2463759.802,-10000,2453759.802,confirmed,paper table label,0,0,21.2167,0.6753,121.51,0.327,
+HD 179079 b,Ment et al. 2018,2463211.3,-10000,2453211.3,confirmed,paper table label,1,1,14.479,0.049,308,0.345,
+HD 207832 b,Ment et al. 2018,2463276.9,-10000,2453276.9,likely,paper table label,1,1,160.07,0.197,1,0.473,corrected_jd and orbit_fraction_off are unreliable: the velocities put periastron near JD 2453210 so the printed date seems to have a second problem
+HD 211810 b,Ment et al. 2018,2464763,-10000,2454763,confirmed,paper table label,1,1,1558,0.68,98,0.418,
+HD 214823 b,Ment et al. 2018,2463793.1,-10000,2453793.1,confirmed,paper table label,0,0,1854.4,0.1641,124,0.393,
+HD 219828 b,Ment et al. 2018,2461450.84,-10000,2451450.84,confirmed,paper table label,0,0,3.83492,0.101,248,0.384,only 7 velocities: rests on the label
+HD 219828 c,Ment et al. 2018,2464180,-10000,2454180,confirmed,paper table label,0,0,4682,0.8102,145.68,0.136,only 7 velocities: rests on the label
+HD 224693 b,Ment et al. 2018,2463193.79,-10000,2453193.79,confirmed,paper table label,1,1,26.6904,0.104,358,0.333,
+HD 231701 b,Ment et al. 2018,2463330.6,-10000,2453330.6,confirmed,paper table label,1,1,141.63,0.13,68,0.393,
+HD 33283 b,Ment et al. 2018,2463017.31,-10000,2453017.31,confirmed,paper table label,1,1,18.1991,0.399,155.5,0.478,
+HD 37605 b,Ment et al. 2018,2463048.16,-10000,2453048.16,confirmed,paper table label,1,1,55.01292,0.6745,220.78,0.225,
+HD 37605 c,Ment et al. 2018,2464881,-10000,2454881,confirmed,paper table label,1,1,2720,0.03,227,0.324,
+HD 38801 b,Ment et al. 2018,2463976,-10000,2453976,confirmed,paper table label,0,0,687.14,0.0572,2,0.447,
+HD 43691 b,Ment et al. 2018,2463048.04,-10000,2453048.04,confirmed,paper table label,1,1,36.9987,0.0796,292.7,0.280,
+HD 45652 b,Ment et al. 2018,2463720.92,-10000,2453720.92,confirmed,paper table label,1,1,44.073,0.607,227.7,0.104,
+HD 5319 b,Ment et al. 2018,2463066,-10000,2453066,confirmed,paper table label,0,0,638.6,0.015,86,0.341,
+HD 5319 c,Ment et al. 2018,2463445,-10000,2453445,confirmed,paper table label,0,0,877,0.109,245,0.403,
+HD 55696 b,Ment et al. 2018,2463648,-10000,2453648,confirmed,paper table label,1,1,1827,0.705,137,0.473,
+HD 73534 b,Ment et al. 2018,2463014.922,-10000,2453014.922,confirmed,paper table label,0,0,1721,0,34,0.189,circular orbit: the date is only a reference point
+HD 75784 b,Ment et al. 2018,2463046,-10000,2453046,confirmed,paper table label,0,0,341.5,0.142,29,0.283,
+HD 75784 c,Ment et al. 2018,2464623,-10000,2454623,confirmed,paper table label,0,0,3878,0.266,302,0.421,
+HD 75898 b,Ment et al. 2018,2463299,-10000,2453299,confirmed,paper table label,0,1,422.9,0.11,241.1,0.354,
+HD 79498 b,Ment et al. 2018,2463380,-10000,2453380,confirmed,paper table label,1,1,1807,0.575,226.8,0.466,only 7 velocities: rests on the label
+HD 86081 b,Ment et al. 2018,2463695.46,-10000,2453695.46,confirmed,paper table label,1,1,2.1378431,0.0119,3,0.388,
+HD 88133 b,Ment et al. 2018,2463014.948,-10000,2453014.948,confirmed,paper table label,0,0,3.414887,0,205.3,0.355,circular orbit: the date is only a reference point
+HD 96167 b,Ment et al. 2018,2463060.3,-10000,2453060.3,confirmed,paper table label,0,0,498.1,0.681,288.3,0.076,
+HD 98736 b,Ment et al. 2018,2463541,-10000,2453541,confirmed,paper table label,1,1,968.8,0.226,162,0.322,
+HIP 14810 b,Ment et al. 2018,2463694.5879,-10000,2453694.5879,confirmed,paper table label,1,1,6.673892,0.14399,158.83,0.376,
+HIP 14810 c,Ment et al. 2018,2463786.4,-10000,2453786.4,confirmed,paper table label,1,1,147.747,0.1566,331.1,0.317,
+HIP 14810 d,Ment et al. 2018,2464194,-10000,2454194,confirmed,paper table label,1,1,981.8,0.185,247,0.185,
+XO-5 b,Ment et al. 2018,2464186.946,-10000,2454186.946,confirmed,paper table label,0,1,4.18776,0,331.01,0.089,circular orbit: the date is only a reference point
+HIP 8541 b,Jones et al. 2016,2459346.9,-5000,2454346.9,confirmed,paper table label,0,0,1560.2,0.16,293.9,0.205,
+HD 181342 b,Jones et al. 2016,2459915.5,-5000,2454915.5,confirmed,paper table label,0,0,562.1,0.1,311.8,0.105,
+HIP 74890 b,Jones et al. 2016,2459820.4,-5000,2454820.4,likely,paper table label,1,1,822.3,0.07,181.9,0.081,velocities do not fit at either date; printed error 380 days
+HD 89307 b,Boisse et al. 2012,2504549,-50000,2454549,confirmed,archive (paper prints 5 digits labelled JD),0,0,2199,0.25,14,0.262,rests on the label in this package
+HD 154345 b,Boisse et al. 2012,2504701,-50000,2454701,confirmed,archive (paper prints 5 digits labelled JD),0,0,3538,0.26,-14,0.132,rests on the label: orientation too uncertain for a velocity test
+GJ 649 b,Johnson et al. 2010,2412876,40000,2452876,confirmed,paper table label,0,1,598.3,0.3,352,0.144,
