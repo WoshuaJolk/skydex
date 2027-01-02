@@ -1,0 +1,54 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name D. Stasiulis
+# observers
+! name CFHT QSO Team
+# measurers
+! name D. Stasiulis
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line TNOs in public archival CFHT MegaCam images (CADC), CFHTLS field D1
+! line Three faint TNOs (r about 25.1 to 25.3), each measured in two or three seasons
+! line Positions are from short stacks along the motion (note K)
+! line obsTime is the mean mid-time of the exposures added
+trkSub|mode|stn|obsTime               |ra        |dec      |rmsRA|rmsDec|astCat|mag |rmsMag|band|photCat|notes|remarks
+D1TNOC|CCD |T14|2004-08-10T13:53:42.5Z|36.842719|-4.065377|0.094|0.078|Gaia3|    |   |  |     |K|6-image stack
+D1TNOC|CCD |T14|2004-08-10T14:40:54.7Z|36.842646|-4.065537|0.103|0.086|Gaia3|    |   |  |     |K|6-image stack, r and i together
+D1TNOC|CCD |T14|2004-08-14T13:23:08.3Z|36.836887|-4.088513|0.071|0.071|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-08-14T13:57:27.3Z|36.836841|-4.088684|0.086|0.078|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-08-17T14:16:03.0Z|36.829033|-4.107059|0.078|0.094|Gaia3|    |   |  |     |K|3-image stack
+D1TNOC|CCD |T14|2004-08-17T14:47:15.7Z|36.828963|-4.107238|0.071|0.078|Gaia3|    |   |  |     |K|4-image stack
+D1TNOC|CCD |T14|2004-08-19T13:40:51.0Z|36.822382|-4.119502|0.094|0.103|Gaia3|25.2|0.2|Sr|Gaia3|K|6-image stack
+D1TNOC|CCD |T14|2004-08-22T12:43:45.0Z|36.810193|-4.138658|0.139|0.130|Gaia3|    |   |  |     |K|6-image stack
+D1TNOC|CCD |T14|2004-08-22T13:35:18.5Z|36.809963|-4.138890|0.094|0.094|Gaia3|    |   |  |     |K|6-image stack, r and i together
+D1TNOC|CCD |T14|2004-09-13T11:32:59.9Z|36.639377|-4.292980|0.086|0.094|Gaia3|    |   |  |     |K|4-image stack
+D1TNOC|CCD |T14|2004-09-13T12:05:45.7Z|36.639117|-4.293180|0.086|0.103|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-09-18T12:35:52.3Z|36.581872|-4.329977|0.086|0.078|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-09-18T13:11:09.6Z|36.581587|-4.330109|0.103|0.121|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-09-22T12:34:58.0Z|36.532091|-4.359115|0.078|0.071|Gaia3|    |   |  |     |K|6-image stack
+D1TNOC|CCD |T14|2004-09-22T13:25:27.4Z|36.531648|-4.359353|0.071|0.071|Gaia3|    |   |  |     |K|6-image stack, r and i together
+D1TNOC|CCD |T14|2004-10-04T11:03:08.0Z|36.364481|-4.443630|0.086|0.086|Gaia3|    |   |  |     |K|6-image stack
+D1TNOC|CCD |T14|2004-10-04T11:53:55.4Z|36.363941|-4.443888|0.112|0.112|Gaia3|    |   |  |     |K|6-image stack, r and i together
+D1TNOC|CCD |T14|2004-10-09T10:39:40.4Z|36.287385|-4.477081|0.071|0.078|Gaia3|    |   |  |     |K|8-image stack, r and i together
+D1TNOC|CCD |T14|2004-10-15T09:28:52.7Z|36.191144|-4.514886|0.094|0.078|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-10-15T10:21:03.4Z|36.190511|-4.515080|0.094|0.112|Gaia3|    |   |  |     |K|5-image stack, r and i together
+D1TNOC|CCD |T14|2004-10-19T08:32:07.5Z|36.125064|-4.538489|0.103|0.121|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-10-19T09:08:47.7Z|36.124589|-4.538654|0.130|0.139|Gaia3|    |   |  |     |K|5-image stack, r and i together
+D1TNOC|CCD |T14|2004-10-22T08:18:20.6Z|36.074441|-4.555392|0.086|0.086|Gaia3|    |   |  |     |K|5-image stack
+D1TNOC|CCD |T14|2004-10-22T09:09:57.7Z|36.073836|-4.555610|0.094|0.078|Gaia3|    |   |  |     |K|6-image stack, r and i together
+D1TNOC|CCD |T14|2005-11-01T10:13:36.8Z|36.758975|-4.001791|0.078|0.086|Gaia3|24.8|0.2|Sr|Gaia3|K|5-image stack
+D1TNOC|CCD |T14|2005-11-04T08:22:52.0Z|36.708539|-4.014455|0.130|0.121|Gaia3|    |   |  |     |K|4-image stack
+D1TNOC|CCD |T14|2005-11-04T08:56:55.2Z|36.708166|-4.014537|0.086|0.086|Gaia3|    |   |  |     |K|4-image stack
+D1TNOC|CCD |T14|2005-11-24T11:08:55.4Z|36.374298|-4.071473|0.103|0.094|Gaia3|25.3|0.2|Sr|Gaia3|K|5-image stack
+D1TNOC|CCD |T14|2005-11-25T06:56:51.0Z|36.361555|-4.072581|0.078|0.086|Gaia3|25.4|0.2|Si|Gaia3|K|7-image stack
+D1TNOC|CCD |T14|2005-11-28T07:17:20.9Z|36.315582|-4.075790|0.094|0.094|Gaia3|    |   |  |     |K|6-image stack, r and i together
+D1TNOC|CCD |T14|2005-11-28T08:26:15.3Z|36.314819|-4.075810|0.086|0.086|Gaia3|    |   |  |     |K|6-image stack
+D1TNOC|CCD |T14|2005-12-01T07:06:14.0Z|36.271404|-4.077607|0.064|0.064|Gaia3|    |   |  |     |K|4-image stack
+D1TNOC|CCD |T14|2005-12-01T07:53:24.0Z|36.270911|-4.077622|0.060|0.060|Gaia3|    |   |  |     |K|5-image stack, r and i together
+D1TNOC|CCD |T14|2005-12-07T06:10:38.7Z|36.188353|-4.077121|0.139|0.149|Gaia3|    |   |  |     |K|15-image stack
+D1TNOC|CCD |T14|2005-12-07T09:01:32.6Z|36.186688|-4.077036|0.112|0.121|Gaia3|    |   |  |     |K|15-image stack, r and i together
