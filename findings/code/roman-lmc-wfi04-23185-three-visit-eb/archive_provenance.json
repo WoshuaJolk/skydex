@@ -1,0 +1,69 @@
+{
+ "target": {
+  "ra_deg": 80.70414183001706,
+  "dec_deg": -69.34254626917634,
+  "skycell_1006_1008": "082m68x35y41",
+  "detector_1018": "WFI04"
+ },
+ "archive": "https://stpubdata.s3.amazonaws.com/roman/public/ (anonymous public bucket, MAST/STScI)",
+ "file_paths": "Level-4 catalogue: <program>/L4/<archive_file>. Level-2 image: <program>/L2/<obs_id>_cal.asdf with obs_id from l2_frames.csv.",
+ "listing_query": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/<program>/L4/<name prefix>",
+ "exact_exposures": "The archive_file column of lightcurves_p1006_p1008_p1018.csv names the source file of every row, including rows left out of the fits.",
+ "photometry": "Column psf_flux of the nearest catalogue source within 0.25 arcsec. Program 1018 rows use one exposure and detector per file.",
+ "timing": {
+  "header_keywords": "Level-4 parquet metadata roman.meta.coadd_info.time_first, time_last and exposure_time",
+  "program_1006": "time_first + 33.2 s. This is half the 66.41 s exposure in F062, F087, F106, F129, F158 and F184. F146 exposures are 60.09 s, so half an exposure is 30.04 s and the F146 times are 3.2 s late by that definition.",
+  "program_1008": "Midpoint of time_first and time_last (exposures of 240 s in F146 and 265 s in F062 and F087, elapsed 290 s and 316 s).",
+  "program_1018": "Midpoint of exposure start and end (66.41 s exposures, 69.57 s elapsed). Measured the same way, Program 1006 times would be 1.6 s later, or 1.6 s earlier in F146.",
+  "barycentric": "UTC to BJD_TDB with the light-travel time from the centre of the Earth, not from Roman at L2. The difference is at most about 5 s (6e-5 d)."
+ },
+ "exposure_selection": {
+  "program_1006": "Catalogues of skycell 082m68x35y41: F146 and F184 files of at least 6 MB and the 8 largest in each other filter. From the detections, 8 exposures per filter evenly spaced in order of time were calibrated in F087, F129, F146, F158 and F184: 40 in all.",
+  "program_1006_left_out": "One F146 exposure has no comparison stars. One F087 exposure was rejected (see rejection_reason).",
+  "program_1018": "All WFI04 exposures of 2026-11-17 (216) and 2026-11-29/30 (648) with a usable flux."
+ },
+ "ensemble_scale": "Median over the stars of (flux in this exposure / flux in the reference catalogue), matched within 0.25 arcsec. ensemble_mad is the median absolute deviation divided by that median.",
+ "used_in_fit": "1 for target rows in the eclipse fits and for control rows in the control check.",
+ "normalization": "rel_flux is the flux divided by ensemble_scale, over its median in the same filter before the eclipse (F087: the four good exposures of 2026-11-09).",
+ "comparison_stars_program_1006": {
+  "rule": "First 30 sources in file order, 3-45 arcsec from the target, psf_flux 10000-80000 nJy.",
+  "reference_catalogue": "roman/public/1006/L4/r01006_p_v01001001007005_082m68x35y41_f146_cat.parquet",
+  "columns": [
+   "ra_deg",
+   "dec_deg",
+   "reference_psf_flux_njy"
+  ],
+  "stars": [
+   [80.699704, -69.35493, 24685.0],
+   [80.696767, -69.3547, 26055.7],
+   [80.702443, -69.354432, 48918.4],
+   [80.71059, -69.354657, 26577.3],
+   [80.700231, -69.354258, 40424.3],
+   [80.709139, -69.354627, 13968.5],
+   [80.693839, -69.354161, 11558.9],
+   [80.697896, -69.354164, 28912.4],
+   [80.697021, -69.35416, 26414.0],
+   [80.701448, -69.354041, 29007.7],
+   [80.716673, -69.35419, 10020.4],
+   [80.705549, -69.354022, 18851.8],
+   [80.709705, -69.353999, 15178.3],
+   [80.710102, -69.353755, 17622.8],
+   [80.711397, -69.353758, 10555.5],
+   [80.712905, -69.353775, 13518.0],
+   [80.699211, -69.353416, 29859.4],
+   [80.718439, -69.353655, 13197.1],
+   [80.695728, -69.353346, 10253.3],
+   [80.697182, -69.353287, 19004.8],
+   [80.684477, -69.352896, 27861.0],
+   [80.700436, -69.353251, 10201.5],
+   [80.717073, -69.353341, 17149.9],
+   [80.721835, -69.353311, 14704.4],
+   [80.71319, -69.353118, 11835.4],
+   [80.691218, -69.352759, 60762.9],
+   [80.719637, -69.353122, 23457.0],
+   [80.722528, -69.353073, 12116.3],
+   [80.69689, -69.35272, 15564.2],
+   [80.71328, -69.352836, 16689.9]
+  ]
+ }
+}
