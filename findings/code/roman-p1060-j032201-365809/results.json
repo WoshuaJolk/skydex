@@ -1,0 +1,179 @@
+{
+  "id": "roman-p1060-j032201-365809",
+  "name": "Roman J032201.46-365809.3",
+  "ra_deg": 50.506103,
+  "dec_deg": -36.96925,
+  "hmsdms": "03h22m01.46s -36d58m09.30s",
+  "gal_l_deg": 239.756,
+  "gal_b_deg": -56.85,
+  "sep_ngc1316_arcmin": 16.43,
+  "program": "1060",
+  "skycell": "052m38x64y35",
+  "obs_dates": {
+    "F062": {
+      "time_first": "2026-11-10T17:48:40.126",
+      "time_last": "2026-11-10T20:22:05.105",
+      "exptime": 3876.000721450374
+    },
+    "F146": {
+      "time_first": "2026-11-10T23:39:09.307",
+      "time_last": "2026-11-11T00:57:04.581",
+      "exptime": 1938.0851355672032
+    },
+    "F158": {
+      "time_first": "2026-11-10T21:40:43.704",
+      "time_last": "2026-11-10T22:58:32.733",
+      "exptime": 1937.9610938157682
+    },
+    "F213": {
+      "time_first": "2026-11-10T15:35:20.063",
+      "time_last": "2026-11-10T17:02:50.829",
+      "exptime": 2193.0362948552406
+    }
+  },
+  "coadd_abmag": {
+    "F062_3sig": 27.82,
+    "F146": 25.051,
+    "F146_err": 0.028,
+    "F158": 25.1646,
+    "F158_err": 0.0414,
+    "F213": 23.4811,
+    "F213_err": 0.0325
+  },
+  "colors": {
+    "F146_minus_F158": -0.1136,
+    "F158_minus_F213": 1.6835,
+    "F062_minus_F213_lower": 4.34
+  },
+  "slopes": {
+    "beta_uv_146_158": -3.41,
+    "beta_opt_158_213": 3.2
+  },
+  "single_powerlaw_chi2_1dof": 80.69,
+  "blackbody_T_K": 1159.4,
+  "blackbody_chi2_1dof": 117.39,
+  "single_exp_summary": {
+    "n_total_nir": 18,
+    "n_f062_nondet_exps": 12,
+    "detectors": [
+      "wfi03",
+      "wfi06"
+    ],
+    "dx_px": 2599.5,
+    "dy_px": 958.3,
+    "max_sep_arcsec": 0.0556
+  },
+  "psf_compactness": {
+    "target_r50_arcsec": 0.359,
+    "field_stars_r50_median_arcsec": 0.3,
+    "field_stars_r50_std_arcsec": 0.014,
+    "n_field_stars": 13
+  },
+  "ls_dr10_forced": {
+    "g": {
+      "snr": -2.02,
+      "limit_3sig_ab": 27.31,
+      "mag_if_det": null
+    },
+    "r": {
+      "snr": 1.43,
+      "limit_3sig_ab": 26.12,
+      "mag_if_det": null
+    },
+    "i": {
+      "snr": 0.02,
+      "limit_3sig_ab": 26.48,
+      "mag_if_det": null
+    },
+    "z": {
+      "snr": 2.71,
+      "limit_3sig_ab": 24.83,
+      "mag_if_det": 24.94
+    }
+  },
+  "prior_art_audit": {
+    "skydex_findings_checked": 4600,
+    "skydex_full_body_coords": 140874,
+    "skydex_nearest_arcsec": 400.4,
+    "zenodo_25378333_roman_1060_lrds": 0,
+    "gaia_dr3_10as": 0,
+    "hsc_v3_10as": 0,
+    "catwise_2020_5as": 0,
+    "tic_15as": 0,
+    "ned_15as": 0
+  },
+  "raw_asdf_audit": [
+    {
+      "filter": "F062",
+      "wavelength_um": 0.62,
+      "skycell_file": "r01060_p_v01001001002001_052m38x64y35_f062_coadd.asdf",
+      "x_px": 379.95,
+      "y_px": 904.89,
+      "l4_kron_abmag": null,
+      "l4_kron_err": null,
+      "l4_is_extended": null,
+      "raw_snr_3px": 4.9,
+      "peak_sigma": 2.7,
+      "fwhm_arcsec": null,
+      "n_exposures": 12,
+      "nan_in_21x21": 0,
+      "zero_weight_in_21x21": 0,
+      "null_exceed_300": 7,
+      "f062_3sig_limit_ab": 27.82
+    },
+    {
+      "filter": "F146",
+      "wavelength_um": 1.464,
+      "skycell_file": "r01060_p_v01001001004001_052m38x64y35_f146_coadd.asdf",
+      "x_px": 380.24,
+      "y_px": 904.28,
+      "l4_kron_abmag": 25.051,
+      "l4_kron_err": 0.028,
+      "l4_is_extended": true,
+      "raw_snr_3px": 125.4,
+      "peak_sigma": 38.3,
+      "fwhm_arcsec": 0.502,
+      "n_exposures": 6,
+      "nan_in_21x21": 0,
+      "zero_weight_in_21x21": 0,
+      "null_exceed_300": 0,
+      "f062_3sig_limit_ab": null
+    },
+    {
+      "filter": "F158",
+      "wavelength_um": 1.577,
+      "skycell_file": "r01060_p_v01001001003001_052m38x64y35_f158_coadd.asdf",
+      "x_px": 380.45,
+      "y_px": 904.33,
+      "l4_kron_abmag": 25.1646,
+      "l4_kron_err": 0.0414,
+      "l4_is_extended": false,
+      "raw_snr_3px": 78.7,
+      "peak_sigma": 24.5,
+      "fwhm_arcsec": 0.485,
+      "n_exposures": 6,
+      "nan_in_21x21": 0,
+      "zero_weight_in_21x21": 0,
+      "null_exceed_300": 0,
+      "f062_3sig_limit_ab": null
+    },
+    {
+      "filter": "F213",
+      "wavelength_um": 2.125,
+      "skycell_file": "r01060_p_v01001001001001_052m38x64y35_f213_coadd.asdf",
+      "x_px": 380.35,
+      "y_px": 904.6,
+      "l4_kron_abmag": 23.4811,
+      "l4_kron_err": 0.0325,
+      "l4_is_extended": false,
+      "raw_snr_3px": 109.5,
+      "peak_sigma": 32.2,
+      "fwhm_arcsec": 0.493,
+      "n_exposures": 6,
+      "nan_in_21x21": 0,
+      "zero_weight_in_21x21": 0,
+      "null_exceed_300": 0,
+      "f062_3sig_limit_ab": null
+    }
+  ]
+}

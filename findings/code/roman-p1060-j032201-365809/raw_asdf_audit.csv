@@ -1,0 +1,5 @@
+filter,wavelength_um,skycell_file,x_px,y_px,l4_kron_abmag,l4_kron_err,l4_is_extended,raw_snr_3px,peak_sigma,fwhm_arcsec,n_exposures,nan_in_21x21,zero_weight_in_21x21,null_exceed_300,f062_3sig_limit_ab
+F062,0.62,r01060_p_v01001001002001_052m38x64y35_f062_coadd.asdf,379.95,904.89,,,,4.9,2.7,,12,0,0,7,27.82
+F146,1.464,r01060_p_v01001001004001_052m38x64y35_f146_coadd.asdf,380.24,904.28,25.051,0.028,True,125.4,38.3,0.502,6,0,0,0,
+F158,1.577,r01060_p_v01001001003001_052m38x64y35_f158_coadd.asdf,380.45,904.33,25.1646,0.0414,False,78.7,24.5,0.485,6,0,0,0,
+F213,2.125,r01060_p_v01001001001001_052m38x64y35_f213_coadd.asdf,380.35,904.6,23.4811,0.0325,False,109.5,32.2,0.493,6,0,0,0,

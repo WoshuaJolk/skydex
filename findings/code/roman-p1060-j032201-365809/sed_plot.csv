@@ -1,0 +1,11 @@
+wavelength_um,ab_mag,err,series
+0.477,27.31,,Optical 3σ dropout limits (LS-DR10 + F062)
+0.62,27.82,,Optical 3σ dropout limits (LS-DR10 + F062)
+0.623,26.12,,Optical 3σ dropout limits (LS-DR10 + F062)
+0.762,26.48,,Optical 3σ dropout limits (LS-DR10 + F062)
+1.464,25.051,0.028,Roman J032201.46-365809.3 (P1060 L3/L4)
+1.577,25.165,0.041,Roman J032201.46-365809.3 (P1060 L3/L4)
+2.125,23.481,0.033,Roman J032201.46-365809.3 (P1060 L3/L4)
+1.464,25.164,,Rejected single power-law null (9.0σ)
+1.577,24.812,,Rejected single power-law null (9.0σ)
+2.125,23.511,,Rejected single power-law null (9.0σ)
