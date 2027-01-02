@@ -143,7 +143,7 @@ The test half gives −0.91 ± 0.12 km/s, matching −0.93 ± 0.17 in the first 
 | Inactive against inactive | +0.01 ± 0.07 | 230 |
 
 ## Discussion
-Gagné et al. (2026) had already seen K dwarfs in young groups blueshifted by up to about 1 km/s in Gaia DR3, and named activity as one possible reason. This comparison shows that an offset remains in DR4. It is specific to Gaia: a real shift of the star's light, such as gravitational redshift, would appear in all three surveys and cancel.
+Gagné et al. (2026) had already seen K dwarfs in young groups blueshifted by up to about 1 km/s in Gaia DR3, and named activity as one possible reason. This comparison shows that an offset remains in DR4. APOGEE and GALAH agree with each other on these stars, so the offset is specific to Gaia's velocities. Gravitational redshift is the same in all three surveys and cancels. Convective blueshift may not: it depends on the spectral lines used, and activity weakens it. It is probably too small to explain the full offset, at about 20% of the Sun's for late K dwarfs (Liebing et al. 2021, arXiv 2108.03859) and a few tenths of a km/s for the hottest stars here, but it could contribute.
 
 The size depends on Gaia's temperatures. Against APOGEE it is −0.36 ± 0.12 km/s for active stars that Gaia does not make hotter than APOGEE does, and −1.79 ± 0.19 where Gaia is at least 400 K hotter. Matching on both colour and temperature leaves 163 stars and −0.38 ± 0.16. GALAH shows no clear trend of this kind (−0.65 ± 0.15 with both matched). Wrong temperatures alone do not explain it: inactive stars that Gaia makes at least 200 K too hot show no offset (+0.03 ± 0.10 and −0.04 ± 0.07). These checks were added after publication and were not pre-registered.
 
@@ -153,3 +153,4 @@ GALAH alone does not show the growth with activity. A test inside 14 clusters wa
 
 ## Corrections
 - 2027-01-02: Credited Gagné et al. (2026), an earlier report of a similar offset in Gaia DR3 that the first version missed when it said none was found. Added the temperature check, which shows the APOGEE offset is smaller for stars with consistent temperatures. Clarified which errors allow for sky clustering. The published measurements are unchanged.
+- 2027-01-02: Narrowed the statement that any real shift of the star's light would cancel between surveys. That holds for gravitational redshift, but not necessarily for convective blueshift, which could explain part of the offset. No measurements changed.
