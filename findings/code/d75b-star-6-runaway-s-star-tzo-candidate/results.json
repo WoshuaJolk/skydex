@@ -1,0 +1,41 @@
+{
+  "source_id": 509781389340597888,
+  "simbad_id": "[D75b] Star 6",
+  "allwise_id": "J013509.72+601710.1",
+  "dr3_dr4_plx_sigma": 0.45,
+  "J_minus_K": 1.59,
+  "W1_minus_W4": 0.9,
+  "lpv_period_d": 1600.1,
+  "kinematics": {
+    "dr3": {
+      "d_kpc": 6.67,
+      "z_kpc": -0.248,
+      "R_kpc": 13.4,
+      "dU_kms": -44.1,
+      "dV_kms": -10.9,
+      "dW_kms": 39.7,
+      "v_pec_3d_kms": 60.3,
+      "M_K": -8.86
+    },
+    "dr4_zp": {
+      "d_kpc": 5.19,
+      "z_kpc": -0.193,
+      "R_kpc": 12.12,
+      "dU_kms": -34.2,
+      "dV_kms": -18.4,
+      "dW_kms": 34.4,
+      "v_pec_3d_kms": 51.9,
+      "M_K": -8.32
+    },
+    "dr4_raw": {
+      "d_kpc": 7.56,
+      "z_kpc": -0.28,
+      "R_kpc": 14.18,
+      "dU_kms": -54.0,
+      "dV_kms": -10.5,
+      "dW_kms": 45.9,
+      "v_pec_3d_kms": 71.7,
+      "M_K": -9.13
+    }
+  }
+}
