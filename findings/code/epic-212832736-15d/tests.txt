@@ -1,0 +1,14 @@
+Tests made with other programs of ours, on K2SFF, on light that we cleaned from NASA's own light curve, and on NASA's pixels (1 and 2 January 2027)
+1 CHANCE    strength of the signal in the average of the first two: 10.0; limit for this number of dips 8.4, set before any real signal was looked at.
+            Expected from noise in the whole search of 23,954 light curves, from 40 searches of scrambled light: 0.05 (95% upper end 0.10) signals above the limits; about 0.0001 as strong as this one (extrapolated from weaker ones).
+2 HALVES    searched alone, the first half of the campaign gives 15.56 days as its strongest signal; the other half shows a dip at the moment that follows from it (4.4 sigma; none of 1,000 other phases is as strong).
+3 POSITION  centre of light of the star, freed from the motion of the telescope with bright stars nearby: it does not move during the dips. Lost light at -0.6 +- 0.9 and 0.0 +- 0.8 arcsec from the star; within 2.2 arcsec at 95%. 36% of artificial dips put on the star land as far off.
+            No star in Gaia DR4 within 20 arcsec is bright enough to make the dips (it would need G brighter than 22.3).
+4 THRUSTER  K2 fired its thrusters about every 5.9 hours. Share of the dips that the firings can explain: 1 +- 2%.
+5 NEIGHBOURS  the 45 nearest stars of the campaign in our light curves, measured at the same moments: one shows more than +3 sigma, and that star varies so strongly by itself that a third of all other phases look the same.
+6 ONE DIP LESS  medians only, each dip left out in turn: 622 to 724 ppm, each +- about 95 ppm (average light, four dips).
+7 CLOCK     no known planet, candidate or eclipsing pair with this period nearby.
+8 OUR OWN LIGHT, rule written before its dips were looked at: at least 4 sigma and deeper than all 300 other phases in both ways. Aperture and terms were chosen by noise and by artificial dips at other phases only.
+            First version, whole campaign, five dips: passed, 9.1 and 8.7 sigma. But its first hours (BJD 2458179.6, telescope still settling) hold an event of 7.6 to 8.8 sigma that belongs to no dip, and the fifth dip stands 5 hours before the end of the light.
+            Second version, only the span that K2SFF covers after cleaning (BJD 2458182.21 to 2458246.27), four dips, same rule written down again before its result: passed, 8.2 and 8.5 sigma: results.json.
+9 TESS      sector 91 only; noise of one dip 3,000 ppm against a dip of about 650 ppm: it can neither confirm nor exclude the signal.

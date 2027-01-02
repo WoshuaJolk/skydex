@@ -1,0 +1,9 @@
+Eight runs of 200,000 each, in two groups (python3 odds.py 4 0 and python3 odds.py 4 100). Chance that the dips are not made by a planet of this star: 0.0103 to 0.0221 in the single runs.
+
+Group 1: 4 runs of 200000
+light and sky only: planet of this star 0.9860, planet of an unseen star 0.0136, no planet 0.0005 | not a planet of this star: single runs 0.0103 to 0.0201
+   cases above 0.0005: TP 0.7932, PTP 0.1927, STP 0.0136
+
+Group 2: 4 runs of 200000
+light and sky only: planet of this star 0.9850, planet of an unseen star 0.0146, no planet 0.0004 | not a planet of this star: single runs 0.0108 to 0.0221
+   cases above 0.0005: TP 0.7954, PTP 0.1895, STP 0.0146
