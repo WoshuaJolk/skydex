@@ -1,0 +1,141 @@
+{
+ "APOGEE explore active": {
+  "n": 191,
+  "shift": -0.93,
+  "se": 0.17,
+  "lo99": -1.45,
+  "hi99": -0.64
+ },
+ "APOGEE explore young": {
+  "n": 75,
+  "shift": -1.64,
+  "se": 0.36,
+  "lo99": -2.78,
+  "hi99": -0.69
+ },
+ "APOGEE explore Spearman": [
+  -0.28,
+  4.1e-05
+ ],
+ "APOGEE confirm active": {
+  "n": 225,
+  "shift": -0.91,
+  "se": 0.12,
+  "lo99": -1.22,
+  "hi99": -0.46
+ },
+ "APOGEE confirm young": {
+  "n": 62,
+  "shift": -1.68,
+  "se": 0.3,
+  "lo99": -2.23,
+  "hi99": -0.88
+ },
+ "APOGEE confirm Spearman": [
+  -0.25,
+  5.4e-05
+ ],
+ "APOGEE inactive vs inactive (null)": {
+  "n": 230,
+  "shift": 0.01,
+  "se": 0.07,
+  "lo99": -0.12,
+  "hi99": 0.22
+ },
+ "APOGEE all active": {
+  "n": 451,
+  "shift": -0.87,
+  "se": 0.09,
+  "lo99": -1.18,
+  "hi99": -0.65
+ },
+ "GALAH active": {
+  "n": 286,
+  "shift": -0.72,
+  "se": 0.13,
+  "lo99": -1.13,
+  "hi99": -0.42
+ },
+ "GALAH active, incl. flag_sp > 0": {
+  "n": 886,
+  "shift": -1.09,
+  "se": 0.1,
+  "lo99": -1.4,
+  "hi99": -0.81
+ },
+ "GALAH inactive vs inactive (null)": {
+  "n": 297,
+  "shift": 0.07,
+  "se": 0.06,
+  "lo99": -0.07,
+  "hi99": 0.22
+ },
+ "GALAH active, Gaia DR3": {
+  "n": 278,
+  "shift": -1.35,
+  "se": 0.24,
+  "lo99": -1.96,
+  "hi99": -0.8
+ },
+ "GALAH active, Gaia DR4, same stars": {
+  "n": 278,
+  "shift": -0.75,
+  "se": 0.14,
+  "lo99": -1.18,
+  "hi99": -0.45
+ },
+ "in all three surveys, active": {
+  "n": 102,
+  "GALAH_minus_APOGEE": -0.05,
+  "se1": 0.07,
+  "Gaia_minus_GALAH": -1.27,
+  "se2": 0.25,
+  "Gaia_minus_APOGEE": -1.58,
+  "se3": 0.26
+ },
+ "in all three surveys, inactive": {
+  "n": 81,
+  "GALAH_minus_APOGEE": 0.02,
+  "se1": 0.03,
+  "Gaia_minus_GALAH": -0.19,
+  "se2": 0.08,
+  "Gaia_minus_APOGEE": -0.24,
+  "se3": 0.08
+ },
+ "sky-clustered error, APOGEE / GALAH": [
+  0.15,
+  0.14
+ ],
+ "GALAH Spearman": [
+  -0.02,
+  0.75
+ ],
+ "APOGEE active, without the Orion region": {
+  "n": 317,
+  "shift": -0.7,
+  "se": 0.11,
+  "lo99": -0.94,
+  "hi99": -0.42
+ },
+ "H-alpha most active 3%": {
+  "n": 1998,
+  "shift": -0.2,
+  "se": 0.04,
+  "lo99": -0.32,
+  "hi99": -0.09
+ },
+ "H-alpha most active 3%, Gaia index >= 0.05": {
+  "n": 432,
+  "shift": -0.7,
+  "se": 0.15,
+  "lo99": -1.1,
+  "hi99": -0.38
+ },
+ "H-alpha most active 3%, Gaia index < 0.03": {
+  "n": 1069,
+  "shift": -0.02,
+  "se": 0.06,
+  "lo99": -0.13,
+  "hi99": 0.16
+ }
+}
