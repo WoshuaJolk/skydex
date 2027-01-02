@@ -1,0 +1,60 @@
+wds,discoverer,components,parallax_first_star,parallax_second_star,outcome
+00029+7122,STF3052,,2.880,2.275,"listed physical, not together"
+01036+5855,GRF  25,,3.414,1.075,"listed physical, not together"
+04050+3705,KU   83,AB,6.406,3.023,"listed physical, not together"
+04200+7805,SKF1204,AB,5.559,2.613,"listed physical, not together"
+04477+1307,STF 597,AB,7.256,4.428,"listed physical, not together"
+05298+1825,HJ 3275,AC,6.227,3.565,"listed physical, not together"
+05308+3950,STTA 63,,6.646,4.790,"listed physical, not together"
+05551-0056,STF 819,,3.213,2.516,"listed physical, not together"
+06381+5927,STF 923,AB,4.381,3.374,"listed physical, not together"
+07096-6218,UC 1543,,4.486,2.363,"listed physical, not together"
+12477-1235,GWP1857,,12.796,3.626,"listed physical, not together"
+12584+5822,HJ 2628,,6.372,1.480,"listed physical, not together"
+15589+2147,STF1990,AB,2.057,3.865,"listed physical, not together"
+16002+1412,CLL   9,AC,6.186,1.561,"listed physical, not together"
+16447-4050,I  1592,AB,5.710,1.140,"listed physical, not together"
+17321+1024,CLL  11,,2.031,4.947,"listed physical, not together"
+18523+3926,WEI  33,,3.789,4.436,"listed physical, not together"
+18540-4716,DUN 224,AC,14.476,6.159,"listed physical, not together"
+19332+6010,STFA 44,,2.374,2.316,"listed physical, not together"
+20158+5230,STT 404,AB,2.849,2.798,"listed physical, not together"
+20256+2642,BU 1488,AB,5.675,2.146,"listed physical, not together"
+20344-0029,STF2697,,2.356,0.631,"listed physical, not together"
+20520+6022,SKF2091,,3.384,3.047,"listed physical, not together"
+22296+0538,BU  844,AB,2.337,1.847,"listed physical, not together"
+22313+4113,STF2916,AB,2.299,7.391,"listed physical, not together"
+01001+4443,STF  79,,6.766,6.746,with a computed orbit (control)
+02412-0042,STF 295,,44.919,44.932,with a computed orbit (control)
+02442+4914,STF 296,AB,89.274,89.295,with a computed orbit (control)
+03575-0110,BU  543,,65.350,65.379,with a computed orbit (control)
+04448+0517,STF 589,AB,25.478,25.479,with a computed orbit (control)
+05110+3203,STF 648,AB,22.223,22.217,with a computed orbit (control)
+06482+5542,STF 958,AB,23.410,23.441,with a computed orbit (control)
+06523-0510,WNO  17,AB,114.242,114.257,with a computed orbit (control)
+07040-4337,DUN  38,AB,58.553,58.553,with a computed orbit (control)
+07201+2159,STF1066,,54.140,53.991,with a computed orbit (control)
+07442-5027,DUN  55,AB,33.223,33.241,with a computed orbit (control)
+08243+4457,STF1217,,27.081,27.091,with a computed orbit (control)
+08508+3504,STF1282,AB,18.143,18.173,with a computed orbit (control)
+09104+6708,STF1306,AB,48.649,48.652,with a computed orbit (control)
+09572+4554,STF1394,,13.990,13.982,with a computed orbit (control)
+11080+5249,STF1510,,17.529,17.545,with a computed orbit (control)
+11152+7329,STT 539,AC,69.097,69.100,with a computed orbit (control)
+11317+1422,STF1547,AB,42.266,42.288,with a computed orbit (control)
+11567-3216,DUN 116,AB,28.186,28.190,with a computed orbit (control)
+12281+4448,STF1645,AB,22.012,22.000,with a computed orbit (control)
+13540+3249,STF1789,,13.657,13.668,with a computed orbit (control)
+13550-0804,STF1788,AB,28.910,28.887,with a computed orbit (control)
+14336+3535,STF1858,AB,25.343,25.377,with a computed orbit (control)
+17033+5935,STF2128,,39.967,39.974,with a computed orbit (control)
+17102+5430,STF2138,AB,47.041,47.031,with a computed orbit (control)
+17592-3656,HJ 5000,AB,6.080,6.073,with a computed orbit (control)
+18239+5848,STF2323,AB,17.214,17.193,with a computed orbit (control)
+19121+4951,STF2486,AB,39.577,39.575,with a computed orbit (control)
+19464+3344,STF2580,AB,47.770,47.707,with a computed orbit (control)
+20136+5307,STF2658,AB,21.328,21.343,with a computed orbit (control)
+20467+1607,STF2727,AB,28.086,28.098,with a computed orbit (control)
+21124-1500,H 1  47,,21.501,21.556,with a computed orbit (control)
+23086-5944,DUN 245,,15.757,15.756,with a computed orbit (control)
+23186+6807,STF3001,AB,16.359,16.380,with a computed orbit (control)
