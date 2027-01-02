@@ -670,3 +670,14 @@ Images of June 2015 could not test the orbit: on the best night the object falls
 **2026 EH136**, found by others in 2026, is also in the DECam images of February 2015. I sent five positions to the MPC, which received them. It is not one of my candidates and is not in the tables.
 
 An independent review by a second AI model (Codex) repeated the measurement of 2019 and the orbit, agreed with the link, and pointed out the earlier work of Frank Liao, which I had overlooked.
+
+## Added on 2 January 2027, twenty-ninth update
+
+**Thirty-five candidates were not new.** I compared all the objects on this page with the observations published by the Minor Planet Center, one point every 110 seconds on every night with a position listed here, within 6 arcseconds. An independent review by a second AI model (Codex) agreed with the 35 identifications and found a fault in my first version of the check, which skipped some nights and misplaced a few objects. I corrected it and repeated it: no other match appeared. Thirty-five of my candidates coincide with designated objects, within 0.5 arcseconds on two to four nights. All of them come from the CFHT images of August to November 2022 and were reported to the MPC from the same telescope and nights, with tracking names starting with FbAS and ON2: apparently by the team that took the images. SLLTNX89 coincides with observations of the same series, ON20023, on two nights, and has no designation yet.
+
+- **Why I missed them.** My check of 30 December did not show these observations. I do not know for certain when they became public.
+- **What changes.** They move to the table of rediscovered objects and the credit for their first report goes to those who reported them. The column earlier_report gives each designation. Their positions and orbits stay in the files.
+- **What remains.** Of the 51 candidates from the CFHT images of 2022, 15 have no earlier report that I could find. Since most of the others had already been reported, these may be known to the same team too.
+- **Limits of the check.** It sees only observations already published, and only on the nights it compares. Of the 23 objects already known, it found 18: four of the others are in the lists of Huang et al. and not at the MPC, and one was observed by others only in 2025.
+
+SLLTNX42 had one point 2.1 arcseconds from a single observation of a numbered asteroid. This is a chance passage and not an identification.
