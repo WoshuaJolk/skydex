@@ -3,7 +3,7 @@ id: f-star-month-long-outbursts
 name: "529 month-long outbursts of F-type stars"
 batch_count: 529
 short_description: "Ordinary stars burst once in 10,000 years: they heat up, seem to spin faster, stop pulsating. Three are bursting now"
-claim: "Single outbursts of 3-70% lasting one to seven months in Gaia DR4 and ZTF concentrate at the cool edge of the gamma Doradus strip (7000-7350 K, M_G 2.5-2.9). During the outburst the surface is hotter by 159 +- 24 K and its spectral lines are broader, as if it turned 42 +- 4 % faster; afterwards the pulsations fall in 41 of 44 stars, to about a third in the median. A candidate new class that includes ASASSN-20da and ASASSN-21gk. ZTF26acirskp, ZTF26ackrfqb and ZTF21aagihgy (G = 15.1-15.4) are in outburst in December 2026, each with one gravity mode grown 5 to 25 times."
+claim: "Single outbursts of 1.3-87% lasting one to seven months in Gaia DR4 and ZTF concentrate at the cool edge of the gamma Doradus strip (7000-7350 K, M_G 2.5-2.9). During the outburst the surface is hotter by 159 +- 24 K and its spectral lines are broader, as if it turned 42 +- 4 % faster; afterwards the pulsations fall in 41 of 44 stars, to about a third in the median. A candidate new class that includes ASASSN-20da and ASASSN-21gk. ZTF26acirskp, ZTF26ackrfqb and ZTF21aagihgy (G = 15.1-15.4) are in outburst in December 2026, each with one gravity mode grown 5 to 25 times."
 claim_type: new discovery
 status: candidate
 kind: variable-star
@@ -70,7 +70,7 @@ reproduce:
     - path: findings/code/f-star-month-long-outbursts/quieting_gaia.csv
       label: "Gaia scatter before and after the outburst, 44 stars"
   repo: null
-  data_inputs: "Paper (16 pages, version 2), all tables, the list of 66,718 restless stars and the programs: https://doi.org/10.5281/zenodo.25778122"
+  data_inputs: "Paper (17 pages, version 3), all tables, the list of 66,718 restless stars and the programs: https://doi.org/10.5281/zenodo.25892614"
 credit:
   observed_by: "ESA Gaia (DPAC); Zwicky Transient Facility; NASA TESS; ASAS-SN"
   measured_by: "Misha Sychoff with Claude (Anthropic)"
@@ -153,3 +153,4 @@ The decisive test can be done now: a spectrum of ZTF26acirskp, ZTF26ackrfqb or Z
 ## Corrections
 2026-12-31: credit added. The first version of this entry missed the record [nine-stars-months-of-flicker](https://skydex.org/nine-stars-months-of-flicker), posted one day earlier. Two of its stars, Gaia DR4 2030119577834775168 and 1887459528970229504, are in our list too.
 2027-01-01: the short description, the claim and the summary now name the heating and the faster rotation, which stood only in the results before. No number has changed.
+2027-01-02: version 3 of the archive corrects a data file. In versions 1 and 2, `in_progress_tess.csv` (TESS light curves of the three stars in outburst) held the raw brightness with its slow drifts, although its description promised the change in per cent without them. If you used that file, please take the new one. The figures and numbers of the paper came from the correct curves and do not change; the file was never on Skydex. Here `outbursts.csv` is replaced: `also_seen_by_gaia` said 0 for 76 events that began after the Gaia data end, and these cells are now empty. The brightenings run from 1.3 to 87 per cent (the first 195 from 1.3 to 69), not from 3 to 70.
